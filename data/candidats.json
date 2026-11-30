@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-11-29",
+    "derniere_mise_a_jour": "2026-11-30",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -93,6 +93,11 @@
       "source": "https://www.boursorama.com/actualite-economique/actualites/philippe-exhorte-ses-soutiens-a-ne-pas-etre-spectateurs-de-la-campagne-presidentielle-6e72eb0ca2a7d47807659774c210f483"
     },
     {
+      "date": "2026-11-25",
+      "texte": "Karim Bouamrane, sur franceinfo, critique les ralliements à Jean-Luc Mélenchon et maintient sa candidature.",
+      "source": "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/la-matinale-info-du-mercredi-25-novembre-2026_8291456.html"
+    },
+    {
       "date": "2026-11-24",
       "texte": "Édouard Philippe propose à David Lisnard un débat télévisé.",
       "source": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-defie-david-lisnard-et-lui-propose-un-debat"
@@ -101,6 +106,11 @@
       "date": "2026-11-24",
       "texte": "Édouard Philippe annonce vouloir rendre obligatoire la vaccination contre les papillomavirus.",
       "source": "https://lcp.fr/actualites/eradiquer-le-cancer-du-col-de-l-uterus-edouard-philippe-veut-rendre-obligatoire-la"
+    },
+    {
+      "date": "2026-11-24",
+      "texte": "Révolution permanente publie le compte rendu du premier meeting parisien d'Anasse Kazib (semaine de 28 heures, retraite à 60 ans).",
+      "source": "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP"
     },
     {
       "date": "2026-11-23",
@@ -282,7 +292,8 @@
       "propositions": [],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
-        "https://www.linfodurable.fr/lex-ministre-delphine-batho-candidate-la-presidentielle-pour-conjurer-la-rikikisation-de-lecologie"
+        "https://www.linfodurable.fr/lex-ministre-delphine-batho-candidate-la-presidentielle-pour-conjurer-la-rikikisation-de-lecologie",
+        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque"
       ]
     },
     {
@@ -383,13 +394,16 @@
         "Porte-parole du PS en 2016",
         "Maire de Saint-Ouen depuis 2020, réélu en 2026",
         "Soutien de Manuel Valls à la primaire de la gauche en 2017",
-        "Opposant au premier secrétaire du PS Olivier Faure, critique des alliances avec LFI"
+        "Opposant au premier secrétaire du PS Olivier Faure, critique des alliances avec LFI",
+        "Dit vouloir éviter un second tour entre le RN et LFI (LCP, juin 2026)",
+        "Le 25 novembre 2026 sur franceinfo, se dit en désaccord avec les ralliements à Jean-Luc Mélenchon"
       ],
       "propositions": [],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://www.france24.com/fr/france/20260524-france-presidentielle-2027-qui-sont-les-candidats-officiellement-declares",
-        "https://lcp.fr/actualites/presidentielle-2027-qui-est-karim-bouamrane-le-maire-socialiste-de-saint-ouen-et-nouveau"
+        "https://lcp.fr/actualites/presidentielle-2027-qui-est-karim-bouamrane-le-maire-socialiste-de-saint-ouen-et-nouveau",
+        "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/la-matinale-info-du-mercredi-25-novembre-2026_8291456.html"
       ]
     },
     {
@@ -651,12 +665,40 @@
       "parcours": [
         "Né en 1987 à Sarcelles (Val-d'Oise)",
         "Chroniqueur dans l'émission Les Grandes Gueules (RMC) de 2018 à 2020",
-        "N'avait pas obtenu les 500 parrainages en 2022"
+        "N'avait pas obtenu les 500 parrainages en 2022",
+        "Premier meeting de campagne à Paris, présenté comme le lancement officiel (compte rendu publié le 24 novembre 2026)"
       ],
-      "propositions": [],
+      "propositions": [
+        {
+          "theme": "Travail",
+          "texte": "Réduire le temps de travail à 28 heures par semaine, sans perte de salaire.",
+          "source": "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP"
+        },
+        {
+          "theme": "Salaires",
+          "texte": "Augmenter de 500 euros tous les salaires et minima sociaux, et indexer les salaires sur l'inflation.",
+          "source": "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP"
+        },
+        {
+          "theme": "Retraites",
+          "texte": "Retraite à 60 ans pour tous et à 55 ans pour les métiers pénibles.",
+          "source": "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP"
+        },
+        {
+          "theme": "Économie",
+          "texte": "Exproprier les secteurs stratégiques, dont les grandes banques et assurances, sous contrôle des travailleurs.",
+          "source": "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP"
+        },
+        {
+          "theme": "Logement",
+          "texte": "Récupérer les 4 millions de logements vides et supprimer les aides publiques aux grandes entreprises.",
+          "source": "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP"
+        }
+      ],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
-        "https://www.lecourrierdelatlas.com/cinq-choses-a-savoir-sur-candidat-cheminot-anasse-kazib/"
+        "https://www.lecourrierdelatlas.com/cinq-choses-a-savoir-sur-candidat-cheminot-anasse-kazib/",
+        "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP"
       ]
     },
     {
@@ -674,7 +716,8 @@
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://lcp.fr/actualites/presidentielle-2027-philippe-poutou-renonce-a-se-presenter-et-se-range-derriere-jean-luc",
-        "https://www.politis.fr/articles/2024/06/elections-europeennes-selma-labib-et-le-npa-revolutionnaires-veulent-etre-les-punaises-de-lit-du-systeme/"
+        "https://www.politis.fr/articles/2024/06/elections-europeennes-selma-labib-et-le-npa-revolutionnaires-veulent-etre-les-punaises-de-lit-du-systeme/",
+        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque"
       ]
     },
     {
@@ -1088,12 +1131,13 @@
       "nom": "Platret",
       "parti": "Divers droite",
       "statut": "declare",
-      "fonction": "",
+      "fonction": "Ancien vice-président des Républicains",
       "declaration": "Candidature déclarée.",
       "parcours": [],
       "propositions": [],
       "sources": [
-        "https://www.candidatspresidentielles2027.fr/"
+        "https://www.candidatspresidentielles2027.fr/",
+        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque"
       ]
     },
     {
