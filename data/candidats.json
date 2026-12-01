@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-11-30",
+    "derniere_mise_a_jour": "2026-12-01",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -12,8 +12,8 @@
     },
     {
       "date": "2026-12-13",
-      "label": "Vote des militants Les Écologistes sur leur stratégie présidentielle",
-      "source": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/"
+      "label": "Fin du vote des adhérents des Écologistes (10-13 décembre) sur le projet d'accord avec La France insoumise",
+      "source": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean"
     },
     {
       "date": "2027-03-12",
@@ -37,6 +37,26 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2026-11-30",
+      "texte": "Marine Tondelier retire sa candidature et annonce sur France 2 un projet d'accord entre Les Écologistes et La France insoumise pour soutenir Jean-Luc Mélenchon ; vote des adhérents du 10 au 13 décembre.",
+      "source": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-la-france-insoumise-446134"
+    },
+    {
+      "date": "2026-11-30",
+      "texte": "Le projet d'accord Écologistes-LFI prévoit des candidatures communes aux législatives ; Yannick Jadot quitte Les Écologistes ; Delphine Batho critique l'accord et appelle à la soutenir.",
+      "source": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean"
+    },
+    {
+      "date": "2026-11-30",
+      "texte": "Gérard Larcher réunit au Sénat Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard ; à l'issue du dîner, il indique que les divergences demeurent.",
+      "source": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html"
+    },
+    {
+      "date": "2026-11-30",
+      "texte": "Boris Vallaud (PS) dément l'hypothèse d'un retrait de Raphaël Glucksmann au profit de François Hollande.",
+      "source": "https://lcp.fr/actualites/francois-hollande-recours-du-ps-pour-la-presidentielle-nous-n-avons-qu-un-candidat-c-est"
+    },
     {
       "date": "2026-11-27",
       "texte": "Public Sénat recense entre 15 et 20 sénateurs soutenant la candidature de David Lisnard.",
@@ -756,7 +776,8 @@
       ],
       "propositions": [],
       "sources": [
-        "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/"
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
+        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque"
       ]
     },
     {
@@ -840,7 +861,8 @@
       "parcours": [],
       "propositions": [],
       "sources": [
-        "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque"
       ]
     },
     {
@@ -914,7 +936,8 @@
         }
       ],
       "sources": [
-        "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/"
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
+        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque"
       ]
     },
     {
@@ -925,7 +948,9 @@
       "statut": "declare",
       "fonction": "Ingénieur, connu pour avoir traversé la France à vélo",
       "declaration": "Candidature déclarée.",
-      "parcours": [],
+      "parcours": [
+        "Ingénieur de formation ; s'est fait connaître en sillonnant la France à vélo"
+      ],
       "propositions": [
         {
           "theme": "Institutions",
@@ -934,7 +959,8 @@
         }
       ],
       "sources": [
-        "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/"
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
+        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque"
       ]
     },
     {
@@ -944,7 +970,7 @@
       "parti": "La France insoumise",
       "statut": "declare",
       "fonction": "Fondateur de La France insoumise",
-      "declaration": "Candidature déclarée le 3 mai 2026 — sa quatrième, après 2012, 2017 et 2022.",
+      "declaration": "Candidature déclarée le 3 mai 2026 — sa quatrième, après 2012, 2017 et 2022. Le 30 novembre 2026, Marine Tondelier (Les Écologistes) annonce un projet d'accord pour soutenir sa candidature, soumis au vote des adhérents écologistes du 10 au 13 décembre.",
       "parcours": [
         "2022 : 3e au premier tour avec 21,84 %"
       ],
@@ -992,7 +1018,8 @@
         }
       ],
       "sources": [
-        "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/"
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
+        "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-la-france-insoumise-446134"
       ]
     },
     {
@@ -1006,7 +1033,8 @@
       "parcours": [],
       "propositions": [],
       "sources": [
-        "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/"
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
+        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque"
       ]
     },
     {
@@ -1314,48 +1342,6 @@
       ]
     },
     {
-      "id": "tondelier",
-      "prenom": "Marine",
-      "nom": "Tondelier",
-      "parti": "Les Écologistes",
-      "statut": "declare",
-      "fonction": "Secrétaire nationale des Écologistes",
-      "declaration": "Son parti a validé une candidature autonome ; le 18 novembre 2026, elle s'est dite « prête à une coalition » autour de Jean-Luc Mélenchon. Les militants décident le 13 décembre.",
-      "parcours": [],
-      "propositions": [
-        {
-          "theme": "Santé environnementale",
-          "texte": "Faire de la santé environnementale « un droit fondamental du XXIe siècle » (livret publié en 2026).",
-          "source": "https://www.terre-net.fr/politique/amp/article/899196/tondelier-devoile-ses-mesures-pour-la-sante-environnementale"
-        },
-        {
-          "theme": "Fonction publique",
-          "texte": "Création de 250 000 à 350 000 postes ; un guichet de service public accessible en quinze minutes pour chaque Français.",
-          "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
-        },
-        {
-          "theme": "Justice",
-          "texte": "9 000 magistrats, 10 000 greffiers et 7 000 assistants de justice supplémentaires ; politique carcérale tournée vers la prévention.",
-          "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
-        },
-        {
-          "theme": "Santé",
-          "texte": "Encadrer l'installation des médecins : dans les zones bien dotées, une installation seulement en remplacement d'un départ à la retraite.",
-          "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
-        },
-        {
-          "theme": "École",
-          "texte": "19 élèves par classe d'ici 2032 (12 en REP et REP+) ; hausse de 15 % des salaires des enseignants en cinq ans, en plus de l'inflation.",
-          "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-proposent-les-candidats-pour-lecole"
-        }
-      ],
-      "sources": [
-        "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
-        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
-        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-proposent-les-candidats-pour-lecole"
-      ]
-    },
-    {
       "id": "villepin",
       "prenom": "Dominique",
       "nom": "de Villepin",
@@ -1448,6 +1434,12 @@
     }
   ],
   "retires": [
+    {
+      "nom": "Marine Tondelier",
+      "parti": "Les Écologistes",
+      "texte": "Retrait le 30 novembre 2026 : annonce un projet d'accord entre Les Écologistes et La France insoumise pour soutenir Jean-Luc Mélenchon. Vote des adhérents du 10 au 13 décembre 2026.",
+      "source": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-la-france-insoumise-446134"
+    },
     {
       "nom": "François Ruffin",
       "parti": "Debout !",
