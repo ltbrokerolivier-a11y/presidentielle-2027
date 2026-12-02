@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-01",
+    "derniere_mise_a_jour": "2026-12-02",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -37,6 +37,26 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2026-12-01",
+      "texte": "Fabien Roussel publie une lettre ouverte adressée aux électeurs de gauche qu'il décrit comme « déçus ».",
+      "source": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html"
+    },
+    {
+      "date": "2026-12-01",
+      "texte": "Emmanuel Macron appelle Donald Trump à ne pas s'ingérer dans l'élection présidentielle française.",
+      "source": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html"
+    },
+    {
+      "date": "2026-12-01",
+      "texte": "Raphaël Glucksmann propose de créer des « couscous de la République ».",
+      "source": "https://www.europe1.fr/societe/raphael-glucksmann-propose-le-couscous-de-la-republique-on-est-dans-la-caricature-identitaire-deplore-une-auditrice-1248686"
+    },
+    {
+      "date": "2026-12-01",
+      "texte": "Après le dîner au Sénat : Gabriel Attal, David Lisnard et Bruno Retailleau sont favorables à une primaire ; Édouard Philippe s'y oppose et se dit favorable à des débats à quatre.",
+      "source": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
+    },
     {
       "date": "2026-11-30",
       "texte": "Marine Tondelier retire sa candidature et annonce sur France 2 un projet d'accord entre Les Écologistes et La France insoumise pour soutenir Jean-Luc Mélenchon ; vote des adhérents du 10 au 13 décembre.",
@@ -294,7 +314,8 @@
       ],
       "sources": [
         "https://www.europe1.fr/node/937421",
-        "https://fr.news.yahoo.com/presidentielle-2027-gabriel-attal-admet-060927798.html"
+        "https://fr.news.yahoo.com/presidentielle-2027-gabriel-attal-admet-060927798.html",
+        "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
       ]
     },
     {
@@ -622,7 +643,8 @@
         }
       ],
       "sources": [
-        "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/"
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart"
       ]
     },
     {
@@ -671,7 +693,8 @@
       ],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
-        "https://www.publicsenat.fr/actualites/politique/nous-eviterons-le-duel-rassemblement-national-la-france-insoumise-au-second-tour-declare-raphael-glucksmann"
+        "https://www.publicsenat.fr/actualites/politique/nous-eviterons-le-duel-rassemblement-national-la-france-insoumise-au-second-tour-declare-raphael-glucksmann",
+        "https://www.europe1.fr/societe/raphael-glucksmann-propose-le-couscous-de-la-republique-on-est-dans-la-caricature-identitaire-deplore-une-auditrice-1248686"
       ]
     },
     {
@@ -737,7 +760,8 @@
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://lcp.fr/actualites/presidentielle-2027-philippe-poutou-renonce-a-se-presenter-et-se-range-derriere-jean-luc",
         "https://www.politis.fr/articles/2024/06/elections-europeennes-selma-labib-et-le-npa-revolutionnaires-veulent-etre-les-punaises-de-lit-du-systeme/",
-        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque"
+        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque",
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart"
       ]
     },
     {
@@ -876,7 +900,8 @@
       "parcours": [
         "Réélu président de l'AMF le 25 novembre 2026 avec 72 % des voix (troisième mandat, après 2021)",
         "Le 26 novembre 2026, huit députés du groupe Droite républicaine annoncent leur soutien dans une tribune publiée par Paris Match",
-        "Le 26 novembre 2026, annonce qu'il se mettra temporairement en retrait de la présidence de l'AMF pendant la campagne (modalités fixées lors d'un bureau le 15 décembre)"
+        "Le 26 novembre 2026, annonce qu'il se mettra temporairement en retrait de la présidence de l'AMF pendant la campagne (modalités fixées lors d'un bureau le 15 décembre)",
+        "Le 30 novembre 2026, au dîner organisé par Gérard Larcher, maintient son appel à une primaire ouverte (Public Sénat)"
       ],
       "propositions": [
         {
@@ -916,7 +941,8 @@
         "https://www.publicsenat.fr/actualites/politique/david-lisnard-largement-reelu-a-la-tete-de-lassociation-des-maires-de-france",
         "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-candidat-de-l-automne-ou-ascension-durable-445996",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-jai-mon-plan-qui-est-prevu-depuis-le-depart-de-facon-minutieuse-defend-david-lisnard",
-        "https://www.publicsenat.fr/actualites/politique/de-15-a-20-senateurs-derriere-david-lisnard-qui-sont-les-soutiens-du-candidat-nouvelle-energie-au-senat"
+        "https://www.publicsenat.fr/actualites/politique/de-15-a-20-senateurs-derriere-david-lisnard-qui-sont-les-soutiens-du-candidat-nouvelle-energie-au-senat",
+        "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
       ]
     },
     {
@@ -1034,7 +1060,8 @@
       "propositions": [],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
-        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque"
+        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque",
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart"
       ]
     },
     {
@@ -1067,7 +1094,8 @@
       "declaration": "Candidature annoncée en septembre 2024.",
       "parcours": [
         "Programme « Croire en nous », volume 1 (142 propositions) présenté le 18 novembre 2026 ; volume 2 annoncé pour début 2027",
-        "Le 24 novembre 2026 sur LCI, propose à David Lisnard un débat télévisé dans les semaines suivantes et refuse une primaire"
+        "Le 24 novembre 2026 sur LCI, propose à David Lisnard un débat télévisé dans les semaines suivantes et refuse une primaire",
+        "Le 30 novembre 2026, au dîner organisé par Gérard Larcher, s'oppose à une primaire et se dit favorable à des débats à quatre (Public Sénat)"
       ],
       "propositions": [
         {
@@ -1124,7 +1152,8 @@
       "sources": [
         "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa",
         "https://www.boursorama.com/actualite-economique/actualites/philippe-exhorte-ses-soutiens-a-ne-pas-etre-spectateurs-de-la-campagne-presidentielle-6e72eb0ca2a7d47807659774c210f483",
-        "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-defie-david-lisnard-et-lui-propose-un-debat"
+        "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-defie-david-lisnard-et-lui-propose-un-debat",
+        "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
       ]
     },
     {
@@ -1262,7 +1291,8 @@
       "sources": [
         "https://www.letemps.ch/monde/france-les-adherents-lr-propulsent-bruno-retailleau-comme-candidat-pour-la-presidentielle",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-proposent-les-candidats-pour-lecole",
-        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+        "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
       ]
     },
     {
@@ -1338,7 +1368,8 @@
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-fabien-roussel-presente-180-propositions-pour-une-france-des-jours",
-        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+        "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html"
       ]
     },
     {
