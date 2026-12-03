@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-02",
+    "derniere_mise_a_jour": "2026-12-03",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -9,6 +9,11 @@
       "date": "2026-10-01",
       "label": "Début de la période pré-électorale pour la communication publique",
       "source": "https://www.vie-publique.fr/election-presidentielle-2027-regles-du-scrutin-role-du-president"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Émission spéciale sur LCP : les candidats face aux journalistes de la presse présidentielle",
+      "source": "https://lcp.fr/programmes/evenements/presidentielle-2027-les-candidats-face-aux-journalistes-de-la-presse"
     },
     {
       "date": "2026-12-13",
@@ -37,6 +42,26 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2026-12-02",
+      "texte": "Teddy Riner dément tout retrait de sa candidature et assure qu'il ira au bout de la campagne.",
+      "source": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html"
+    },
+    {
+      "date": "2026-12-01",
+      "texte": "Bruno Retailleau estime que le dîner au Sénat n'a débouché sur rien et redit son souhait d'une primaire ou, à défaut, de débats.",
+      "source": "https://www.publicsenat.fr/actualites/politique/malheureusement-cest-un-diner-qui-na-debouche-sur-rien-du-tout-bruno-retailleau-met-en-garde-apres-sa-rencontre-avec-edouard-philippe-david-lisnard"
+    },
+    {
+      "date": "2026-12-01",
+      "texte": "Dominique de Villepin, sur LCP, propose un impôt plus progressif et une bourse donnant une part d'héritage à ceux qui n'en ont pas.",
+      "source": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver"
+    },
+    {
+      "date": "2026-12-01",
+      "texte": "Selon Public Sénat, le projet d'accord Écologistes-LFI (13 pages) réserverait 95 circonscriptions aux Écologistes aux législatives ; la question de l'OTAN serait tranchée par l'Assemblée nationale.",
+      "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi"
+    },
     {
       "date": "2026-12-01",
       "texte": "Fabien Roussel publie une lettre ouverte adressée aux électeurs de gauche qu'il décrit comme « déçus ».",
@@ -327,6 +352,7 @@
       "fonction": "Présidente de Génération écologie, députée des Deux-Sèvres",
       "declaration": "Candidature annoncée dans L'Obs le 25 novembre 2025 ; opposée à une primaire de la gauche, ouverte à une primaire entre écologistes.",
       "parcours": [
+        "Ancienne membre du Parti socialiste",
         "Ministre de l'Écologie (2012-2013)",
         "Candidate à la primaire écologiste de 2022"
       ],
@@ -431,8 +457,10 @@
       "fonction": "Maire de Saint-Ouen-sur-Seine",
       "declaration": "Candidature annoncée le 9 juin 2026 sur France Inter, sans passer par la primaire de la gauche.",
       "parcours": [
+        "Ancien cadre informatique",
         "Conseiller municipal de Saint-Ouen depuis 1995, d'abord adjoint communiste ; rejoint le PS en 2014",
         "Porte-parole du PS en 2016",
+        "Lance en octobre 2024 le mouvement « La France humaine et forte »",
         "Maire de Saint-Ouen depuis 2020, réélu en 2026",
         "Soutien de Manuel Valls à la primaire de la gauche en 2017",
         "Opposant au premier secrétaire du PS Olivier Faure, critique des alliances avec LFI",
@@ -444,7 +472,8 @@
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://www.france24.com/fr/france/20260524-france-presidentielle-2027-qui-sont-les-candidats-officiellement-declares",
         "https://lcp.fr/actualites/presidentielle-2027-qui-est-karim-bouamrane-le-maire-socialiste-de-saint-ouen-et-nouveau",
-        "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/la-matinale-info-du-mercredi-25-novembre-2026_8291456.html"
+        "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/la-matinale-info-du-mercredi-25-novembre-2026_8291456.html",
+        "https://www.brut.media/fr/articles/le-maire-de-saint-ouen-karim-bouamrane-ps-candidat-pour-etre-le-prochain-president-de-la-republique"
       ]
     },
     {
@@ -998,7 +1027,8 @@
       "fonction": "Fondateur de La France insoumise",
       "declaration": "Candidature déclarée le 3 mai 2026 — sa quatrième, après 2012, 2017 et 2022. Le 30 novembre 2026, Marine Tondelier (Les Écologistes) annonce un projet d'accord pour soutenir sa candidature, soumis au vote des adhérents écologistes du 10 au 13 décembre.",
       "parcours": [
-        "2022 : 3e au premier tour avec 21,84 %"
+        "2022 : 3e au premier tour avec 21,84 %",
+        "Projet d'accord avec Les Écologistes : 95 circonscriptions réservées aux Écologistes aux législatives, selon Public Sénat (1er décembre 2026)"
       ],
       "propositions": [
         {
@@ -1045,7 +1075,8 @@
       ],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
-        "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-la-france-insoumise-446134"
+        "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-la-france-insoumise-446134",
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi"
       ]
     },
     {
@@ -1245,7 +1276,9 @@
       "statut": "declare",
       "fonction": "Président des Républicains, ancien ministre de l'Intérieur",
       "declaration": "Désigné candidat par les adhérents LR le 19 avril 2026 avec 73,8 % des voix.",
-      "parcours": [],
+      "parcours": [
+        "Le 1er décembre 2026, regrette l'absence d'accord après le dîner au Sénat et redemande une primaire ou des débats"
+      ],
       "propositions": [
         {
           "theme": "Finances publiques",
@@ -1292,7 +1325,8 @@
         "https://www.letemps.ch/monde/france-les-adherents-lr-propulsent-bruno-retailleau-comme-candidat-pour-la-presidentielle",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-proposent-les-candidats-pour-lecole",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
-        "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
+        "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard",
+        "https://www.publicsenat.fr/actualites/politique/malheureusement-cest-un-diner-qui-na-debouche-sur-rien-du-tout-bruno-retailleau-met-en-garde-apres-sa-rencontre-avec-edouard-philippe-david-lisnard"
       ]
     },
     {
@@ -1304,7 +1338,8 @@
       "fonction": "Judoka, triple champion olympique en individuel",
       "declaration": "Candidature annoncée au Parisien le 9 novembre 2026 ; se dit « ni de droite, ni de gauche ».",
       "parcours": [
-        "Le 25 novembre 2026 au Salon des maires, s'exprime sur l'Ukraine et sur le calendrier de l'élection"
+        "Le 25 novembre 2026 au Salon des maires, s'exprime sur l'Ukraine et sur le calendrier de l'élection",
+        "Le 2 décembre 2026, dément tout retrait de sa candidature"
       ],
       "propositions": [
         {
@@ -1320,7 +1355,8 @@
       ],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
-        "https://lcp.fr/actualites/presidentielle-2027-l-ukraine-ce-n-est-pas-notre-guerre-declare-teddy-riner-445612"
+        "https://lcp.fr/actualites/presidentielle-2027-l-ukraine-ce-n-est-pas-notre-guerre-declare-teddy-riner-445612",
+        "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html"
       ]
     },
     {
@@ -1404,11 +1440,22 @@
           "theme": "Protection sociale",
           "texte": "Un taux unique de CSG pour tous et le transfert de plus de 200 milliards d'euros de cotisations vers la CSG.",
           "source": "https://lcp.fr/actualites/presidentielle-2027-dominique-villepin-veut-une-nouvelle-abolition-des-privileges-et-un"
+        },
+        {
+          "theme": "Fiscalité",
+          "texte": "Un impôt plus progressif et plus redistributif.",
+          "source": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver"
+        },
+        {
+          "theme": "Jeunesse",
+          "texte": "Une bourse pour donner une part d'héritage à ceux qui n'en ont pas (montant non précisé).",
+          "source": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver"
         }
       ],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
-        "https://lcp.fr/actualites/presidentielle-2027-dominique-villepin-veut-une-nouvelle-abolition-des-privileges-et-un"
+        "https://lcp.fr/actualites/presidentielle-2027-dominique-villepin-veut-une-nouvelle-abolition-des-privileges-et-un",
+        "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver"
       ]
     },
     {
