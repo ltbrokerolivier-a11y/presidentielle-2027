@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-03",
+    "derniere_mise_a_jour": "2026-12-04",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -42,6 +42,26 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2026-12-03",
+      "texte": "Marine Le Pen indique que, si elle est élue, elle reviendrait sur la reconnaissance par la France d'un État de Palestine (échange avec l'Association de la presse diplomatique).",
+      "source": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d"
+    },
+    {
+      "date": "2026-12-03",
+      "texte": "Valérie Pécresse renouvelle son soutien à Bruno Retailleau. Selon Public Sénat, Édouard Philippe et Bruno Retailleau ont accepté le principe d'un débat ; David Lisnard le conditionne à une primaire.",
+      "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-notre-devoir-cest-deliminer-melenchon-au-premier-tour-et-marine-le-pen-au-second-martele-valerie-pecresse"
+    },
+    {
+      "date": "2026-12-03",
+      "texte": "Selon Le Figaro, cité par Public Sénat, Gérard Larcher a réuni mercredi soir plusieurs figures de la droite et du centre pour un nouveau dîner au Palais du Luxembourg.",
+      "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-notre-devoir-cest-deliminer-melenchon-au-premier-tour-et-marine-le-pen-au-second-martele-valerie-pecresse"
+    },
+    {
+      "date": "2026-12-03",
+      "texte": "Fabien Roussel affirme sur France 2 qu'il sera présent au premier tour de l'élection, quoi qu'il arrive.",
+      "source": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html"
+    },
     {
       "date": "2026-12-02",
       "texte": "Teddy Riner dément tout retrait de sa candidature et assure qu'il ira au bout de la campagne.",
@@ -221,26 +241,6 @@
       "date": "2026-11-09",
       "texte": "Raphaël Glucksmann présente son plan pour une « République écologique » (200 milliards d'euros d'investissements).",
       "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique"
-    },
-    {
-      "date": "2026-11-09",
-      "texte": "Teddy Riner annonce sa candidature dans Le Parisien.",
-      "source": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/"
-    },
-    {
-      "date": "2026-11-06",
-      "texte": "La France insoumise publie la nouvelle édition de L'Avenir en commun, programme de Jean-Luc Mélenchon.",
-      "source": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841"
-    },
-    {
-      "date": "2026-10-12",
-      "texte": "Bruno Retailleau présente un plan de 197 milliards d'euros d'économies d'ici 2032.",
-      "source": "https://lcp.fr/actualites/face-a-une-france-quasiment-en-faillite-bruno-retailleau-presente-un-plan-d-economies-de"
-    },
-    {
-      "date": "2026-10-06",
-      "texte": "Marine Le Pen présente son programme budgétaire : 140 milliards d'euros d'économies nettes d'ici 2032.",
-      "source": "https://lcp.fr/index%2ephp/actualites/permis-de-conduire-gratuit-exoneration-d-impot-jusqu-a-30-ans-comment-le-rn-veut"
     }
   ],
   "candidats": [
@@ -895,12 +895,18 @@
           "theme": "Outre-mer",
           "texte": "« Bouclier tarifaire » garantissant à chaque résident d'outre-mer un aller-retour annuel vers l'Hexagone à prix encadré ; création d'un ministère d'État des Outre-mer.",
           "source": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux"
+        },
+        {
+          "theme": "Diplomatie",
+          "texte": "Si elle est élue, revenir sur la reconnaissance par la France d'un État de Palestine ; elle se dit favorable à deux États une fois l'État palestinien sorti du contrôle du Hamas.",
+          "source": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d"
         }
       ],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
-        "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux"
+        "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux",
+        "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d"
       ]
     },
     {
@@ -1184,7 +1190,8 @@
         "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa",
         "https://www.boursorama.com/actualite-economique/actualites/philippe-exhorte-ses-soutiens-a-ne-pas-etre-spectateurs-de-la-campagne-presidentielle-6e72eb0ca2a7d47807659774c210f483",
         "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-defie-david-lisnard-et-lui-propose-un-debat",
-        "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
+        "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard",
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-notre-devoir-cest-deliminer-melenchon-au-premier-tour-et-marine-le-pen-au-second-martele-valerie-pecresse"
       ]
     },
     {
@@ -1326,7 +1333,8 @@
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-proposent-les-candidats-pour-lecole",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
         "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard",
-        "https://www.publicsenat.fr/actualites/politique/malheureusement-cest-un-diner-qui-na-debouche-sur-rien-du-tout-bruno-retailleau-met-en-garde-apres-sa-rencontre-avec-edouard-philippe-david-lisnard"
+        "https://www.publicsenat.fr/actualites/politique/malheureusement-cest-un-diner-qui-na-debouche-sur-rien-du-tout-bruno-retailleau-met-en-garde-apres-sa-rencontre-avec-edouard-philippe-david-lisnard",
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-notre-devoir-cest-deliminer-melenchon-au-premier-tour-et-marine-le-pen-au-second-martele-valerie-pecresse"
       ]
     },
     {
@@ -1405,7 +1413,8 @@
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-fabien-roussel-presente-180-propositions-pour-une-france-des-jours",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
-        "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html"
+        "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html",
+        "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html"
       ]
     },
     {
