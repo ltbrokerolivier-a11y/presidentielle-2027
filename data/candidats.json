@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-05",
+    "derniere_mise_a_jour": "2026-12-06",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -43,6 +43,16 @@
   ],
   "actualites": [
     {
+      "date": "2026-12-06",
+      "texte": "Selon LCP, Marine Le Pen se rend à Rome à l'invitation de Giorgia Meloni pour intervenir à Atreju, rassemblement annuel de Fratelli d'Italia ; une rencontre avec Matteo Salvini est aussi prévue.",
+      "source": "https://lcp.fr/actualites/pourquoi-le-deplacement-de-marine-le-pen-a-rome-signe-un-rapprochement-avec-giorgia"
+    },
+    {
+      "date": "2026-12-05",
+      "texte": "Jean-Luc Mélenchon tient un meeting au Havre, ville dont Édouard Philippe est le maire.",
+      "source": "https://lcp.fr/actualites/en-meeting-au-havre-jean-luc-melenchon-defie-edouard-philippe-mais-lfi-a-deja-un-autre"
+    },
+    {
       "date": "2026-12-04",
       "texte": "Débat sur l'intelligence artificielle sur BFMTV entre Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, Édouard Philippe et Bruno Retailleau (propositions ajoutées dans leurs fiches).",
       "source": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir"
@@ -79,6 +89,11 @@
     },
     {
       "date": "2026-12-02",
+      "texte": "Gabriel Attal présente son programme (74 engagements, livret de 70 pages) et fixe à Noël l'échéance pour choisir un mode de départage à droite et au centre ; il propose une réunion en janvier des candidats qui refusent le RN et LFI.",
+      "source": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne"
+    },
+    {
+      "date": "2026-12-02",
       "texte": "Gabriel Attal (HEC Débats / Public Sénat) estime que sans l'accord d'Édouard Philippe, la primaire de la droite et du centre n'aura pas lieu ; il rejette l'idée d'y intégrer Éric Zemmour.",
       "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-si-edouard-philippe-ne-veut-pas-de-la-primaire-la-primaire-naura-pas-lieu-estime-gabriel-attal"
     },
@@ -86,6 +101,11 @@
       "date": "2026-12-02",
       "texte": "Teddy Riner dément tout retrait de sa candidature et assure qu'il ira au bout de la campagne.",
       "source": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html"
+    },
+    {
+      "date": "2026-12-01",
+      "texte": "Selon LCP, plusieurs membres de l'équipe de campagne de Teddy Riner sont partis, dont le responsable de la collecte des parrainages, après ses propos sur l'Ukraine.",
+      "source": "https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152"
     },
     {
       "date": "2026-12-01",
@@ -221,26 +241,6 @@
       "date": "2026-11-23",
       "texte": "Génération.s officialise son soutien à Jean-Luc Mélenchon (vote des adhérents à 85 %).",
       "source": "https://lcp.fr/actualites/presidentielle-generations-officialise-son-soutien-a-jean-luc-melenchon-445502"
-    },
-    {
-      "date": "2026-11-21",
-      "texte": "François Ruffin (Debout !) retire sa candidature et ne soutient aucun autre candidat.",
-      "source": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/"
-    },
-    {
-      "date": "2026-11-20",
-      "texte": "Dominique de Villepin déclare sa candidature sous l'étiquette La France humaniste.",
-      "source": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/"
-    },
-    {
-      "date": "2026-11-19",
-      "texte": "Les équipes de Gabriel Attal, Bruno Retailleau et David Lisnard conviennent d'une primaire fin janvier, sans accord sur son périmètre.",
-      "source": "https://fr.news.yahoo.com/presidentielle-2027-gabriel-attal-admet-060927798.html"
-    },
-    {
-      "date": "2026-11-18",
-      "texte": "Édouard Philippe présente le « volume 1 » de son programme (142 propositions).",
-      "source": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa"
     }
   ],
   "candidats": [
@@ -346,7 +346,8 @@
         "https://www.europe1.fr/node/937421",
         "https://fr.news.yahoo.com/presidentielle-2027-gabriel-attal-admet-060927798.html",
         "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard",
-        "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir"
+        "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+        "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne"
       ]
     },
     {
@@ -774,7 +775,8 @@
         "https://lcp.fr/actualites/presidentielle-2027-philippe-poutou-renonce-a-se-presenter-et-se-range-derriere-jean-luc",
         "https://www.politis.fr/articles/2024/06/elections-europeennes-selma-labib-et-le-npa-revolutionnaires-veulent-etre-les-punaises-de-lit-du-systeme/",
         "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque",
-        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart"
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart",
+        "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
       ]
     },
     {
@@ -805,16 +807,17 @@
       "prenom": "Jean",
       "nom": "Lassalle",
       "parti": "Résistons",
-      "statut": "intention",
+      "statut": "declare",
       "fonction": "Ancien député",
-      "declaration": "Devrait être candidat ; a lancé une cagnotte pour financer sa campagne.",
+      "declaration": "Cité par LCP (liste mise à jour le 3 décembre 2026) parmi les candidatures déclarées, sous l'étiquette Résistons ; a lancé une cagnotte pour financer sa campagne.",
       "parcours": [
         "Deux candidatures présidentielles précédentes"
       ],
       "propositions": [],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
-        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque"
+        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque",
+        "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
       ]
     },
     {
@@ -896,7 +899,8 @@
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
         "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux",
         "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d",
-        "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir"
+        "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+        "https://lcp.fr/actualites/pourquoi-le-deplacement-de-marine-le-pen-a-rome-signe-un-rapprochement-avec-giorgia"
       ]
     },
     {
@@ -1072,7 +1076,8 @@
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-la-france-insoumise-446134",
-        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi"
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi",
+        "https://lcp.fr/actualites/en-meeting-au-havre-jean-luc-melenchon-defie-edouard-philippe-mais-lfi-a-deja-un-autre"
       ]
     },
     {
@@ -1088,7 +1093,8 @@
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque",
-        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart"
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart",
+        "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
       ]
     },
     {
@@ -1222,13 +1228,14 @@
       "nom": "Platret",
       "parti": "Divers droite",
       "statut": "declare",
-      "fonction": "Ancien vice-président des Républicains",
+      "fonction": "Maire de Chalon-sur-Saône, ancien vice-président des Républicains",
       "declaration": "Candidature déclarée.",
       "parcours": [],
       "propositions": [],
       "sources": [
         "https://www.candidatspresidentielles2027.fr/",
-        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque"
+        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque",
+        "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
       ]
     },
     {
@@ -1366,7 +1373,8 @@
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://lcp.fr/actualites/presidentielle-2027-l-ukraine-ce-n-est-pas-notre-guerre-declare-teddy-riner-445612",
-        "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html"
+        "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html",
+        "https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152"
       ]
     },
     {
