@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-06",
+    "derniere_mise_a_jour": "2026-12-07",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -42,6 +42,21 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2026-12-06",
+      "texte": "Raphaël Glucksmann tient son premier grand meeting parisien au Paris Event Center de La Villette, en présence notamment de Jean-Marc Ayrault, Martine Aubry, Bertrand Delanoë, Olivier Faure, Emmanuel Maurel, Jérôme Guedj et Karim Bouamrane.",
+      "source": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un"
+    },
+    {
+      "date": "2026-12-06",
+      "texte": "Marine Le Pen intervient au festival Atreju à Rome (Circo Massimo) sur le thème d'une « renaissance » de l'Europe, en présence de Giorgia Meloni et de Matteo Salvini.",
+      "source": "https://www.ansa.it/sito/notizie/politica/2026/12/06/standing-ovation-per-le-pen-sul-palco-di-atreju-meloni-in-platea_e13ba98a-4678-496d-a465-a6d583ee4432.html"
+    },
+    {
+      "date": "2026-12-06",
+      "texte": "Fabien Roussel tient un meeting à Avion (Pas-de-Calais). Natacha Polony déclare être en train d'atteindre 300 parrainages d'élus.",
+      "source": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html"
+    },
     {
       "date": "2026-12-06",
       "texte": "Selon LCP, Marine Le Pen se rend à Rome à l'invitation de Giorgia Meloni pour intervenir à Atreju, rassemblement annuel de Fratelli d'Italia ; une rencontre avec Matteo Salvini est aussi prévue.",
@@ -226,21 +241,6 @@
       "date": "2026-11-24",
       "texte": "Édouard Philippe propose à David Lisnard un débat télévisé.",
       "source": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-defie-david-lisnard-et-lui-propose-un-debat"
-    },
-    {
-      "date": "2026-11-24",
-      "texte": "Édouard Philippe annonce vouloir rendre obligatoire la vaccination contre les papillomavirus.",
-      "source": "https://lcp.fr/actualites/eradiquer-le-cancer-du-col-de-l-uterus-edouard-philippe-veut-rendre-obligatoire-la"
-    },
-    {
-      "date": "2026-11-24",
-      "texte": "Révolution permanente publie le compte rendu du premier meeting parisien d'Anasse Kazib (semaine de 28 heures, retraite à 60 ans).",
-      "source": "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP"
-    },
-    {
-      "date": "2026-11-23",
-      "texte": "Génération.s officialise son soutien à Jean-Luc Mélenchon (vote des adhérents à 85 %).",
-      "source": "https://lcp.fr/actualites/presidentielle-generations-officialise-son-soutien-a-jean-luc-melenchon-445502"
     }
   ],
   "candidats": [
@@ -266,6 +266,12 @@
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://www.lagazettefrance.fr/article/plus-leon-trotski-que-leon-xiv-premier-meeting-de-campagne-pour-arthaud-et-lo"
+      ],
+      "liens": [
+        {
+          "label": "Site de Lutte ouvrière",
+          "url": "https://www.lutte-ouvriere.org/"
+        }
       ]
     },
     {
@@ -665,7 +671,7 @@
       "declaration": "Vainqueur de la primaire « Choisir 2027 » (9-11 octobre 2026) dès le premier tour avec 66,13 %.",
       "parcours": [
         "Primaire organisée avec le PS, Place publique et la GRS",
-        "Au Congrès des maires le 25 novembre 2026, annonce un meeting le 6 décembre 2026 au Paris Event Center"
+        "Premier grand meeting parisien le 6 décembre 2026 au Paris Event Center de La Villette"
       ],
       "propositions": [
         {
@@ -708,7 +714,8 @@
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://www.publicsenat.fr/actualites/politique/nous-eviterons-le-duel-rassemblement-national-la-france-insoumise-au-second-tour-declare-raphael-glucksmann",
         "https://www.europe1.fr/societe/raphael-glucksmann-propose-le-couscous-de-la-republique-on-est-dans-la-caricature-identitaire-deplore-une-auditrice-1248686",
-        "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir"
+        "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+        "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un"
       ]
     },
     {
@@ -830,7 +837,8 @@
       "declaration": "Candidature annoncée le 7 juillet 2026 au 20 h de TF1, après la réduction de sa peine d'inéligibilité par la cour d'appel de Paris.",
       "parcours": [
         "Situation judiciaire : condamnée dans l'affaire des assistants parlementaires, elle s'est pourvue en cassation ; la décision d'appel lui permet d'être candidate.",
-        "Annonce un déplacement à La Réunion puis à Mayotte à la mi-décembre 2026"
+        "Annonce un déplacement à La Réunion puis à Mayotte à la mi-décembre 2026",
+        "Le 6 décembre 2026, discours au festival Atreju (Rome), rassemblement annuel de Fratelli d'Italia"
       ],
       "propositions": [
         {
@@ -900,7 +908,8 @@
         "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux",
         "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d",
         "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
-        "https://lcp.fr/actualites/pourquoi-le-deplacement-de-marine-le-pen-a-rome-signe-un-rapprochement-avec-giorgia"
+        "https://lcp.fr/actualites/pourquoi-le-deplacement-de-marine-le-pen-a-rome-signe-un-rapprochement-avec-giorgia",
+        "https://www.ansa.it/sito/notizie/politica/2026/12/06/standing-ovation-per-le-pen-sul-palco-di-atreju-meloni-in-platea_e13ba98a-4678-496d-a465-a6d583ee4432.html"
       ]
     },
     {
@@ -1248,7 +1257,8 @@
       "declaration": "Candidature annoncée sur France Inter le 14 octobre 2026.",
       "parcours": [
         "Ancienne directrice de la rédaction de Marianne",
-        "Lance le mouvement « Nous sommes la France » en septembre 2026"
+        "Lance le mouvement « Nous sommes la France » en septembre 2026",
+        "Le 6 décembre 2026, déclare être en train d'atteindre 300 parrainages d'élus"
       ],
       "propositions": [
         {
@@ -1275,7 +1285,8 @@
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://www.pleinchamp.com/actualite/natacha-polony-candidate-a-l-elysee-avec-l-agriculture-comme-champ-de-bataille",
-        "https://www.sudradio.fr/sud-radio/natacha-polony-je-lance-un-appel-aux-orphelins-de-la-politique"
+        "https://www.sudradio.fr/sud-radio/natacha-polony-je-lance-un-appel-aux-orphelins-de-la-politique",
+        "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html"
       ]
     },
     {
@@ -1400,7 +1411,8 @@
       "fonction": "Secrétaire national du PCF, maire de Saint-Amand-les-Eaux",
       "declaration": "Candidature validée par les militants, annoncée le 6 septembre 2026 — sa deuxième consécutive.",
       "parcours": [
-        "Candidat du PCF à la présidentielle de 2022, avec un programme de 180 propositions"
+        "Candidat du PCF à la présidentielle de 2022, avec un programme de 180 propositions",
+        "Meeting à Avion (Pas-de-Calais) le 6 décembre 2026"
       ],
       "propositions": [
         {
@@ -1424,7 +1436,8 @@
         "https://www.publicsenat.fr/actualites/politique/presidentielle-fabien-roussel-presente-180-propositions-pour-une-france-des-jours",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
         "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html",
-        "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html"
+        "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html",
+        "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html"
       ]
     },
     {
