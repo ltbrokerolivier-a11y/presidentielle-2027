@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-07",
+    "derniere_mise_a_jour": "2026-12-08",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -19,6 +19,11 @@
       "date": "2026-12-13",
       "label": "Fin du vote des adhérents des Écologistes (10-13 décembre) sur le projet d'accord avec La France insoumise",
       "source": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean"
+    },
+    {
+      "date": "2027-01-15",
+      "label": "« Grand Oral de la Jeunesse » des candidats à La Villette (LCP / Public Sénat)",
+      "source": "https://lcp.fr/presse/communiques-de-presse/les-candidats-face-a-la-presse-presidentielle-lundi-7-decembre-en"
     },
     {
       "date": "2027-03-12",
@@ -43,6 +48,21 @@
   ],
   "actualites": [
     {
+      "date": "2026-12-07",
+      "texte": "« Grand oral » sur la liberté d'informer (LCP, Public Sénat, Association de la presse présidentielle) avec Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, Jean-Luc Mélenchon, Édouard Philippe, Bruno Retailleau, Dominique de Villepin et Éric Zemmour ; David Lisnard absent (propositions ajoutées dans les fiches).",
+      "source": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+    },
+    {
+      "date": "2026-12-07",
+      "texte": "Gabriel Attal juge la situation « bloquée » sur la primaire de la droite et du centre et se dit favorable à un débat à quatre le 12 janvier, demandé par une tribune de 187 parlementaires. Édouard Philippe refuse la primaire mais accepte des débats ; David Lisnard la conditionne à la présence d'Éric Zemmour.",
+      "source": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-et-du-centre-gabriel-attal-denonce-une-situation-bloquee"
+    },
+    {
+      "date": "2026-12-06",
+      "texte": "Au meeting de Paris, Raphaël Glucksmann annonce notamment la suppression du 49.3 et la proportionnelle aux législatives ; son programme complet est annoncé pour le début de 2027.",
+      "source": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne"
+    },
+    {
       "date": "2026-12-06",
       "texte": "Raphaël Glucksmann tient son premier grand meeting parisien au Paris Event Center de La Villette, en présence notamment de Jean-Marc Ayrault, Martine Aubry, Bertrand Delanoë, Olivier Faure, Emmanuel Maurel, Jérôme Guedj et Karim Bouamrane.",
       "source": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un"
@@ -66,6 +86,11 @@
       "date": "2026-12-05",
       "texte": "Jean-Luc Mélenchon tient un meeting au Havre, ville dont Édouard Philippe est le maire.",
       "source": "https://lcp.fr/actualites/en-meeting-au-havre-jean-luc-melenchon-defie-edouard-philippe-mais-lfi-a-deja-un-autre"
+    },
+    {
+      "date": "2026-12-04",
+      "texte": "Le « Grand Oral de la Jeunesse » prévu le 7 décembre sur LCP et Public Sénat est reporté au 15 janvier 2027 à La Villette.",
+      "source": "https://lcp.fr/presse/communiques-de-presse/les-candidats-face-a-la-presse-presidentielle-lundi-7-decembre-en"
     },
     {
       "date": "2026-12-04",
@@ -221,26 +246,6 @@
       "date": "2026-11-25",
       "texte": "Raphaël Glucksmann, au Congrès des maires, propose un nouveau contrat entre les maires et l'État et annonce un meeting le 6 décembre.",
       "source": "https://www.publicsenat.fr/actualites/politique/nous-eviterons-le-duel-rassemblement-national-la-france-insoumise-au-second-tour-declare-raphael-glucksmann"
-    },
-    {
-      "date": "2026-11-25",
-      "texte": "Teddy Riner se dit opposé à l'envoi de militaires français en Ukraine et souhaite avancer l'élection.",
-      "source": "https://lcp.fr/actualites/presidentielle-2027-l-ukraine-ce-n-est-pas-notre-guerre-declare-teddy-riner-445612"
-    },
-    {
-      "date": "2026-11-25",
-      "texte": "Au Congrès des maires, Édouard Philippe appelle ses soutiens à s'engager dans la campagne et confirme son refus d'une primaire de la droite et du centre.",
-      "source": "https://www.boursorama.com/actualite-economique/actualites/philippe-exhorte-ses-soutiens-a-ne-pas-etre-spectateurs-de-la-campagne-presidentielle-6e72eb0ca2a7d47807659774c210f483"
-    },
-    {
-      "date": "2026-11-25",
-      "texte": "Karim Bouamrane, sur franceinfo, critique les ralliements à Jean-Luc Mélenchon et maintient sa candidature.",
-      "source": "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/la-matinale-info-du-mercredi-25-novembre-2026_8291456.html"
-    },
-    {
-      "date": "2026-11-24",
-      "texte": "Édouard Philippe propose à David Lisnard un débat télévisé.",
-      "source": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-defie-david-lisnard-et-lui-propose-un-debat"
     }
   ],
   "candidats": [
@@ -346,6 +351,11 @@
           "theme": "Intelligence artificielle",
           "texte": "S'oppose à une taxation supplémentaire de l'IA ; propose davantage de commandes publiques européennes et un marché européen de l'IA, avec une souveraineté limitée aux maillons critiques.",
           "source": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir"
+        },
+        {
+          "theme": "Médias",
+          "texte": "Conférences de presse régulières ; rétablir l'interview présidentielle du 14 juillet ; inscrire dans la loi des propositions des États généraux de l'information ; renforcer l'éducation aux médias.",
+          "source": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
         }
       ],
       "sources": [
@@ -353,7 +363,8 @@
         "https://fr.news.yahoo.com/presidentielle-2027-gabriel-attal-admet-060927798.html",
         "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard",
         "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
-        "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne"
+        "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne",
+        "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
       ]
     },
     {
@@ -708,6 +719,21 @@
           "theme": "Intelligence artificielle",
           "texte": "Étendre le financement du modèle social à l'IA et aux robots ; lancer un plan européen pour l'IA, avec des pays volontaires si les 27 ne s'accordent pas ; ne pas utiliser l'IA pour supprimer des postes de fonctionnaires.",
           "source": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir"
+        },
+        {
+          "theme": "Médias",
+          "texte": "Retour de conférences de presse régulières à l'Élysée ; ouvrir à tous les médias le suivi des déplacements présidentiels.",
+          "source": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+        },
+        {
+          "theme": "Institutions",
+          "texte": "Supprimer le 49.3 ; instaurer la proportionnelle aux législatives, puis dissoudre l'Assemblée nationale en cas d'élection.",
+          "source": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne"
+        },
+        {
+          "theme": "Salaires",
+          "texte": "Hausse de 85 à 150 euros pour les salariés gagnant moins de 4 000 euros nets par mois ; « état d'urgence industriel » ; loi pluriannuelle des finances locales.",
+          "source": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne"
         }
       ],
       "sources": [
@@ -715,7 +741,9 @@
         "https://www.publicsenat.fr/actualites/politique/nous-eviterons-le-duel-rassemblement-national-la-france-insoumise-au-second-tour-declare-raphael-glucksmann",
         "https://www.europe1.fr/societe/raphael-glucksmann-propose-le-couscous-de-la-republique-on-est-dans-la-caricature-identitaire-deplore-une-auditrice-1248686",
         "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
-        "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un"
+        "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un",
+        "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+        "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne"
       ]
     },
     {
@@ -900,6 +928,11 @@
           "theme": "Intelligence artificielle",
           "texte": "Utiliser l'IA pour améliorer la productivité des services publics sans licenciements obligatoires de fonctionnaires ; arrêter l'inflation normative et supprimer le principe de précaution ; modèle souverain, sans exclure un projet européen.",
           "source": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir"
+        },
+        {
+          "theme": "Médias",
+          "texte": "Réduire la taille de l'audiovisuel public et lui demander davantage de neutralité ; accréditation à l'Élysée à la demande des médias.",
+          "source": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
         }
       ],
       "sources": [
@@ -909,7 +942,8 @@
         "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d",
         "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
         "https://lcp.fr/actualites/pourquoi-le-deplacement-de-marine-le-pen-a-rome-signe-un-rapprochement-avec-giorgia",
-        "https://www.ansa.it/sito/notizie/politica/2026/12/06/standing-ovation-per-le-pen-sul-palco-di-atreju-meloni-in-platea_e13ba98a-4678-496d-a465-a6d583ee4432.html"
+        "https://www.ansa.it/sito/notizie/politica/2026/12/06/standing-ovation-per-le-pen-sul-palco-di-atreju-meloni-in-platea_e13ba98a-4678-496d-a465-a6d583ee4432.html",
+        "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
       ]
     },
     {
@@ -1074,6 +1108,11 @@
           "theme": "International",
           "texte": "Retrait du commandement intégré de l'OTAN puis de l'organisation, par étapes ; rejet de l'objectif de 5 % du PIB pour la défense.",
           "source": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841"
+        },
+        {
+          "theme": "Médias",
+          "texte": "Ouvrir les conférences de presse de l'Élysée aux « nouveaux médias » et créateurs de contenu ; un conseil de déontologie doté de pouvoirs réels.",
+          "source": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
         }
       ],
       "liens": [
@@ -1086,7 +1125,8 @@
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-la-france-insoumise-446134",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi",
-        "https://lcp.fr/actualites/en-meeting-au-havre-jean-luc-melenchon-defie-edouard-philippe-mais-lfi-a-deja-un-autre"
+        "https://lcp.fr/actualites/en-meeting-au-havre-jean-luc-melenchon-defie-edouard-philippe-mais-lfi-a-deja-un-autre",
+        "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
       ]
     },
     {
@@ -1095,15 +1135,16 @@
       "nom": "Mikolajczak",
       "parti": "Équinoxe",
       "statut": "declare",
-      "fonction": "",
-      "declaration": "Candidature déclarée.",
+      "fonction": "Ingénieur, dirigeant du parti Équinoxe",
+      "declaration": "Candidature annoncée le 27 juin 2026 devant les adhérents et sympathisants d'Équinoxe.",
       "parcours": [],
       "propositions": [],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart",
-        "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+        "https://www.sudradio.fr/politique/presidentielle-2027-le-point-sur-toutes-les-candidatures"
       ]
     },
     {
@@ -1194,6 +1235,11 @@
           "theme": "Intelligence artificielle",
           "texte": "Utiliser l'IA pour transformer l'État et réduire les effectifs de la fonction publique ; développer en France des data centers plus petits et plus nombreux, proches des sites industriels, appuyés sur l'électricité nucléaire.",
           "source": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir"
+        },
+        {
+          "theme": "Médias",
+          "texte": "Rétablir des conférences de presse régulières à l'Élysée ; nommer au gouvernement un porte-parole pour les questions internationales.",
+          "source": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
         }
       ],
       "sources": [
@@ -1202,7 +1248,8 @@
         "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-defie-david-lisnard-et-lui-propose-un-debat",
         "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-notre-devoir-cest-deliminer-melenchon-au-premier-tour-et-marine-le-pen-au-second-martele-valerie-pecresse",
-        "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir"
+        "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+        "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
       ]
     },
     {
@@ -1482,12 +1529,18 @@
           "theme": "Jeunesse",
           "texte": "Une bourse pour donner une part d'héritage à ceux qui n'en ont pas (montant non précisé).",
           "source": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver"
+        },
+        {
+          "theme": "Médias",
+          "texte": "Rapprocher le bureau de la presse présidentielle de l'Élysée, avec des conférences de presse plus fréquentes ; défendre l'audiovisuel public et ses missions culturelles.",
+          "source": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
         }
       ],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://lcp.fr/actualites/presidentielle-2027-dominique-villepin-veut-une-nouvelle-abolition-des-privileges-et-un",
-        "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver"
+        "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
+        "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
       ]
     },
     {
@@ -1533,13 +1586,19 @@
           "theme": "Justice",
           "texte": "40 000 recrutements de surveillants pénitentiaires, peines planchers, suppression des aménagements de peine.",
           "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+        },
+        {
+          "theme": "Médias",
+          "texte": "Privatisation totale de l'audiovisuel public ; suppression de l'Arcom et des règles de répartition des temps de parole.",
+          "source": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
         }
       ],
       "sources": [
         "https://www.lagazettefrance.fr/article/eric-zemmour-annonce-sa-candidature-a-la-presidentielle",
         "https://lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871",
         "https://www.boursorama.com/actualite-economique/actualites/presidentielle-c-est-ma-derniere-campagne-annonce-zemmour-cbc7f016deb54f4473e447df99830a20",
-        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+        "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
       ]
     }
   ],
