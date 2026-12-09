@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-08",
+    "derniere_mise_a_jour": "2026-12-09",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -47,6 +47,31 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2026-12-08",
+      "texte": "Marine Le Pen présente dans une vidéo sur ses réseaux sociaux des propositions sur les banques : gratuité des services essentiels, interdiction des frais sur les incidents mineurs, rémunération des comptes courants.",
+      "source": "https://www.moneyvox.fr/tarif-bancaire/actualites/111615/banques-marine-le-pen-veut-interdire-les-frais-abusifs-et-remunerer-les-comptes-courants"
+    },
+    {
+      "date": "2026-12-08",
+      "texte": "Bruno Retailleau plaide de nouveau pour un seul candidat de la droite et du centre ; Édouard Philippe juge qu'« on a perdu du temps » pendant le second mandat d'Emmanuel Macron (direct franceinfo).",
+      "source": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html"
+    },
+    {
+      "date": "2026-12-08",
+      "texte": "Jean-Luc Mélenchon annonce sur son agenda de campagne des meetings le 13 décembre au Robert (Martinique) et le 17 décembre à Capesterre-Belle-Eau (Guadeloupe).",
+      "source": "https://melenchon2027.fr/agenda-de-campagne/"
+    },
+    {
+      "date": "2026-12-07",
+      "texte": "Sur LCP, Raphaël Glucksmann met en cause les positions de Jean-Luc Mélenchon sur l'Ukraine et déclare qu'il ne doit pas diriger la France. Il détaille aussi ses propositions institutionnelles (vote de confiance obligatoire, motion de censure « constructive », RIC délibératif).",
+      "source": "https://lcp.fr/actualites/il-ne-faut-pas-que-jean-luc-melenchon-dirige-la-france-raphael-glucksmann-met-en-cause"
+    },
+    {
+      "date": "2026-12-07",
+      "texte": "Selon l'AFP, David Lisnard fait l'objet de critiques de plusieurs concurrents sur ses propositions libérales (Sécurité sociale mise en concurrence, chèque-éducation).",
+      "source": "https://www.dhnet.be/dernieres-depeches/2026/12/07/presidentielle-haro-sur-le-liberal-lisnard-propulse-troisieme-homme-BRK2DJKEHVCZNISKRXESNLLZ74/"
+    },
     {
       "date": "2026-12-07",
       "texte": "« Grand oral » sur la liberté d'informer (LCP, Public Sénat, Association de la presse présidentielle) avec Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, Jean-Luc Mélenchon, Édouard Philippe, Bruno Retailleau, Dominique de Villepin et Éric Zemmour ; David Lisnard absent (propositions ajoutées dans les fiches).",
@@ -221,31 +246,6 @@
       "date": "2026-11-26",
       "texte": "David Lisnard annonce un retrait temporaire de la présidence de l'AMF pendant la campagne.",
       "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-jai-mon-plan-qui-est-prevu-depuis-le-depart-de-facon-minutieuse-defend-david-lisnard"
-    },
-    {
-      "date": "2026-11-26",
-      "texte": "Éric Zemmour annonce sur CNews que 2027 sera sa dernière campagne présidentielle.",
-      "source": "https://www.boursorama.com/actualite-economique/actualites/presidentielle-c-est-ma-derniere-campagne-annonce-zemmour-cbc7f016deb54f4473e447df99830a20"
-    },
-    {
-      "date": "2026-11-26",
-      "texte": "Huit députés du groupe Droite républicaine soutiennent David Lisnard dans une tribune publiée par Paris Match.",
-      "source": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-candidat-de-l-automne-ou-ascension-durable-445996"
-    },
-    {
-      "date": "2026-11-25",
-      "texte": "David Lisnard est réélu président de l'Association des maires de France (72 % des voix).",
-      "source": "https://www.publicsenat.fr/actualites/politique/david-lisnard-largement-reelu-a-la-tete-de-lassociation-des-maires-de-france"
-    },
-    {
-      "date": "2026-11-25",
-      "texte": "Le gouvernement maintient à ce stade les dates du 18 avril et du 2 mai 2027, malgré des demandes de changement pour le second tour.",
-      "source": "https://lcp.fr/actualites/presidentielle-2027-malgre-les-critiques-le-gouvernement-maintient-a-ce-stade-le-second"
-    },
-    {
-      "date": "2026-11-25",
-      "texte": "Raphaël Glucksmann, au Congrès des maires, propose un nouveau contrat entre les maires et l'État et annonce un meeting le 6 décembre.",
-      "source": "https://www.publicsenat.fr/actualites/politique/nous-eviterons-le-duel-rassemblement-national-la-france-insoumise-au-second-tour-declare-raphael-glucksmann"
     }
   ],
   "candidats": [
@@ -734,6 +734,11 @@
           "theme": "Salaires",
           "texte": "Hausse de 85 à 150 euros pour les salariés gagnant moins de 4 000 euros nets par mois ; « état d'urgence industriel » ; loi pluriannuelle des finances locales.",
           "source": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne"
+        },
+        {
+          "theme": "Institutions",
+          "texte": "Réforme de la Constitution : vote de confiance obligatoire pour le gouvernement, motion de censure « constructive » remplaçant le 49.3, généralisation d'un référendum d'initiative citoyenne délibératif.",
+          "source": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l"
         }
       ],
       "sources": [
@@ -743,7 +748,9 @@
         "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
         "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un",
         "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
-        "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne"
+        "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+        "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l",
+        "https://lcp.fr/actualites/il-ne-faut-pas-que-jean-luc-melenchon-dirige-la-france-raphael-glucksmann-met-en-cause"
       ]
     },
     {
@@ -933,6 +940,11 @@
           "theme": "Médias",
           "texte": "Réduire la taille de l'audiovisuel public et lui demander davantage de neutralité ; accréditation à l'Élysée à la demande des médias.",
           "source": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+        },
+        {
+          "theme": "Banques",
+          "texte": "Gratuité des services bancaires essentiels (compte avec carte, retraits dans tous les distributeurs, virements, prélèvements) par une loi après six mois de concertation ; interdiction des frais sur les incidents mineurs ; encadrement de la hausse annuelle des tarifs ; rétablissement des petits découverts de 200 euros ; obligation de rémunérer les comptes courants ; versement des prestations sociales le 1er du mois.",
+          "source": "https://www.moneyvox.fr/tarif-bancaire/actualites/111615/banques-marine-le-pen-veut-interdire-les-frais-abusifs-et-remunerer-les-comptes-courants"
         }
       ],
       "sources": [
@@ -1000,6 +1012,11 @@
           "theme": "Gouvernement",
           "texte": "Nommer un « gouvernement commando » pour lancer les réformes économiques.",
           "source": "https://www.lagazettefrance.fr/article/presidentielle-s-il-est-elu-david-lisnard-promet-un-gouvernement-commando"
+        },
+        {
+          "theme": "Protection sociale et école",
+          "texte": "Mise en concurrence de la Sécurité sociale avec le privé ; un chèque-éducation ; des enseignants sous contrat (selon l'AFP).",
+          "source": "https://www.dhnet.be/dernieres-depeches/2026/12/07/presidentielle-haro-sur-le-liberal-lisnard-propulse-troisieme-homme-BRK2DJKEHVCZNISKRXESNLLZ74/"
         }
       ],
       "liens": [
@@ -1014,7 +1031,8 @@
         "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-candidat-de-l-automne-ou-ascension-durable-445996",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-jai-mon-plan-qui-est-prevu-depuis-le-depart-de-facon-minutieuse-defend-david-lisnard",
         "https://www.publicsenat.fr/actualites/politique/de-15-a-20-senateurs-derriere-david-lisnard-qui-sont-les-soutiens-du-candidat-nouvelle-energie-au-senat",
-        "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
+        "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard",
+        "https://www.dhnet.be/dernieres-depeches/2026/12/07/presidentielle-haro-sur-le-liberal-lisnard-propulse-troisieme-homme-BRK2DJKEHVCZNISKRXESNLLZ74/"
       ]
     },
     {
@@ -1071,7 +1089,8 @@
       "declaration": "Candidature déclarée le 3 mai 2026 — sa quatrième, après 2012, 2017 et 2022. Le 30 novembre 2026, Marine Tondelier (Les Écologistes) annonce un projet d'accord pour soutenir sa candidature, soumis au vote des adhérents écologistes du 10 au 13 décembre.",
       "parcours": [
         "2022 : 3e au premier tour avec 21,84 %",
-        "Projet d'accord avec Les Écologistes : 95 circonscriptions réservées aux Écologistes aux législatives, selon Public Sénat (1er décembre 2026)"
+        "Projet d'accord avec Les Écologistes : 95 circonscriptions réservées aux Écologistes aux législatives, selon Public Sénat (1er décembre 2026)",
+        "Meetings annoncés le 13 décembre 2026 au Robert (Martinique) et le 17 décembre 2026 à Capesterre-Belle-Eau (Guadeloupe), selon son agenda de campagne"
       ],
       "propositions": [
         {
@@ -1126,7 +1145,8 @@
         "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-la-france-insoumise-446134",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi",
         "https://lcp.fr/actualites/en-meeting-au-havre-jean-luc-melenchon-defie-edouard-philippe-mais-lfi-a-deja-un-autre",
-        "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+        "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+        "https://melenchon2027.fr/agenda-de-campagne/"
       ]
     },
     {
