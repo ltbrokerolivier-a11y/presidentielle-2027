@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-10",
+    "derniere_mise_a_jour": "2026-12-11",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -59,8 +59,18 @@
   "actualites": [
     {
       "date": "2026-12-10",
+      "texte": "Lors de sa conférence de presse annuelle, Vladimir Poutine se dit prêt à rétablir des relations avec la France après la présidentielle ; il affirme que certains candidats y sont favorables, sans en citer aucun (Reuters).",
+      "source": "https://www.boursorama.com/actualite-economique/actualites/poutine-se-dit-pret-a-retablir-les-relations-avec-la-france-apres-la-presidentielle-953346415a886f5ec6db9872b4cec2e2"
+    },
+    {
+      "date": "2026-12-10",
       "texte": "Les adhérents des Écologistes votent par voie électronique jusqu'au dimanche 13 décembre (9 h) sur l'accord avec La France insoumise : soutien à Jean-Luc Mélenchon, 95 circonscriptions attribuées aux Écologistes pour les législatives (AFP).",
       "source": "https://www.sudradio.fr/societe/les-ecologistes-votent-jusqua-dimanche-sur-laccord-de-coalition-avec-lfi"
+    },
+    {
+      "date": "2026-12-09",
+      "texte": "Dates du scrutin : selon l'AFP, la décision du gouvernement est attendue fin janvier ou tout début février 2027. Bruno Retailleau et David Lisnard saluent les nouvelles consultations ; LFI n'est pas favorable à un changement.",
+      "source": "https://www.sudradio.fr/societe/le-gouvernement-ouvre-la-voie-a-une-modification-des-dates-de-la-presidentielle"
     },
     {
       "date": "2026-12-09",
@@ -246,16 +256,6 @@
       "date": "2026-11-30",
       "texte": "Marine Tondelier retire sa candidature et annonce sur France 2 un projet d'accord entre Les Écologistes et La France insoumise pour soutenir Jean-Luc Mélenchon ; vote des adhérents du 10 au 13 décembre.",
       "source": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-la-france-insoumise-446134"
-    },
-    {
-      "date": "2026-11-30",
-      "texte": "Le projet d'accord Écologistes-LFI prévoit des candidatures communes aux législatives ; Yannick Jadot quitte Les Écologistes ; Delphine Batho critique l'accord et appelle à la soutenir.",
-      "source": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean"
-    },
-    {
-      "date": "2026-11-30",
-      "texte": "Gérard Larcher réunit au Sénat Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard ; à l'issue du dîner, il indique que les divergences demeurent.",
-      "source": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html"
     }
   ],
   "candidats": [
@@ -1074,21 +1074,28 @@
       "nom": "Mathieu",
       "parti": "Sans étiquette",
       "statut": "declare",
-      "fonction": "Ingénieur, connu pour avoir traversé la France à vélo",
-      "declaration": "Candidature déclarée.",
+      "fonction": "Enseignant (sciences et mathématiques), ingénieur en agroalimentaire de formation",
+      "declaration": "Candidat indépendant, sans parti ; cherche à réunir les 500 parrainages.",
       "parcours": [
-        "Ingénieur de formation ; s'est fait connaître en sillonnant la France à vélo"
+        "Ingénieur en agroalimentaire de formation, a enseigné les sciences et les mathématiques",
+        "Tour de France à vélo de plus de 12 000 km, commencé le 30 mars 2026, fin prévue début mars 2027, pour rencontrer des maires sans étiquette"
       ],
       "propositions": [
         {
           "theme": "Institutions",
-          "texte": "Programme centré sur la démocratie directe.",
-          "source": "https://www.candidatspresidentielles2027.fr/"
+          "texte": "Développer les conventions citoyennes de 150 personnes tirées au sort, qui prendraient des décisions à la place du Parlement.",
+          "source": "https://www.sudradio.fr/sud-radio/presidentielle-2027-un-professeur-sillonne-la-france-a-velo-en-quete-des-500-parrainages"
+        },
+        {
+          "theme": "Institutions",
+          "texte": "Programme rédigé de façon collaborative : chacun peut proposer des modifications.",
+          "source": "https://www.sudradio.fr/sud-radio/presidentielle-2027-un-professeur-sillonne-la-france-a-velo-en-quete-des-500-parrainages"
         }
       ],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
-        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque"
+        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque",
+        "https://www.sudradio.fr/sud-radio/presidentielle-2027-un-professeur-sillonne-la-france-a-velo-en-quete-des-500-parrainages"
       ]
     },
     {
@@ -1461,6 +1468,7 @@
       "declaration": "Candidature annoncée au Parisien le 9 novembre 2026 ; se dit « ni de droite, ni de gauche ».",
       "parcours": [
         "Le 25 novembre 2026 au Salon des maires, s'exprime sur l'Ukraine et sur le calendrier de l'élection",
+        "Le 25 novembre 2026, déclare avoir déjà plus de 100 parrainages d'élus, sur les 500 nécessaires",
         "Le 2 décembre 2026, dément tout retrait de sa candidature"
       ],
       "propositions": [
@@ -1479,7 +1487,8 @@
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://lcp.fr/actualites/presidentielle-2027-l-ukraine-ce-n-est-pas-notre-guerre-declare-teddy-riner-445612",
         "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html",
-        "https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152"
+        "https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152",
+        "https://www.sudradio.fr/sud-radio/parrainages-russie-ukraine-dates-de-la-presidentielle-riner-montre-les-muscles"
       ]
     },
     {
