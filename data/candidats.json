@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-11",
+    "derniere_mise_a_jour": "2026-12-12",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -57,6 +57,36 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2026-12-12",
+      "texte": "Marine Le Pen se rend à Mayotte du 12 au 14 décembre, pour le deuxième anniversaire du cyclone Chido, puis à La Réunion du 14 au 16 décembre. Jean-Luc Mélenchon prévoit des meetings en Martinique et en Guadeloupe (Euronews).",
+      "source": "https://fr.euronews.com/2026/12/11/outre-mer-macron-fait-ses-adieux-melenchon-et-le-pen-a-la-conquete-des-voix"
+    },
+    {
+      "date": "2026-12-12",
+      "texte": "Édouard Philippe tient une réunion publique près de Rennes le samedi 12 décembre (Ouest-France).",
+      "source": "https://ouest-france.fr/elections/presidentielle/presidentielle-2027-le-candidat-edouard-philippe-va-tenir-une-reunion-publique-pres-de-rennes-ce-samedi-12-decembre-631adf6e-f3b6-11f1-9da8-b471bf7a4477"
+    },
+    {
+      "date": "2026-12-11",
+      "texte": "Gabriel Attal en déplacement dans la Manche (Granville, Gouville-sur-Mer, Coutances) le vendredi 11 décembre (Ouest-France).",
+      "source": "https://ouest-france.fr/elections/presidentielle/presidentielle-2027-apres-granville-le-candidat-gabriel-attal-se-rendra-a-gouville-sur-mer-et-coutances-ce-vendredi-11-decembre-e7dbf0e6-f3eb-11f1-af69-3079f260c458"
+    },
+    {
+      "date": "2026-12-11",
+      "texte": "Bruno Retailleau en déplacement en Normandie le vendredi 11 décembre, avec des étapes en Seine-Maritime et dans le Calvados (Ouest-France).",
+      "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-candidat-bruno-retailleau-attendu-en-normandie-ce-vendredi-avec-des-etapes-en-seine-maritime-et-dans-le-calvados-68f39b4c-f406-11f1-af69-3079f260c458"
+    },
+    {
+      "date": "2026-12-10",
+      "texte": "David Lisnard, invité de « L'heure de vérité » sur France 2, détaille des propositions (200 milliards d'euros de baisse de la dépense publique sur le quinquennat, 100 000 titres de séjour par an) et annonce un meeting à Lyon le 13 décembre (AFP).",
+      "source": "https://www.sudradio.fr/societe/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes"
+    },
+    {
+      "date": "2026-12-10",
+      "texte": "Sécurité sociale : l'équipe de David Lisnard parle de « mise en concurrence, pas une suppression » ; son programme officiel est attendu en janvier (LCP).",
+      "source": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580"
+    },
     {
       "date": "2026-12-10",
       "texte": "Lors de sa conférence de presse annuelle, Vladimir Poutine se dit prêt à rétablir des relations avec la France après la présidentielle ; il affirme que certains candidats y sont favorables, sans en citer aucun (Reuters).",
@@ -226,36 +256,6 @@
       "date": "2026-12-01",
       "texte": "Dominique de Villepin, sur LCP, propose un impôt plus progressif et une bourse donnant une part d'héritage à ceux qui n'en ont pas.",
       "source": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver"
-    },
-    {
-      "date": "2026-12-01",
-      "texte": "Selon Public Sénat, le projet d'accord Écologistes-LFI (13 pages) réserverait 95 circonscriptions aux Écologistes aux législatives ; la question de l'OTAN serait tranchée par l'Assemblée nationale.",
-      "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi"
-    },
-    {
-      "date": "2026-12-01",
-      "texte": "Fabien Roussel publie une lettre ouverte adressée aux électeurs de gauche qu'il décrit comme « déçus ».",
-      "source": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html"
-    },
-    {
-      "date": "2026-12-01",
-      "texte": "Emmanuel Macron appelle Donald Trump à ne pas s'ingérer dans l'élection présidentielle française.",
-      "source": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html"
-    },
-    {
-      "date": "2026-12-01",
-      "texte": "Raphaël Glucksmann propose de créer des « couscous de la République ».",
-      "source": "https://www.europe1.fr/societe/raphael-glucksmann-propose-le-couscous-de-la-republique-on-est-dans-la-caricature-identitaire-deplore-une-auditrice-1248686"
-    },
-    {
-      "date": "2026-12-01",
-      "texte": "Après le dîner au Sénat : Gabriel Attal, David Lisnard et Bruno Retailleau sont favorables à une primaire ; Édouard Philippe s'y oppose et se dit favorable à des débats à quatre.",
-      "source": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
-    },
-    {
-      "date": "2026-11-30",
-      "texte": "Marine Tondelier retire sa candidature et annonce sur France 2 un projet d'accord entre Les Écologistes et La France insoumise pour soutenir Jean-Luc Mélenchon ; vote des adhérents du 10 au 13 décembre.",
-      "source": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-la-france-insoumise-446134"
     }
   ],
   "candidats": [
@@ -882,7 +882,7 @@
       "declaration": "Candidature annoncée le 7 juillet 2026 au 20 h de TF1, après la réduction de sa peine d'inéligibilité par la cour d'appel de Paris.",
       "parcours": [
         "Situation judiciaire : condamnée dans l'affaire des assistants parlementaires, elle s'est pourvue en cassation ; la décision d'appel lui permet d'être candidate.",
-        "Annonce un déplacement à La Réunion puis à Mayotte à la mi-décembre 2026",
+        "Déplacement à Mayotte du 12 au 14 décembre 2026 (deuxième anniversaire du cyclone Chido), puis à La Réunion du 14 au 16 décembre (Euronews, Le Journal de Mayotte)",
         "Le 6 décembre 2026, discours au festival Atreju (Rome), rassemblement annuel de Fratelli d'Italia"
       ],
       "propositions": [
@@ -955,6 +955,11 @@
           "theme": "Banques",
           "texte": "Gratuité des services bancaires essentiels (compte avec carte, retraits dans tous les distributeurs, virements, prélèvements) par une loi après six mois de concertation ; interdiction des frais sur les incidents mineurs ; encadrement de la hausse annuelle des tarifs ; rétablissement des petits découverts de 200 euros ; obligation de rémunérer les comptes courants ; versement des prestations sociales le 1er du mois.",
           "source": "https://www.moneyvox.fr/tarif-bancaire/actualites/111615/banques-marine-le-pen-veut-interdire-les-frais-abusifs-et-remunerer-les-comptes-courants"
+        },
+        {
+          "theme": "Nationalité",
+          "texte": "Suppression du droit du sol à Mayotte et sur l'ensemble du territoire (selon Euronews).",
+          "source": "https://fr.euronews.com/2026/12/11/outre-mer-macron-fait-ses-adieux-melenchon-et-le-pen-a-la-conquete-des-voix"
         }
       ],
       "sources": [
@@ -965,7 +970,9 @@
         "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
         "https://lcp.fr/actualites/pourquoi-le-deplacement-de-marine-le-pen-a-rome-signe-un-rapprochement-avec-giorgia",
         "https://www.ansa.it/sito/notizie/politica/2026/12/06/standing-ovation-per-le-pen-sul-palco-di-atreju-meloni-in-platea_e13ba98a-4678-496d-a465-a6d583ee4432.html",
-        "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+        "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+        "https://fr.euronews.com/2026/12/11/outre-mer-macron-fait-ses-adieux-melenchon-et-le-pen-a-la-conquete-des-voix",
+        "https://lejournaldemayotte.yt/articles/marine-le-pen-attendue-a-mayotte-sur-fond-de-revendications-migratoires-et-securitaires"
       ]
     },
     {
@@ -996,7 +1003,8 @@
         "Le 26 novembre 2026, huit députés du groupe Droite républicaine annoncent leur soutien dans une tribune publiée par Paris Match",
         "Le 26 novembre 2026, annonce qu'il se mettra temporairement en retrait de la présidence de l'AMF pendant la campagne (modalités fixées lors d'un bureau le 15 décembre)",
         "Le 30 novembre 2026, au dîner organisé par Gérard Larcher, maintient son appel à une primaire ouverte (Public Sénat)",
-        "Le 7 décembre 2026, les maires de Manosque et de Briançon annoncent leur soutien (Sud Radio)"
+        "Le 7 décembre 2026, les maires de Manosque et de Briançon annoncent leur soutien (Sud Radio)",
+        "Le 10 décembre 2026, invité de « L'heure de vérité » sur France 2 ; grand meeting annoncé à Lyon le dimanche 13 décembre (AFP)"
       ],
       "propositions": [
         {
@@ -1028,6 +1036,16 @@
           "theme": "Protection sociale et école",
           "texte": "Mise en concurrence de la Sécurité sociale avec le privé ; un chèque-éducation ; des enseignants sous contrat (selon l'AFP).",
           "source": "https://www.dhnet.be/dernieres-depeches/2026/12/07/presidentielle-haro-sur-le-liberal-lisnard-propulse-troisieme-homme-BRK2DJKEHVCZNISKRXESNLLZ74/"
+        },
+        {
+          "theme": "Immigration et nationalité",
+          "texte": "Limiter les titres de séjour à 100 000 par an ; retirer la nationalité aux binationaux naturalisés récemment auteurs de délits « graves et répétés » (AFP).",
+          "source": "https://www.sudradio.fr/societe/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes"
+        },
+        {
+          "theme": "Finances publiques",
+          "texte": "Réduire la dépense publique de 200 milliards d'euros sur le quinquennat ; désindexation « partielle et provisoire » des retraites au-dessus de 2 200 euros (AFP, 10 décembre 2026).",
+          "source": "https://www.sudradio.fr/societe/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes"
         }
       ],
       "liens": [
@@ -1044,7 +1062,9 @@
         "https://www.publicsenat.fr/actualites/politique/de-15-a-20-senateurs-derriere-david-lisnard-qui-sont-les-soutiens-du-candidat-nouvelle-energie-au-senat",
         "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard",
         "https://www.dhnet.be/dernieres-depeches/2026/12/07/presidentielle-haro-sur-le-liberal-lisnard-propulse-troisieme-homme-BRK2DJKEHVCZNISKRXESNLLZ74/",
-        "https://www.sudradio.fr/politique/des-maires-annoncent-leur-ralliement-a-david-lisnard"
+        "https://www.sudradio.fr/politique/des-maires-annoncent-leur-ralliement-a-david-lisnard",
+        "https://www.sudradio.fr/societe/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes",
+        "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580"
       ]
     },
     {
