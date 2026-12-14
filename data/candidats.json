@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-13",
+    "derniere_mise_a_jour": "2026-12-14",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -22,8 +22,8 @@
     },
     {
       "date": "2026-12-13",
-      "label": "Fin du vote des adhérents des Écologistes (10-13 décembre) sur le projet d'accord avec La France insoumise",
-      "source": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean"
+      "label": "Vote des adhérents des Écologistes (10-13 décembre) : accord avec La France insoumise approuvé à 67 %",
+      "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
     },
     {
       "date": "2027-01-15",
@@ -59,13 +59,28 @@
   "actualites": [
     {
       "date": "2026-12-13",
-      "texte": "David Lisnard tient son premier grand meeting de campagne à Eurexpo (Chassieu, près de Lyon) ; plus de 10 000 personnes sont attendues selon les organisateurs (Lyonmag).",
-      "source": "https://www.lyonmag.com/article/155340/presidentielle-david-lisnard-pousse-les-murs-d-eurexpo-les-inscriptions-pour-son-meeting-rouvrent"
+      "texte": "Les adhérents des Écologistes approuvent l'accord de coalition avec La France insoumise et le soutien à Jean-Luc Mélenchon : 67 % pour, 33 % contre, avec 75 % de participation (Public Sénat).",
+      "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
     },
     {
       "date": "2026-12-13",
-      "texte": "Fin du vote des adhérents des Écologistes (dimanche 9 h) sur l'accord avec La France insoumise ; résultat attendu dans la matinée.",
-      "source": "https://www.sudradio.fr/societe/presidentielle-melenchon-entame-vendredi-son-etape-antillaise"
+      "texte": "Premier grand meeting de David Lisnard à Eurexpo (Chassieu) : environ 15 000 personnes selon Reuters. Il présente des propositions sur la CSG, les impôts de production, les 35 heures, les retraites et l'immigration.",
+      "source": "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54"
+    },
+    {
+      "date": "2026-12-13",
+      "texte": "À Bouéni (Mayotte), deux ans après le cyclone Chido, Marine Le Pen présente des propositions sur l'eau potable, l'immigration, la sécurité et les relations avec les Comores (Le Journal de Mayotte).",
+      "source": "https://lejournaldemayotte.yt/articles/marine-le-pen-a-boueni-un-discours-axe-sur-limmigration-la-securite-et-la-crise-de-leau-a-mayotte"
+    },
+    {
+      "date": "2026-12-13",
+      "texte": "Jean-Luc Mélenchon tient un meeting au Robert (Martinique), en clôture du congrès du mouvement Péyi-A ; sa tournée aux Antilles se poursuit jusqu'au 19 décembre (RCI).",
+      "source": "https://rci.fm/martinique/infos/Politique/Accueilli-laeroport-Aime-Cesaire-Jean-Luc-Melenchon-lance-sa-tournee-antillaise-en"
+    },
+    {
+      "date": "2026-12-13",
+      "texte": "David Lisnard tient son premier grand meeting de campagne à Eurexpo (Chassieu, près de Lyon) ; plus de 10 000 personnes sont attendues selon les organisateurs (Lyonmag).",
+      "source": "https://www.lyonmag.com/article/155340/presidentielle-david-lisnard-pousse-les-murs-d-eurexpo-les-inscriptions-pour-son-meeting-rouvrent"
     },
     {
       "date": "2026-12-12",
@@ -81,6 +96,11 @@
       "date": "2026-12-12",
       "texte": "Édouard Philippe tient une réunion publique près de Rennes le samedi 12 décembre (Ouest-France).",
       "source": "https://ouest-france.fr/elections/presidentielle/presidentielle-2027-le-candidat-edouard-philippe-va-tenir-une-reunion-publique-pres-de-rennes-ce-samedi-12-decembre-631adf6e-f3b6-11f1-9da8-b471bf7a4477"
+    },
+    {
+      "date": "2026-12-11",
+      "texte": "Laurence Fautra, maire de Décines-Charpieu et vice-présidente de la Métropole de Lyon, annonce son soutien à David Lisnard (Lyonmag).",
+      "source": "https://www.lyonmag.com/article/155412/laurence-fautra-soutient-david-lisnard-et-le-rejoindra-dimanche-a-eurexpo"
     },
     {
       "date": "2026-12-11",
@@ -236,26 +256,6 @@
       "date": "2026-12-03",
       "texte": "Valérie Pécresse renouvelle son soutien à Bruno Retailleau. Selon Public Sénat, Édouard Philippe et Bruno Retailleau ont accepté le principe d'un débat ; David Lisnard le conditionne à une primaire.",
       "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-notre-devoir-cest-deliminer-melenchon-au-premier-tour-et-marine-le-pen-au-second-martele-valerie-pecresse"
-    },
-    {
-      "date": "2026-12-03",
-      "texte": "Selon Le Figaro, cité par Public Sénat, Gérard Larcher a réuni mercredi soir plusieurs figures de la droite et du centre pour un nouveau dîner au Palais du Luxembourg.",
-      "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-notre-devoir-cest-deliminer-melenchon-au-premier-tour-et-marine-le-pen-au-second-martele-valerie-pecresse"
-    },
-    {
-      "date": "2026-12-03",
-      "texte": "Fabien Roussel affirme sur France 2 qu'il sera présent au premier tour de l'élection, quoi qu'il arrive.",
-      "source": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html"
-    },
-    {
-      "date": "2026-12-02",
-      "texte": "Gabriel Attal présente son programme (74 engagements, livret de 70 pages) et fixe à Noël l'échéance pour choisir un mode de départage à droite et au centre ; il propose une réunion en janvier des candidats qui refusent le RN et LFI.",
-      "source": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne"
-    },
-    {
-      "date": "2026-12-02",
-      "texte": "Gabriel Attal (HEC Débats / Public Sénat) estime que sans l'accord d'Édouard Philippe, la primaire de la droite et du centre n'aura pas lieu ; il rejette l'idée d'y intégrer Éric Zemmour.",
-      "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-si-edouard-philippe-ne-veut-pas-de-la-primaire-la-primaire-naura-pas-lieu-estime-gabriel-attal"
     }
   ],
   "candidats": [
@@ -884,7 +884,7 @@
       "declaration": "Candidature annoncée le 7 juillet 2026 au 20 h de TF1, après la réduction de sa peine d'inéligibilité par la cour d'appel de Paris.",
       "parcours": [
         "Situation judiciaire : condamnée dans l'affaire des assistants parlementaires, elle s'est pourvue en cassation ; la décision d'appel lui permet d'être candidate.",
-        "Déplacement à Mayotte du 12 au 14 décembre 2026 (deuxième anniversaire du cyclone Chido), puis à La Réunion du 14 au 16 décembre (Euronews, Le Journal de Mayotte)",
+        "Déplacement à Mayotte du 12 au 14 décembre 2026 (deuxième anniversaire du cyclone Chido), avec un discours à Bouéni le 13 décembre, puis à La Réunion du 14 au 16 décembre (Euronews, Le Journal de Mayotte)",
         "Le 6 décembre 2026, discours au festival Atreju (Rome), rassemblement annuel de Fratelli d'Italia"
       ],
       "propositions": [
@@ -967,6 +967,21 @@
           "theme": "Mayotte",
           "texte": "Accélérer la reconstruction après le cyclone Chido et l'indemnisation des victimes ; eau potable : réparation des réseaux, modernisation des usines, retenues, forages et dessalement.",
           "source": "https://www.mayottehebdo.com/actualite/politique/presidentielle-2027-marine-le-pen-devoile-ses-priorites-pour-les-outre-mer-et-mayotte/"
+        },
+        {
+          "theme": "Mayotte",
+          "texte": "Retour de l'eau potable partout en 18 mois, avec une « dotation d'État pour l'eau » dans les outre-mer dès la loi de finances rectificative 2027 ; un hôpital pédiatrique à Mamoudzou et un port de pêche à M'tsapéré.",
+          "source": "https://www.lalibre.be/dernieres-depeches/2026/12/13/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-SSBLYQ3BOBBWDCALMFMJPVH3SQ/"
+        },
+        {
+          "theme": "Mayotte et Comores",
+          "texte": "Une frégate de la Marine nationale entre Mayotte et Anjouan ; blocage des aides françaises aux Comores tant qu'elles ne coopèrent pas sur les réadmissions ; intégration de Mayotte à la Commission de l'océan Indien.",
+          "source": "https://lejournaldemayotte.yt/articles/marine-le-pen-a-boueni-un-discours-axe-sur-limmigration-la-securite-et-la-crise-de-leau-a-mayotte"
+        },
+        {
+          "theme": "Europe",
+          "texte": "Refus que l'actuel président signe le prochain cadre financier pluriannuel de l'Union européenne, qui doit revenir selon elle à son successeur.",
+          "source": "https://lejournaldemayotte.yt/articles/marine-le-pen-a-boueni-un-discours-axe-sur-limmigration-la-securite-et-la-crise-de-leau-a-mayotte"
         }
       ],
       "sources": [
@@ -980,7 +995,9 @@
         "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
         "https://fr.euronews.com/2026/12/11/outre-mer-macron-fait-ses-adieux-melenchon-et-le-pen-a-la-conquete-des-voix",
         "https://lejournaldemayotte.yt/articles/marine-le-pen-attendue-a-mayotte-sur-fond-de-revendications-migratoires-et-securitaires",
-        "https://www.mayottehebdo.com/actualite/politique/presidentielle-2027-marine-le-pen-devoile-ses-priorites-pour-les-outre-mer-et-mayotte/"
+        "https://www.mayottehebdo.com/actualite/politique/presidentielle-2027-marine-le-pen-devoile-ses-priorites-pour-les-outre-mer-et-mayotte/",
+        "https://lejournaldemayotte.yt/articles/marine-le-pen-a-boueni-un-discours-axe-sur-limmigration-la-securite-et-la-crise-de-leau-a-mayotte",
+        "https://www.lalibre.be/dernieres-depeches/2026/12/13/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-SSBLYQ3BOBBWDCALMFMJPVH3SQ/"
       ]
     },
     {
@@ -1013,7 +1030,7 @@
         "Le 30 novembre 2026, au dîner organisé par Gérard Larcher, maintient son appel à une primaire ouverte (Public Sénat)",
         "Le 7 décembre 2026, les maires de Manosque et de Briançon annoncent leur soutien (Sud Radio)",
         "Le 10 décembre 2026, invité de « L'heure de vérité » sur France 2 ; grand meeting annoncé à Lyon le dimanche 13 décembre (AFP)",
-        "Premier grand meeting de campagne le dimanche 13 décembre 2026 à Eurexpo (Chassieu, près de Lyon), plus de 10 000 personnes attendues selon les organisateurs (Lyonmag)"
+        "Premier grand meeting de campagne le 13 décembre 2026 à Eurexpo (Chassieu, près de Lyon) : environ 15 000 personnes selon Reuters ; soutien de Laurence Fautra, maire de Décines-Charpieu (Lyonmag)"
       ],
       "propositions": [
         {
@@ -1055,6 +1072,36 @@
           "theme": "Finances publiques",
           "texte": "Réduire la dépense publique de 200 milliards d'euros sur le quinquennat ; désindexation « partielle et provisoire » des retraites au-dessus de 2 200 euros (AFP, 10 décembre 2026).",
           "source": "https://www.sudradio.fr/societe/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes"
+        },
+        {
+          "theme": "Fiscalité",
+          "texte": "Baisse de 3 points de CSG pour les actifs ; division par deux des impôts de production (suppression de la C3S et de la CVAE).",
+          "source": "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54"
+        },
+        {
+          "theme": "Travail et entreprises",
+          "texte": "Un an sans cotisations sociales pour les jeunes entrepreneurs ; sortie du cadre des 35 heures ; contrat de travail unique à droits croissants.",
+          "source": "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54"
+        },
+        {
+          "theme": "Protection sociale et santé",
+          "texte": "Allocation sociale unique plafonnée ; suppression des agences régionales de santé (ARS) et d'une partie des agences et opérateurs de l'État.",
+          "source": "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027"
+        },
+        {
+          "theme": "Immigration",
+          "texte": "Prestations sociales conditionnées à dix ans de présence régulière ; retrait du titre de séjour après six mois de chômage ; immigration par quotas.",
+          "source": "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54"
+        },
+        {
+          "theme": "Justice",
+          "texte": "Fin de l'excuse de minorité à partir de 13 ans ; exécution des peines courtes.",
+          "source": "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54"
+        },
+        {
+          "theme": "Institutions",
+          "texte": "Réformes par ordonnances, décrets et référendums dans les 200 premiers jours ; référendums sur l'immigration et l'organisation territoriale ; inscription de la subsidiarité dans la Constitution.",
+          "source": "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54"
         }
       ],
       "liens": [
@@ -1074,7 +1121,10 @@
         "https://www.sudradio.fr/politique/des-maires-annoncent-leur-ralliement-a-david-lisnard",
         "https://www.sudradio.fr/societe/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes",
         "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580",
-        "https://www.lyonmag.com/article/155340/presidentielle-david-lisnard-pousse-les-murs-d-eurexpo-les-inscriptions-pour-son-meeting-rouvrent"
+        "https://www.lyonmag.com/article/155340/presidentielle-david-lisnard-pousse-les-murs-d-eurexpo-les-inscriptions-pour-son-meeting-rouvrent",
+        "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54",
+        "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+        "https://www.lyonmag.com/article/155412/laurence-fautra-soutient-david-lisnard-et-le-rejoindra-dimanche-a-eurexpo"
       ]
     },
     {
@@ -1135,12 +1185,13 @@
       "parti": "La France insoumise",
       "statut": "declare",
       "fonction": "Fondateur de La France insoumise",
-      "declaration": "Candidature déclarée le 3 mai 2026 — sa quatrième, après 2012, 2017 et 2022. Le 30 novembre 2026, Marine Tondelier (Les Écologistes) annonce un projet d'accord pour soutenir sa candidature, soumis au vote des adhérents écologistes du 10 au 13 décembre.",
+      "declaration": "Candidature déclarée le 3 mai 2026 — sa quatrième, après 2012, 2017 et 2022. Le 30 novembre 2026, Marine Tondelier (Les Écologistes) annonce un projet d'accord pour soutenir sa candidature, approuvé le 13 décembre 2026 par 67 % des adhérents écologistes (participation 75 %).",
       "parcours": [
         "2022 : 3e au premier tour avec 21,84 %",
-        "Projet d'accord avec Les Écologistes : 95 circonscriptions réservées aux Écologistes aux législatives, selon Public Sénat (1er décembre 2026)",
+        "Accord avec Les Écologistes : 95 circonscriptions réservées aux Écologistes aux législatives ; approuvé le 13 décembre 2026 par 67 % des adhérents des Écologistes (Public Sénat)",
         "Meetings annoncés le 13 décembre 2026 au Robert (Martinique) et le 17 décembre 2026 à Capesterre-Belle-Eau (Guadeloupe), selon son agenda de campagne",
-        "Arrivé en Martinique le vendredi 11 décembre 2026, accompagné de Mathilde Panot et Manuel Bompard ; visite à La Réunion prévue début 2027 (AFP)"
+        "Arrivé en Martinique le vendredi 11 décembre 2026, accompagné de Mathilde Panot et Manuel Bompard ; visite à La Réunion prévue début 2027 (AFP)",
+        "Meeting le 13 décembre 2026 au Robert (Martinique), en clôture du congrès de Péyi-A ; tournée aux Antilles jusqu'au 19 décembre (RCI)"
       ],
       "propositions": [
         {
@@ -1197,7 +1248,9 @@
         "https://lcp.fr/actualites/en-meeting-au-havre-jean-luc-melenchon-defie-edouard-philippe-mais-lfi-a-deja-un-autre",
         "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
         "https://melenchon2027.fr/agenda-de-campagne/",
-        "https://www.sudradio.fr/societe/presidentielle-melenchon-entame-vendredi-son-etape-antillaise"
+        "https://www.sudradio.fr/societe/presidentielle-melenchon-entame-vendredi-son-etape-antillaise",
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+        "https://rci.fm/martinique/infos/Politique/Accueilli-laeroport-Aime-Cesaire-Jean-Luc-Melenchon-lance-sa-tournee-antillaise-en"
       ]
     },
     {
@@ -1722,7 +1775,7 @@
     {
       "nom": "Marine Tondelier",
       "parti": "Les Écologistes",
-      "texte": "Retrait le 30 novembre 2026 : annonce un projet d'accord entre Les Écologistes et La France insoumise pour soutenir Jean-Luc Mélenchon. Vote des adhérents du 10 au 13 décembre 2026.",
+      "texte": "Retrait le 30 novembre 2026 : annonce un accord entre Les Écologistes et La France insoumise pour soutenir Jean-Luc Mélenchon. Accord approuvé le 13 décembre 2026 par 67 % des adhérents (participation 75 %).",
       "source": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-la-france-insoumise-446134"
     },
     {
