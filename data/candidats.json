@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-14",
+    "derniere_mise_a_jour": "2026-12-15",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -57,6 +57,26 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2026-12-14",
+      "texte": "Gabriel Attal prend acte, dans un entretien au Figaro, de l'absence de primaire de la droite et du centre ; il maintient sa candidature et exclut un ralliement à Édouard Philippe (Europe 1 avec AFP).",
+      "source": "https://www.europe1.fr/politique/presidentielle-gabriel-attal-prend-acte-de-labsence-de-primaire-et-entend-maintenir-sa-candidature-1258004"
+    },
+    {
+      "date": "2026-12-14",
+      "texte": "François Bayrou (MoDem), sur RTL, dit espérer de nouveaux candidats au centre en janvier ; il exclut d'être lui-même candidat et se dit en désaccord avec plusieurs propositions de David Lisnard (LCP).",
+      "source": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier"
+    },
+    {
+      "date": "2026-12-14",
+      "texte": "Marine Le Pen commence une visite à La Réunion (14-16 décembre), consacrée notamment à son programme économique (Outre-mer La 1ère).",
+      "source": "https://la1ere.franceinfo.fr/reunion/marine-le-pen-tend-l-oreille-et-deroule-son-programme-economique-pour-son-premier-jour-de-visite-a-la-reunion-1767254.html"
+    },
+    {
+      "date": "2026-12-13",
+      "texte": "Au meeting du Robert (Martinique), Jean-Luc Mélenchon répond aux propositions de David Lisnard et propose un référendum national puis local sur l'indépendance de la Nouvelle-Calédonie (AFP).",
+      "source": "https://www.arabnews.fr/france/en-meeting-depuis-la-martinique-m%C3%A9lenchon-adresse-un-020-%C3%A0-lisnard-3000888"
+    },
     {
       "date": "2026-12-13",
       "texte": "Les adhérents des Écologistes approuvent l'accord de coalition avec La France insoumise et le soutien à Jean-Luc Mélenchon : 67 % pour, 33 % contre, avec 75 % de participation (Public Sénat).",
@@ -236,26 +256,6 @@
       "date": "2026-12-04",
       "texte": "Débat sur l'intelligence artificielle sur BFMTV entre Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, Édouard Philippe et Bruno Retailleau (propositions ajoutées dans leurs fiches).",
       "source": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir"
-    },
-    {
-      "date": "2026-12-03",
-      "texte": "Karim Bouamrane (PS) retire sa candidature et annonce son soutien à Raphaël Glucksmann ; il appelle François Hollande, Bernard Cazeneuve et Christiane Taubira à rejoindre cette campagne.",
-      "source": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
-    },
-    {
-      "date": "2026-12-03",
-      "texte": "Polémique après un appel de Mathilde Panot (LFI), lors d'un meeting à Besançon, à convaincre ses proches de voter pour Jean-Luc Mélenchon ; critiques de Marine Le Pen, Sarah Knafo et du gouvernement, défense de Manuel Bompard.",
-      "source": "https://lcp.fr/actualites/malgre-la-polemique-mathilde-panot-appelle-vraiment-les-enfants-a-convaincre-leurs"
-    },
-    {
-      "date": "2026-12-03",
-      "texte": "Marine Le Pen indique que, si elle est élue, elle reviendrait sur la reconnaissance par la France d'un État de Palestine (échange avec l'Association de la presse diplomatique).",
-      "source": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d"
-    },
-    {
-      "date": "2026-12-03",
-      "texte": "Valérie Pécresse renouvelle son soutien à Bruno Retailleau. Selon Public Sénat, Édouard Philippe et Bruno Retailleau ont accepté le principe d'un débat ; David Lisnard le conditionne à une primaire.",
-      "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-notre-devoir-cest-deliminer-melenchon-au-premier-tour-et-marine-le-pen-au-second-martele-valerie-pecresse"
     }
   ],
   "candidats": [
@@ -276,11 +276,32 @@
           "theme": "Salaires",
           "texte": "SMIC à 2 200 euros net.",
           "source": "https://www.lagazettefrance.fr/article/plus-leon-trotski-que-leon-xiv-premier-meeting-de-campagne-pour-arthaud-et-lo"
+        },
+        {
+          "theme": "Salaires",
+          "texte": "Augmenter les salaires, allocations et pensions et les indexer sur la hausse réelle des prix.",
+          "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf"
+        },
+        {
+          "theme": "Travail",
+          "texte": "Réduire le temps de travail sans perte de salaire et répartir le travail entre tous, avec des embauches dans les hôpitaux, Ehpad, écoles et transports.",
+          "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf"
+        },
+        {
+          "theme": "Entreprises",
+          "texte": "Lever le secret des affaires sur les comptes des grandes entreprises ; exproprier sans indemnité les actionnaires, en commençant par le pétrole et l'armement.",
+          "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf"
+        },
+        {
+          "theme": "Immigration",
+          "texte": "Régulariser tous les sans-papiers ; liberté de circulation et d'installation ; fin des expulsions.",
+          "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf"
         }
       ],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
-        "https://www.lagazettefrance.fr/article/plus-leon-trotski-que-leon-xiv-premier-meeting-de-campagne-pour-arthaud-et-lo"
+        "https://www.lagazettefrance.fr/article/plus-leon-trotski-que-leon-xiv-premier-meeting-de-campagne-pour-arthaud-et-lo",
+        "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf"
       ],
       "liens": [
         {
@@ -326,7 +347,8 @@
       "parcours": [
         "Ancien ministre de l'Éducation nationale",
         "Ancien Premier ministre (2024)",
-        "Le 19 novembre 2026 sur France 2, dit chercher une solution commune avec les candidats de la droite et du centre ; favorable à une primaire fin janvier 2027"
+        "Le 19 novembre 2026 sur France 2, dit chercher une solution commune avec les candidats de la droite et du centre ; favorable à une primaire fin janvier 2027",
+        "Le 14 décembre 2026, dans un entretien au Figaro, prend acte qu'il n'y aura pas de primaire de la droite et du centre et annonce maintenir sa candidature jusqu'au bout ; exclut un ralliement à Édouard Philippe"
       ],
       "propositions": [
         {
@@ -376,7 +398,8 @@
         "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard",
         "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
         "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne",
-        "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+        "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+        "https://www.europe1.fr/politique/presidentielle-gabriel-attal-prend-acte-de-labsence-de-primaire-et-entend-maintenir-sa-candidature-1258004"
       ]
     },
     {
@@ -671,17 +694,31 @@
       "statut": "declare",
       "fonction": "",
       "declaration": "Candidature déclarée.",
-      "parcours": [],
+      "parcours": [
+        "Directeur de campagne : Raul Magni-Berton (selon Solution démocratique)"
+      ],
       "propositions": [
         {
           "theme": "Institutions",
           "texte": "Programme centré sur une seule mesure : le référendum d'initiative citoyenne (RIC).",
           "source": "https://www.candidatspresidentielles2027.fr/"
+        },
+        {
+          "theme": "Institutions",
+          "texte": "Un président qui serait un arbitre impartial plutôt qu'un chef de gouvernement porteur d'un programme.",
+          "source": "https://solutiondemocratique.substack.com/p/president-arbitre-ce-quil-nous-faut"
         }
       ],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
-        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart"
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart",
+        "https://solutiondemocratique.substack.com/p/president-arbitre-ce-quil-nous-faut"
+      ],
+      "liens": [
+        {
+          "label": "Lettre de Solution démocratique",
+          "url": "https://solutiondemocratique.substack.com/"
+        }
       ]
     },
     {
@@ -1233,6 +1270,11 @@
           "theme": "Médias",
           "texte": "Ouvrir les conférences de presse de l'Élysée aux « nouveaux médias » et créateurs de contenu ; un conseil de déontologie doté de pouvoirs réels.",
           "source": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+        },
+        {
+          "theme": "Nouvelle-Calédonie",
+          "texte": "Organiser un référendum dans tout le pays, puis en Nouvelle-Calédonie, pour reposer la question de l'indépendance (annoncé lors du meeting du Robert, Martinique, le 13 décembre 2026).",
+          "source": "https://www.arabnews.fr/france/en-meeting-depuis-la-martinique-m%C3%A9lenchon-adresse-un-020-%C3%A0-lisnard-3000888"
         }
       ],
       "liens": [
@@ -1250,7 +1292,8 @@
         "https://melenchon2027.fr/agenda-de-campagne/",
         "https://www.sudradio.fr/societe/presidentielle-melenchon-entame-vendredi-son-etape-antillaise",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
-        "https://rci.fm/martinique/infos/Politique/Accueilli-laeroport-Aime-Cesaire-Jean-Luc-Melenchon-lance-sa-tournee-antillaise-en"
+        "https://rci.fm/martinique/infos/Politique/Accueilli-laeroport-Aime-Cesaire-Jean-Luc-Melenchon-lance-sa-tournee-antillaise-en",
+        "https://www.arabnews.fr/france/en-meeting-depuis-la-martinique-m%C3%A9lenchon-adresse-un-020-%C3%A0-lisnard-3000888"
       ]
     },
     {
