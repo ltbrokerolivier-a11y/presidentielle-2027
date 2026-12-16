@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-15",
+    "derniere_mise_a_jour": "2026-12-16",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -24,6 +24,11 @@
       "date": "2026-12-13",
       "label": "Vote des adhérents des Écologistes (10-13 décembre) : accord avec La France insoumise approuvé à 67 %",
       "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
+    },
+    {
+      "date": "2026-12-15",
+      "label": "Nouvelle consultation des partis par le ministre de l'Intérieur sur les dates du scrutin (aucune décision annoncée à ce stade)",
+      "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
     },
     {
       "date": "2027-01-15",
@@ -57,6 +62,46 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2026-12-15",
+      "texte": "Le ministre de l'Intérieur Laurent Nuñez reçoit en fin d'après-midi les représentants des partis pour une nouvelle consultation sur les dates du scrutin (18 avril et 2 mai). Aucun détail n'avait filtré le soir même (Ouest-France).",
+      "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
+    },
+    {
+      "date": "2026-12-15",
+      "texte": "Marine Le Pen annonce son deuxième grand meeting de campagne à Vannes le 16 janvier 2027, après celui d'Orléans (Ouest-France).",
+      "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
+    },
+    {
+      "date": "2026-12-15",
+      "texte": "David Lisnard se met en retrait de la présidence de l'Association des maires de France (AMF) à partir du 15 janvier pour faire campagne (Ouest-France).",
+      "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
+    },
+    {
+      "date": "2026-12-15",
+      "texte": "Bruno Retailleau, lors d'une conférence de presse sur la protection de l'enfance, défend la castration chimique pour les délinquants jugés dangereux (Ouest-France).",
+      "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
+    },
+    {
+      "date": "2026-12-15",
+      "texte": "Édouard Philippe exclut de retirer sa candidature et dit vouloir faire campagne de manière « extrêmement déterminée » (Ouest-France).",
+      "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
+    },
+    {
+      "date": "2026-12-15",
+      "texte": "Nicolas Dupont-Aignan indique sur CNews que sa première mesure serait un référendum d'initiative citoyenne (Ouest-France).",
+      "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
+    },
+    {
+      "date": "2026-12-15",
+      "texte": "Les Écologistes annoncent qu'ils prêteront de l'argent à La France insoumise pour la campagne de Jean-Luc Mélenchon ; les discussions sont en cours. Raphaël Glucksmann critique l'alliance LFI-Écologistes sur X (Ouest-France).",
+      "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
+    },
+    {
+      "date": "2026-12-15",
+      "texte": "Teddy Riner publie une lettre dans laquelle il dit avoir « un cap clair » pour sa campagne (Ouest-France).",
+      "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
+    },
     {
       "date": "2026-12-14",
       "texte": "Gabriel Attal prend acte, dans un entretien au Figaro, de l'absence de primaire de la droite et du centre ; il maintient sa candidature et exclut un ralliement à Édouard Philippe (Europe 1 avec AFP).",
@@ -216,46 +261,6 @@
       "date": "2026-12-07",
       "texte": "Gabriel Attal juge la situation « bloquée » sur la primaire de la droite et du centre et se dit favorable à un débat à quatre le 12 janvier, demandé par une tribune de 187 parlementaires. Édouard Philippe refuse la primaire mais accepte des débats ; David Lisnard la conditionne à la présence d'Éric Zemmour.",
       "source": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-et-du-centre-gabriel-attal-denonce-une-situation-bloquee"
-    },
-    {
-      "date": "2026-12-06",
-      "texte": "Au meeting de Paris, Raphaël Glucksmann annonce notamment la suppression du 49.3 et la proportionnelle aux législatives ; son programme complet est annoncé pour le début de 2027.",
-      "source": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne"
-    },
-    {
-      "date": "2026-12-06",
-      "texte": "Raphaël Glucksmann tient son premier grand meeting parisien au Paris Event Center de La Villette, en présence notamment de Jean-Marc Ayrault, Martine Aubry, Bertrand Delanoë, Olivier Faure, Emmanuel Maurel, Jérôme Guedj et Karim Bouamrane.",
-      "source": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un"
-    },
-    {
-      "date": "2026-12-06",
-      "texte": "Marine Le Pen intervient au festival Atreju à Rome (Circo Massimo) sur le thème d'une « renaissance » de l'Europe, en présence de Giorgia Meloni et de Matteo Salvini.",
-      "source": "https://www.ansa.it/sito/notizie/politica/2026/12/06/standing-ovation-per-le-pen-sul-palco-di-atreju-meloni-in-platea_e13ba98a-4678-496d-a465-a6d583ee4432.html"
-    },
-    {
-      "date": "2026-12-06",
-      "texte": "Fabien Roussel tient un meeting à Avion (Pas-de-Calais). Natacha Polony déclare être en train d'atteindre 300 parrainages d'élus.",
-      "source": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html"
-    },
-    {
-      "date": "2026-12-06",
-      "texte": "Selon LCP, Marine Le Pen se rend à Rome à l'invitation de Giorgia Meloni pour intervenir à Atreju, rassemblement annuel de Fratelli d'Italia ; une rencontre avec Matteo Salvini est aussi prévue.",
-      "source": "https://lcp.fr/actualites/pourquoi-le-deplacement-de-marine-le-pen-a-rome-signe-un-rapprochement-avec-giorgia"
-    },
-    {
-      "date": "2026-12-05",
-      "texte": "Jean-Luc Mélenchon tient un meeting au Havre, ville dont Édouard Philippe est le maire.",
-      "source": "https://lcp.fr/actualites/en-meeting-au-havre-jean-luc-melenchon-defie-edouard-philippe-mais-lfi-a-deja-un-autre"
-    },
-    {
-      "date": "2026-12-04",
-      "texte": "Le « Grand Oral de la Jeunesse » prévu le 7 décembre sur LCP et Public Sénat est reporté au 15 janvier 2027 à La Villette.",
-      "source": "https://lcp.fr/presse/communiques-de-presse/les-candidats-face-a-la-presse-presidentielle-lundi-7-decembre-en"
-    },
-    {
-      "date": "2026-12-04",
-      "texte": "Débat sur l'intelligence artificielle sur BFMTV entre Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, Édouard Philippe et Bruno Retailleau (propositions ajoutées dans leurs fiches).",
-      "source": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir"
     }
   ],
   "candidats": [
@@ -409,10 +414,10 @@
       "parti": "Génération Écologie",
       "statut": "declare",
       "fonction": "Présidente de Génération écologie, députée des Deux-Sèvres",
-      "declaration": "Candidature annoncée dans L'Obs le 25 novembre 2025 ; opposée à une primaire de la gauche, ouverte à une primaire entre écologistes.",
+      "declaration": "Candidature annoncée dans L'Obs le 25 novembre 2025, pour lutter contre ce qu'elle appelle la « rikikisation » de l'écologie ; opposée à une primaire de la gauche, ouverte à une primaire entre écologistes.",
       "parcours": [
         "Ancienne membre du Parti socialiste",
-        "Ministre de l'Écologie (2012-2013)",
+        "Ministre de l'Écologie sous la présidence de François Hollande (2012-2013)",
         "Candidate à la primaire écologiste de 2022"
       ],
       "propositions": [],
@@ -659,11 +664,17 @@
           "theme": "Carburants",
           "texte": "Baisser le prix d'environ 50 centimes par litre (suppression des certificats d'économies d'énergie et de la TVA sur cette taxe, baisse des accises de 20 centimes).",
           "source": "https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible"
+        },
+        {
+          "theme": "Institutions",
+          "texte": "Première mesure annoncée : un référendum d'initiative citoyenne (CNews, 15 décembre 2026).",
+          "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
         }
       ],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
-        "https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible"
+        "https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible",
+        "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
       ]
     },
     {
@@ -899,16 +910,33 @@
       "nom": "Lassalle",
       "parti": "Résistons",
       "statut": "declare",
-      "fonction": "Ancien député",
+      "fonction": "Président de Résistons !, ancien député des Pyrénées-Atlantiques",
       "declaration": "Cité par LCP (liste mise à jour le 3 décembre 2026) parmi les candidatures déclarées, sous l'étiquette Résistons ; a lancé une cagnotte pour financer sa campagne.",
       "parcours": [
-        "Deux candidatures présidentielles précédentes"
+        "Maire de Lourdios-Ichère pendant 40 ans",
+        "Député de la 4e circonscription des Pyrénées-Atlantiques pendant 20 ans ; battu au 1er tour des législatives de 2024",
+        "Longtemps à l'UDF puis au MoDem ; fonde Résistons ! en 2016",
+        "Candidat à la présidentielle en 2017 (1,2 %) et 2022 (3,1 %) ; tête de liste aux européennes de 2024 (2,4 %)",
+        "Juillet 2026 : lance une cagnotte pour financer une troisième candidature (Europe 1)"
       ],
-      "propositions": [],
+      "propositions": [
+        {
+          "theme": "Agriculture",
+          "texte": "Un salaire légal d'un Smic pour le conjoint qui tient le foyer ou élève les enfants (propos tenus au Sommet de l'élevage, octobre 2026).",
+          "source": "https://www.pleinchamp.com/actualite/jean-lassalle-agriculteurs-reprenez-vos-reves.-parce-que-les-reves-ca-permet-de-sortir-du-cauchemar"
+        },
+        {
+          "theme": "Agriculture",
+          "texte": "Moins de démarches administratives, des fermes « à taille humaine », une transmission des exploitations facilitée et une relance de l'enseignement agricole.",
+          "source": "https://www.pleinchamp.com/actualite/jean-lassalle-agriculteurs-reprenez-vos-reves.-parce-que-les-reves-ca-permet-de-sortir-du-cauchemar"
+        }
+      ],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque",
-        "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+        "https://www.europe1.fr/politique/presidentielle-jean-lassalle-lance-une-cagnotte-pour-financer-sa-candidature-970134",
+        "https://www.pleinchamp.com/actualite/jean-lassalle-agriculteurs-reprenez-vos-reves.-parce-que-les-reves-ca-permet-de-sortir-du-cauchemar"
       ]
     },
     {
@@ -922,7 +950,8 @@
       "parcours": [
         "Situation judiciaire : condamnée dans l'affaire des assistants parlementaires, elle s'est pourvue en cassation ; la décision d'appel lui permet d'être candidate.",
         "Déplacement à Mayotte du 12 au 14 décembre 2026 (deuxième anniversaire du cyclone Chido), avec un discours à Bouéni le 13 décembre, puis à La Réunion du 14 au 16 décembre (Euronews, Le Journal de Mayotte)",
-        "Le 6 décembre 2026, discours au festival Atreju (Rome), rassemblement annuel de Fratelli d'Italia"
+        "Le 6 décembre 2026, discours au festival Atreju (Rome), rassemblement annuel de Fratelli d'Italia",
+        "Deuxième grand meeting annoncé à Vannes le 16 janvier 2027"
       ],
       "propositions": [
         {
@@ -1034,7 +1063,8 @@
         "https://lejournaldemayotte.yt/articles/marine-le-pen-attendue-a-mayotte-sur-fond-de-revendications-migratoires-et-securitaires",
         "https://www.mayottehebdo.com/actualite/politique/presidentielle-2027-marine-le-pen-devoile-ses-priorites-pour-les-outre-mer-et-mayotte/",
         "https://lejournaldemayotte.yt/articles/marine-le-pen-a-boueni-un-discours-axe-sur-limmigration-la-securite-et-la-crise-de-leau-a-mayotte",
-        "https://www.lalibre.be/dernieres-depeches/2026/12/13/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-SSBLYQ3BOBBWDCALMFMJPVH3SQ/"
+        "https://www.lalibre.be/dernieres-depeches/2026/12/13/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-SSBLYQ3BOBBWDCALMFMJPVH3SQ/",
+        "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
       ]
     },
     {
@@ -1067,7 +1097,8 @@
         "Le 30 novembre 2026, au dîner organisé par Gérard Larcher, maintient son appel à une primaire ouverte (Public Sénat)",
         "Le 7 décembre 2026, les maires de Manosque et de Briançon annoncent leur soutien (Sud Radio)",
         "Le 10 décembre 2026, invité de « L'heure de vérité » sur France 2 ; grand meeting annoncé à Lyon le dimanche 13 décembre (AFP)",
-        "Premier grand meeting de campagne le 13 décembre 2026 à Eurexpo (Chassieu, près de Lyon) : environ 15 000 personnes selon Reuters ; soutien de Laurence Fautra, maire de Décines-Charpieu (Lyonmag)"
+        "Premier grand meeting de campagne le 13 décembre 2026 à Eurexpo (Chassieu, près de Lyon) : environ 15 000 personnes selon Reuters ; soutien de Laurence Fautra, maire de Décines-Charpieu (Lyonmag)",
+        "En retrait de la présidence de l'AMF à partir du 15 janvier 2027 pour faire campagne"
       ],
       "propositions": [
         {
@@ -1161,7 +1192,8 @@
         "https://www.lyonmag.com/article/155340/presidentielle-david-lisnard-pousse-les-murs-d-eurexpo-les-inscriptions-pour-son-meeting-rouvrent",
         "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54",
         "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
-        "https://www.lyonmag.com/article/155412/laurence-fautra-soutient-david-lisnard-et-le-rejoindra-dimanche-a-eurexpo"
+        "https://www.lyonmag.com/article/155412/laurence-fautra-soutient-david-lisnard-et-le-rejoindra-dimanche-a-eurexpo",
+        "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
       ]
     },
     {
@@ -1416,7 +1448,8 @@
         "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-notre-devoir-cest-deliminer-melenchon-au-premier-tour-et-marine-le-pen-au-second-martele-valerie-pecresse",
         "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
-        "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+        "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+        "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
       ]
     },
     {
@@ -1587,6 +1620,11 @@
           "theme": "Finances publiques",
           "texte": "Collectif budgétaire (projet de loi de finances rectificative) en cas d'élection.",
           "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-les-francais-ont-le-droit-de-connaitre-les-propositions-concretes-pas-seulement-les-images-des-uns-et-des-autres-lance-bruno-retailleau"
+        },
+        {
+          "theme": "Justice",
+          "texte": "Castration chimique pour les délinquants jugés dangereux (conférence de presse sur la protection de l'enfance, 15 décembre 2026).",
+          "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
         }
       ],
       "sources": [
@@ -1598,7 +1636,8 @@
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-notre-devoir-cest-deliminer-melenchon-au-premier-tour-et-marine-le-pen-au-second-martele-valerie-pecresse",
         "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
         "https://www.publicsenat.fr/actualites/politique/atteinte-grave-a-la-sincerite-du-scrutin-bruno-retailleau-souhaite-modifier-les-dates-de-lelection-presidentielle",
-        "https://www.publicsenat.fr/actualites/politique/presidentielle-les-francais-ont-le-droit-de-connaitre-les-propositions-concretes-pas-seulement-les-images-des-uns-et-des-autres-lance-bruno-retailleau"
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-les-francais-ont-le-droit-de-connaitre-les-propositions-concretes-pas-seulement-les-images-des-uns-et-des-autres-lance-bruno-retailleau",
+        "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
       ],
       "videos": [
         {
@@ -1638,7 +1677,8 @@
         "https://lcp.fr/actualites/presidentielle-2027-l-ukraine-ce-n-est-pas-notre-guerre-declare-teddy-riner-445612",
         "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html",
         "https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152",
-        "https://www.sudradio.fr/sud-radio/parrainages-russie-ukraine-dates-de-la-presidentielle-riner-montre-les-muscles"
+        "https://www.sudradio.fr/sud-radio/parrainages-russie-ukraine-dates-de-la-presidentielle-riner-montre-les-muscles",
+        "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
       ]
     },
     {
