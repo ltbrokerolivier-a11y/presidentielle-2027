@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-16",
+    "derniere_mise_a_jour": "2026-12-17",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -41,6 +41,11 @@
       "source": "https://www.publicsenat.fr/actualites/politique/atteinte-grave-a-la-sincerite-du-scrutin-bruno-retailleau-souhaite-modifier-les-dates-de-lelection-presidentielle"
     },
     {
+      "date": "2027-03-04",
+      "label": "Cour de cassation : examen du pourvoi de Marine Le Pen dans l'affaire des assistants parlementaires du FN (décision attendue environ un mois plus tard)",
+      "source": "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-sur-le-sort-judiciaire-de-marine-le"
+    },
+    {
       "date": "2027-03-12",
       "label": "Date limite d'inscription sur les listes électorales et de dépôt des parrainages",
       "source": "https://www.info.gouv.fr/actualite/tout-ce-qu-il-faut-savoir-sur-l-election-presidentielle"
@@ -62,6 +67,31 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2026-12-17",
+      "texte": "Nathalie Arthaud (Lutte ouvrière) tient une réunion publique à Saint-Brieuc (salle de Robien), à 19 h (Ouest-France).",
+      "source": "https://www.ouest-france.fr/politique/lutte-ouvriere/presidentielle-2027-nathalie-arthaud-la-candidate-lutte-ouvriere-sera-en-meeting-a-saint-brieuc-le-17-decembre-382a794c-f70b-11f1-a42a-9e0dd52ecb90"
+    },
+    {
+      "date": "2026-12-16",
+      "texte": "Affaire des assistants parlementaires du FN : la Cour de cassation refuse de transmettre au Conseil constitutionnel la question prioritaire de constitutionnalité (QPC) soulevée par Marine Le Pen. Son pourvoi sera examiné le 4 mars 2027, décision attendue environ un mois plus tard (LCP).",
+      "source": "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-sur-le-sort-judiciaire-de-marine-le"
+    },
+    {
+      "date": "2026-12-16",
+      "texte": "Dates du scrutin : au lendemain de la consultation des partis, Gérard Larcher (président du Sénat) se dit favorable à un changement de dates ; Yaël Braun-Pivet (présidente de l'Assemblée) se dit peu favorable. Les dates restent pour l'instant le 18 avril et le 2 mai (Ouest-France).",
+      "source": "https://ouest-france.fr/elections/presidentielle/direct-budget-2027-lassemblee-nationale-examine-les-nouvelles-motions-de-censure-de-la-gauche-216683b4-b696-4ce9-a63a-5e3e639aa2a6"
+    },
+    {
+      "date": "2026-12-16",
+      "texte": "Gérard Larcher (président du Sénat, LR), sur France Inter, redit souhaiter un seul candidat de la droite et du centre et désigne David Lisnard comme, selon lui, le mieux placé aujourd'hui (Ouest-France).",
+      "source": "https://ouest-france.fr/elections/presidentielle/direct-budget-2027-lassemblee-nationale-examine-les-nouvelles-motions-de-censure-de-la-gauche-216683b4-b696-4ce9-a63a-5e3e639aa2a6"
+    },
+    {
+      "date": "2026-12-16",
+      "texte": "Agenda du jour : Édouard Philippe en déplacement à Blanquefort (Gironde) ; Éric Zemmour tient une réunion sur son programme en Loire-Atlantique ; Marine Le Pen termine sa visite à La Réunion (Ouest-France).",
+      "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-une-audience-judiciaire-importante-pour-marine-le-pen-de-nouvelles-motions-de-censure-examinees-a-lassemblee-216683b4-b696-4ce9-a63a-5e3e639aa2a6"
+    },
     {
       "date": "2026-12-15",
       "texte": "Le ministre de l'Intérieur Laurent Nuñez reçoit en fin d'après-midi les représentants des partis pour une nouvelle consultation sur les dates du scrutin (18 avril et 2 mai). Aucun détail n'avait filtré le soir même (Ouest-France).",
@@ -236,31 +266,6 @@
       "date": "2026-12-08",
       "texte": "Jean-Luc Mélenchon annonce sur son agenda de campagne des meetings le 13 décembre au Robert (Martinique) et le 17 décembre à Capesterre-Belle-Eau (Guadeloupe).",
       "source": "https://melenchon2027.fr/agenda-de-campagne/"
-    },
-    {
-      "date": "2026-12-07",
-      "texte": "Les maires de Manosque (Camille Galtier) et de Briançon (Arnaud Murgia) annoncent leur soutien à David Lisnard.",
-      "source": "https://www.sudradio.fr/politique/des-maires-annoncent-leur-ralliement-a-david-lisnard"
-    },
-    {
-      "date": "2026-12-07",
-      "texte": "Sur LCP, Raphaël Glucksmann met en cause les positions de Jean-Luc Mélenchon sur l'Ukraine et déclare qu'il ne doit pas diriger la France. Il détaille aussi ses propositions institutionnelles (vote de confiance obligatoire, motion de censure « constructive », RIC délibératif).",
-      "source": "https://lcp.fr/actualites/il-ne-faut-pas-que-jean-luc-melenchon-dirige-la-france-raphael-glucksmann-met-en-cause"
-    },
-    {
-      "date": "2026-12-07",
-      "texte": "Selon l'AFP, David Lisnard fait l'objet de critiques de plusieurs concurrents sur ses propositions libérales (Sécurité sociale mise en concurrence, chèque-éducation).",
-      "source": "https://www.dhnet.be/dernieres-depeches/2026/12/07/presidentielle-haro-sur-le-liberal-lisnard-propulse-troisieme-homme-BRK2DJKEHVCZNISKRXESNLLZ74/"
-    },
-    {
-      "date": "2026-12-07",
-      "texte": "« Grand oral » sur la liberté d'informer (LCP, Public Sénat, Association de la presse présidentielle) avec Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, Jean-Luc Mélenchon, Édouard Philippe, Bruno Retailleau, Dominique de Villepin et Éric Zemmour ; David Lisnard absent (propositions ajoutées dans les fiches).",
-      "source": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
-    },
-    {
-      "date": "2026-12-07",
-      "texte": "Gabriel Attal juge la situation « bloquée » sur la primaire de la droite et du centre et se dit favorable à un débat à quatre le 12 janvier, demandé par une tribune de 187 parlementaires. Édouard Philippe refuse la primaire mais accepte des débats ; David Lisnard la conditionne à la présence d'Éric Zemmour.",
-      "source": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-et-du-centre-gabriel-attal-denonce-une-situation-bloquee"
     }
   ],
   "candidats": [
@@ -274,7 +279,8 @@
       "declaration": "Candidature déclarée — sa quatrième à une présidentielle.",
       "parcours": [
         "Candidate en 2012 (0,56 %), 2017 (0,64 %) et 2022 (0,56 %)",
-        "Premier meeting de campagne le 26 septembre 2026 à la Mutualité (Paris)"
+        "Premier meeting de campagne le 26 septembre 2026 à la Mutualité (Paris)",
+        "Réunion publique à Saint-Brieuc le 17 décembre 2026 (Ouest-France)"
       ],
       "propositions": [
         {
@@ -306,7 +312,8 @@
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://www.lagazettefrance.fr/article/plus-leon-trotski-que-leon-xiv-premier-meeting-de-campagne-pour-arthaud-et-lo",
-        "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf"
+        "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+        "https://www.ouest-france.fr/politique/lutte-ouvriere/presidentielle-2027-nathalie-arthaud-la-candidate-lutte-ouvriere-sera-en-meeting-a-saint-brieuc-le-17-decembre-382a794c-f70b-11f1-a42a-9e0dd52ecb90"
       ],
       "liens": [
         {
@@ -948,7 +955,7 @@
       "fonction": "Présidente du groupe RN à l'Assemblée nationale",
       "declaration": "Candidature annoncée le 7 juillet 2026 au 20 h de TF1, après la réduction de sa peine d'inéligibilité par la cour d'appel de Paris.",
       "parcours": [
-        "Situation judiciaire : condamnée dans l'affaire des assistants parlementaires, elle s'est pourvue en cassation ; la décision d'appel lui permet d'être candidate.",
+        "Situation judiciaire : condamnée en appel (juillet 2026) dans l'affaire des assistants parlementaires, elle s'est pourvue en cassation ; la décision d'appel lui permet d'être candidate. Le 16 décembre 2026, la Cour de cassation a refusé de transmettre sa QPC au Conseil constitutionnel ; le pourvoi sera examiné le 4 mars 2027 (LCP).",
         "Déplacement à Mayotte du 12 au 14 décembre 2026 (deuxième anniversaire du cyclone Chido), avec un discours à Bouéni le 13 décembre, puis à La Réunion du 14 au 16 décembre (Euronews, Le Journal de Mayotte)",
         "Le 6 décembre 2026, discours au festival Atreju (Rome), rassemblement annuel de Fratelli d'Italia",
         "Deuxième grand meeting annoncé à Vannes le 16 janvier 2027"
@@ -1064,7 +1071,8 @@
         "https://www.mayottehebdo.com/actualite/politique/presidentielle-2027-marine-le-pen-devoile-ses-priorites-pour-les-outre-mer-et-mayotte/",
         "https://lejournaldemayotte.yt/articles/marine-le-pen-a-boueni-un-discours-axe-sur-limmigration-la-securite-et-la-crise-de-leau-a-mayotte",
         "https://www.lalibre.be/dernieres-depeches/2026/12/13/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-SSBLYQ3BOBBWDCALMFMJPVH3SQ/",
-        "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
+        "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53",
+        "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-sur-le-sort-judiciaire-de-marine-le"
       ]
     },
     {
@@ -1377,7 +1385,8 @@
       "parcours": [
         "Programme « Croire en nous », volume 1 (142 propositions) présenté le 18 novembre 2026 ; volume 2 annoncé pour début 2027",
         "Le 24 novembre 2026 sur LCI, propose à David Lisnard un débat télévisé dans les semaines suivantes et refuse une primaire",
-        "Le 30 novembre 2026, au dîner organisé par Gérard Larcher, s'oppose à une primaire et se dit favorable à des débats à quatre (Public Sénat)"
+        "Le 30 novembre 2026, au dîner organisé par Gérard Larcher, s'oppose à une primaire et se dit favorable à des débats à quatre (Public Sénat)",
+        "Déplacement à Blanquefort (Gironde) le 16 décembre 2026 (Ouest-France)"
       ],
       "propositions": [
         {
@@ -1449,7 +1458,8 @@
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-notre-devoir-cest-deliminer-melenchon-au-premier-tour-et-marine-le-pen-au-second-martele-valerie-pecresse",
         "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
         "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
-        "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
+        "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53",
+        "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-une-audience-judiciaire-importante-pour-marine-le-pen-de-nouvelles-motions-de-censure-examinees-a-lassemblee-216683b4-b696-4ce9-a63a-5e3e639aa2a6"
       ]
     },
     {
@@ -1800,7 +1810,8 @@
       "parcours": [
         "2022 : 4e au premier tour avec 7,07 %",
         "Le 26 novembre 2026 sur CNews, annonce que 2027 sera sa dernière campagne présidentielle ; Sarah Knafo dirige sa campagne",
-        "Dit vouloir se présenter au premier tour même sans participer à une primaire de la droite et du centre"
+        "Dit vouloir se présenter au premier tour même sans participer à une primaire de la droite et du centre",
+        "Réunion consacrée à son programme en Loire-Atlantique le 16 décembre 2026 (Ouest-France)"
       ],
       "propositions": [
         {
@@ -1844,7 +1855,8 @@
         "https://lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871",
         "https://www.boursorama.com/actualite-economique/actualites/presidentielle-c-est-ma-derniere-campagne-annonce-zemmour-cbc7f016deb54f4473e447df99830a20",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
-        "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+        "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+        "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-une-audience-judiciaire-importante-pour-marine-le-pen-de-nouvelles-motions-de-censure-examinees-a-lassemblee-216683b4-b696-4ce9-a63a-5e3e639aa2a6"
       ]
     }
   ],
