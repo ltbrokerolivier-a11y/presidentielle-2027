@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-18",
+    "derniere_mise_a_jour": "2026-12-19",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -56,9 +56,19 @@
       "source": "https://www.vie-publique.fr/election-presidentielle-2027-regles-du-scrutin-role-du-president"
     },
     {
+      "date": "2027-04-16",
+      "label": "Date limite des demandes de procuration pour le 1er tour (vendredi, minuit), si les dates du scrutin ne changent pas",
+      "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ne-sera-plus-possible-de-faire-une-procuration-au-dernier-moment-voici-la-nouvelle-regle-e28ad5ce-faf0-11f1-9174-017bc1fb2c8f"
+    },
+    {
       "date": "2027-04-18",
       "label": "Premier tour (date prévue ; nouvelles consultations demandées le 9 décembre 2026)",
       "source": "https://www.service-public.gouv.fr/particuliers/actualites/A15053"
+    },
+    {
+      "date": "2027-04-30",
+      "label": "Date limite des demandes de procuration pour le 2nd tour (vendredi, minuit), si les dates du scrutin ne changent pas",
+      "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ne-sera-plus-possible-de-faire-une-procuration-au-dernier-moment-voici-la-nouvelle-regle-e28ad5ce-faf0-11f1-9174-017bc1fb2c8f"
     },
     {
       "date": "2027-05-02",
@@ -67,6 +77,31 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2026-12-18",
+      "texte": "Bernard Cazeneuve (La Convention) officialise son soutien à Raphaël Glucksmann lors d'une conférence de presse commune à Paris. Il refuse le mot « ralliement » et appelle à un large rassemblement ; Glucksmann évoque un rassemblement à gauche et avec des personnalités du centre (Public Sénat).",
+      "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-je-suis-la-pour-vous-aider-bernard-cazeneuve-pousse-raphael-glucksmann-au-rassemblement-au-dela-de-la-gauche"
+    },
+    {
+      "date": "2026-12-18",
+      "texte": "Marine Le Pen (RN) participe au « banquet de Noël » du RN à Colmar (Haut-Rhin), avec environ 2 000 participants selon l'AFP ; une centaine de manifestants se rassemblent en fin d'après-midi (Ouest-France).",
+      "source": "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5"
+    },
+    {
+      "date": "2026-12-18",
+      "texte": "Gabriel Attal (Renaissance), invité de BFMTV, reconnaît qu'il est difficile d'« incarner un changement crédible » (Ouest-France).",
+      "source": "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5"
+    },
+    {
+      "date": "2026-12-18",
+      "texte": "Après l'adoption définitive du budget 2027, le Premier ministre Sébastien Lecornu demande aux candidats de présenter en transparence leur « correctif budgétaire » de l'été 2027 et leur budget 2028 (Ouest-France).",
+      "source": "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5"
+    },
+    {
+      "date": "2026-12-18",
+      "texte": "Procurations : un décret publié au Journal officiel le 9 décembre 2026 impose de faire la demande au plus tard le vendredi précédant chaque tour, à minuit. Règle en vigueur à partir du 1er avril 2027 (Ouest-France).",
+      "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ne-sera-plus-possible-de-faire-une-procuration-au-dernier-moment-voici-la-nouvelle-regle-e28ad5ce-faf0-11f1-9174-017bc1fb2c8f"
+    },
     {
       "date": "2026-12-17",
       "texte": "Le mouvement L'Après, fondé notamment par d'anciens membres de La France insoumise, appelle à voter pour Jean-Luc Mélenchon après une consultation de ses adhérents : 67,2 % pour, participation de 63,3 % (Ouest-France).",
@@ -241,31 +276,6 @@
       "date": "2026-12-11",
       "texte": "Bruno Retailleau en déplacement en Normandie le vendredi 11 décembre, avec des étapes en Seine-Maritime et dans le Calvados (Ouest-France).",
       "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-candidat-bruno-retailleau-attendu-en-normandie-ce-vendredi-avec-des-etapes-en-seine-maritime-et-dans-le-calvados-68f39b4c-f406-11f1-af69-3079f260c458"
-    },
-    {
-      "date": "2026-12-10",
-      "texte": "Selon une enquête de Mediapart, des messages qualifiés d'antisémites ont été relayés entre juin et septembre sur des comptes Facebook de Jean-Luc Mélenchon ; LFI évoque des « erreurs de partage » de modérateurs (Euronews).",
-      "source": "https://fr.euronews.com/2026/12/10/des-posts-antisemites-relayes-sur-les-comptes-de-jean-luc-melechon-lfi-plaide-des-erreurs-"
-    },
-    {
-      "date": "2026-12-10",
-      "texte": "David Lisnard, invité de « L'heure de vérité » sur France 2, détaille des propositions (200 milliards d'euros de baisse de la dépense publique sur le quinquennat, 100 000 titres de séjour par an) et annonce un meeting à Lyon le 13 décembre (AFP).",
-      "source": "https://www.sudradio.fr/societe/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes"
-    },
-    {
-      "date": "2026-12-10",
-      "texte": "Sécurité sociale : l'équipe de David Lisnard parle de « mise en concurrence, pas une suppression » ; son programme officiel est attendu en janvier (LCP).",
-      "source": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580"
-    },
-    {
-      "date": "2026-12-10",
-      "texte": "Lors de sa conférence de presse annuelle, Vladimir Poutine se dit prêt à rétablir des relations avec la France après la présidentielle ; il affirme que certains candidats y sont favorables, sans en citer aucun (Reuters).",
-      "source": "https://www.boursorama.com/actualite-economique/actualites/poutine-se-dit-pret-a-retablir-les-relations-avec-la-france-apres-la-presidentielle-953346415a886f5ec6db9872b4cec2e2"
-    },
-    {
-      "date": "2026-12-10",
-      "texte": "Les adhérents des Écologistes votent par voie électronique jusqu'au dimanche 13 décembre (9 h) sur l'accord avec La France insoumise : soutien à Jean-Luc Mélenchon, 95 circonscriptions attribuées aux Écologistes pour les législatives (AFP).",
-      "source": "https://www.sudradio.fr/societe/les-ecologistes-votent-jusqua-dimanche-sur-laccord-de-coalition-avec-lfi"
     }
   ],
   "candidats": [
@@ -360,7 +370,8 @@
         "Ancien ministre de l'Éducation nationale",
         "Ancien Premier ministre (2024)",
         "Le 19 novembre 2026 sur France 2, dit chercher une solution commune avec les candidats de la droite et du centre ; favorable à une primaire fin janvier 2027",
-        "Le 14 décembre 2026, dans un entretien au Figaro, prend acte qu'il n'y aura pas de primaire de la droite et du centre et annonce maintenir sa candidature jusqu'au bout ; exclut un ralliement à Édouard Philippe"
+        "Le 14 décembre 2026, dans un entretien au Figaro, prend acte qu'il n'y aura pas de primaire de la droite et du centre et annonce maintenir sa candidature jusqu'au bout ; exclut un ralliement à Édouard Philippe",
+        "Le 18 décembre 2026, invité de BFMTV (Ouest-France)"
       ],
       "propositions": [
         {
@@ -411,7 +422,8 @@
         "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
         "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne",
         "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
-        "https://www.europe1.fr/politique/presidentielle-gabriel-attal-prend-acte-de-labsence-de-primaire-et-entend-maintenir-sa-candidature-1258004"
+        "https://www.europe1.fr/politique/presidentielle-gabriel-attal-prend-acte-de-labsence-de-primaire-et-entend-maintenir-sa-candidature-1258004",
+        "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5"
       ]
     },
     {
@@ -425,7 +437,8 @@
       "parcours": [
         "Ancienne membre du Parti socialiste",
         "Ministre de l'Écologie sous la présidence de François Hollande (2012-2013)",
-        "Candidate à la primaire écologiste de 2022"
+        "Candidate à la primaire écologiste de 2022",
+        "Depuis le retrait de Marine Tondelier, se présente comme la principale candidate écologiste (Toute l'Europe, décembre 2026)"
       ],
       "propositions": [],
       "sources": [
@@ -546,66 +559,6 @@
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://www.sudradio.fr/sud-radio/lavocat-juan-branco-candidat-a-la-presidentielle"
-      ]
-    },
-    {
-      "id": "cazeneuve",
-      "prenom": "Bernard",
-      "nom": "Cazeneuve",
-      "parti": "La Convention",
-      "statut": "declare",
-      "fonction": "Ancien Premier ministre",
-      "declaration": "Candidature déclarée sans participer à la primaire de la gauche.",
-      "parcours": [
-        "Ancien ministre de l'Intérieur et Premier ministre (2016-2017)",
-        "Fondateur de La Convention en 2022 après avoir quitté le Parti socialiste",
-        "Lettre aux Français « Tenir la promesse de la France » publiée en juillet 2026",
-        "Le 30 juillet 2026 (entretien à Marianne), dit avoir pour objectif de devenir président ; opposé à une primaire de la gauche",
-        "Le 16 décembre 2026, déclare à Ouest-France que sa candidature n'est « pas du tout d'actualité » et annonce son soutien à Raphaël Glucksmann, lié au programme complet attendu fin janvier"
-      ],
-      "propositions": [
-        {
-          "theme": "Institutions",
-          "texte": "Rétablir le septennat, limiter le recours aux ordonnances et au 49.3, introduire une dose de proportionnelle aux législatives.",
-          "source": "https://assets.nationbuilder.com/laconvention/pages/2513/attachments/original/1784135398/Synthese_mesuresVfinale.pdf"
-        },
-        {
-          "theme": "Retraites",
-          "texte": "Utiliser la durée de cotisation plutôt que le recul de l'âge légal ; rétablir les départs anticipés pour pénibilité.",
-          "source": "https://assets.nationbuilder.com/laconvention/pages/2513/attachments/original/1784135398/Synthese_mesuresVfinale.pdf"
-        },
-        {
-          "theme": "Jeunesse",
-          "texte": "Au moins 2 000 € d'aide en plus pour les étudiants boursiers les deux premières années ; « avance jeunesse » de 3 000 € pour les 18-24 ans sans diplôme ni emploi, sous conditions de ressources.",
-          "source": "https://assets.nationbuilder.com/laconvention/pages/2513/attachments/original/1784135398/Synthese_mesuresVfinale.pdf"
-        },
-        {
-          "theme": "Fiscalité",
-          "texte": "Baisser les impôts de production, financé par une réduction des aides fiscales.",
-          "source": "https://assets.nationbuilder.com/laconvention/pages/2513/attachments/original/1784135398/Synthese_mesuresVfinale.pdf"
-        },
-        {
-          "theme": "Éducation et climat",
-          "texte": "Plan sur dix ans de rénovation des établissements scolaires (« École-Climat-Solidarité »).",
-          "source": "https://assets.nationbuilder.com/laconvention/pages/2513/attachments/original/1784135398/Synthese_mesuresVfinale.pdf"
-        },
-        {
-          "theme": "Numérique",
-          "texte": "Donner un pouvoir contraignant à l'INESIA sur l'intelligence artificielle et garantir un recours humain pour tout refus décidé par un algorithme.",
-          "source": "https://assets.nationbuilder.com/laconvention/pages/2513/attachments/original/1784135398/Synthese_mesuresVfinale.pdf"
-        }
-      ],
-      "sources": [
-        "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
-        "https://lcp.fr/actualites/presidentielle-2027-l-objectif-de-bernard-cazeneuve-est-de-devenir-president-de-la",
-        "https://assets.nationbuilder.com/laconvention/pages/2513/attachments/original/1784135398/Synthese_mesuresVfinale.pdf",
-        "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67"
-      ],
-      "liens": [
-        {
-          "label": "Synthèse de la lettre aux Français (PDF, La Convention)",
-          "url": "https://assets.nationbuilder.com/laconvention/pages/2513/attachments/original/1784135398/Synthese_mesuresVfinale.pdf"
-        }
       ]
     },
     {
@@ -752,7 +705,7 @@
       "parcours": [
         "Primaire organisée avec le PS, Place publique et la GRS",
         "Premier grand meeting parisien le 6 décembre 2026 au Paris Event Center de La Villette",
-        "Soutien annoncé de Bernard Cazeneuve (La Convention), à officialiser le 18 décembre 2026 (Ouest-France)"
+        "Soutien de Bernard Cazeneuve (La Convention) officialisé le 18 décembre 2026 lors d'une conférence de presse commune à Paris (Public Sénat)"
       ],
       "propositions": [
         {
@@ -827,7 +780,8 @@
         "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l",
         "https://lcp.fr/actualites/il-ne-faut-pas-que-jean-luc-melenchon-dirige-la-france-raphael-glucksmann-met-en-cause",
         "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553",
-        "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67"
+        "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67",
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-je-suis-la-pour-vous-aider-bernard-cazeneuve-pousse-raphael-glucksmann-au-rassemblement-au-dela-de-la-gauche"
       ]
     },
     {
@@ -968,7 +922,8 @@
         "Situation judiciaire : condamnée en appel (juillet 2026) dans l'affaire des assistants parlementaires, elle s'est pourvue en cassation ; la décision d'appel lui permet d'être candidate. Le 16 décembre 2026, la Cour de cassation a refusé de transmettre sa QPC au Conseil constitutionnel ; le pourvoi sera examiné le 4 mars 2027 (LCP).",
         "Déplacement à Mayotte du 12 au 14 décembre 2026 (deuxième anniversaire du cyclone Chido), avec un discours à Bouéni le 13 décembre, puis à La Réunion du 14 au 16 décembre (Euronews, Le Journal de Mayotte)",
         "Le 6 décembre 2026, discours au festival Atreju (Rome), rassemblement annuel de Fratelli d'Italia",
-        "Deuxième grand meeting annoncé à Vannes le 16 janvier 2027"
+        "Deuxième grand meeting annoncé à Vannes le 16 janvier 2027",
+        "Le 18 décembre 2026, « banquet de Noël » du RN à Colmar (environ 2 000 participants selon l'AFP, Ouest-France)"
       ],
       "propositions": [
         {
@@ -1082,7 +1037,8 @@
         "https://lejournaldemayotte.yt/articles/marine-le-pen-a-boueni-un-discours-axe-sur-limmigration-la-securite-et-la-crise-de-leau-a-mayotte",
         "https://www.lalibre.be/dernieres-depeches/2026/12/13/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-SSBLYQ3BOBBWDCALMFMJPVH3SQ/",
         "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53",
-        "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-sur-le-sort-judiciaire-de-marine-le"
+        "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-sur-le-sort-judiciaire-de-marine-le",
+        "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5"
       ]
     },
     {
@@ -1885,6 +1841,12 @@
     }
   ],
   "retires": [
+    {
+      "nom": "Bernard Cazeneuve",
+      "parti": "La Convention",
+      "texte": "Ne se présente pas : le 18 décembre 2026, officialise son soutien à Raphaël Glucksmann lors d'une conférence de presse commune à Paris (LCP, Public Sénat).",
+      "source": "https://lcp.fr/actualites/presidentielle-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de-raphael"
+    },
     {
       "nom": "Karim Bouamrane",
       "parti": "Parti socialiste / La France Humaine et Forte",
