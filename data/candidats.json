@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-19",
+    "derniere_mise_a_jour": "2026-12-20",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -77,6 +77,11 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2026-12-18",
+      "texte": "Marine Le Pen (RN), lors d'un point presse en Alsace, dit ne voir « aucune raison pour l'instant » de retirer son pourvoi en cassation dans l'affaire des assistants parlementaires. Ses avocats demanderont à la Cour des précisions sur les conséquences d'une cassation. Pourvoi examiné le 4 mars 2027, décision attendue début avril (AFP, via La Libre). La condamnation n'est pas définitive tant que le pourvoi n'est pas jugé.",
+      "source": "https://www.lalibre.be/international/europe/elections-france/2026/12/18/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-FVPZFYTO2JAJVIIKL2VII3R764/"
+    },
     {
       "date": "2026-12-18",
       "texte": "Bernard Cazeneuve (La Convention) officialise son soutien à Raphaël Glucksmann lors d'une conférence de presse commune à Paris. Il refuse le mot « ralliement » et appelle à un large rassemblement ; Glucksmann évoque un rassemblement à gauche et avec des personnalités du centre (Public Sénat).",
@@ -271,11 +276,6 @@
       "date": "2026-12-11",
       "texte": "Gabriel Attal en déplacement dans la Manche (Granville, Gouville-sur-Mer, Coutances) le vendredi 11 décembre (Ouest-France).",
       "source": "https://ouest-france.fr/elections/presidentielle/presidentielle-2027-apres-granville-le-candidat-gabriel-attal-se-rendra-a-gouville-sur-mer-et-coutances-ce-vendredi-11-decembre-e7dbf0e6-f3eb-11f1-af69-3079f260c458"
-    },
-    {
-      "date": "2026-12-11",
-      "texte": "Bruno Retailleau en déplacement en Normandie le vendredi 11 décembre, avec des étapes en Seine-Maritime et dans le Calvados (Ouest-France).",
-      "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-candidat-bruno-retailleau-attendu-en-normandie-ce-vendredi-avec-des-etapes-en-seine-maritime-et-dans-le-calvados-68f39b4c-f406-11f1-af69-3079f260c458"
     }
   ],
   "candidats": [
@@ -837,10 +837,13 @@
       "nom": "Labib",
       "parti": "NPA-Révolutionnaires",
       "statut": "declare",
-      "fonction": "Conductrice de bus, militante syndicale CGT",
-      "declaration": "Candidature déclarée.",
+      "fonction": "Conductrice de bus en région parisienne, militante syndicale CGT",
+      "declaration": "Candidature décidée par le comité politique national de NPA-Révolutionnaires réuni les 6 et 7 juin 2026 (communiqué du 17 juin 2026).",
       "parcours": [
-        "Tête de liste NPA-Révolutionnaires aux élections européennes de 2024"
+        "Tête de liste NPA-Révolutionnaires aux élections européennes de 2024",
+        "Candidate aux élections municipales de 2026 à Ivry-sur-Seine",
+        "Soutenue par Gaël Quirante, syndicaliste et postier, qui fait campagne avec elle",
+        "Selon le communiqué, NPA-R avait proposé une campagne commune à Lutte ouvrière, qui a refusé"
       ],
       "propositions": [],
       "sources": [
@@ -849,7 +852,14 @@
         "https://www.politis.fr/articles/2024/06/elections-europeennes-selma-labib-et-le-npa-revolutionnaires-veulent-etre-les-punaises-de-lit-du-systeme/",
         "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart",
-        "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+        "https://npa-revolutionnaires.org/articles/communique-presidentielle-2027-selma-labib-une-candidature-ouvriere-et-revolutionnaire-soutenue-par-gael-quirante"
+      ],
+      "liens": [
+        {
+          "label": "Site de NPA-Révolutionnaires",
+          "url": "https://npa-revolutionnaires.org/"
+        }
       ]
     },
     {
@@ -923,7 +933,8 @@
         "Déplacement à Mayotte du 12 au 14 décembre 2026 (deuxième anniversaire du cyclone Chido), avec un discours à Bouéni le 13 décembre, puis à La Réunion du 14 au 16 décembre (Euronews, Le Journal de Mayotte)",
         "Le 6 décembre 2026, discours au festival Atreju (Rome), rassemblement annuel de Fratelli d'Italia",
         "Deuxième grand meeting annoncé à Vannes le 16 janvier 2027",
-        "Le 18 décembre 2026, « banquet de Noël » du RN à Colmar (environ 2 000 participants selon l'AFP, Ouest-France)"
+        "Le 18 décembre 2026, « banquet de Noël » du RN à Colmar (environ 2 000 participants selon l'AFP, Ouest-France)",
+        "Le 18 décembre 2026, en Alsace, dit ne voir pour l'instant aucune raison de retirer son pourvoi en cassation (AFP)"
       ],
       "propositions": [
         {
@@ -1038,7 +1049,8 @@
         "https://www.lalibre.be/dernieres-depeches/2026/12/13/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-SSBLYQ3BOBBWDCALMFMJPVH3SQ/",
         "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53",
         "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-sur-le-sort-judiciaire-de-marine-le",
-        "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5"
+        "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5",
+        "https://www.lalibre.be/international/europe/elections-france/2026/12/18/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-FVPZFYTO2JAJVIIKL2VII3R764/"
       ]
     },
     {
@@ -1178,19 +1190,46 @@
       "nom": "Markovic",
       "parti": "Parti animaliste",
       "statut": "declare",
-      "fonction": "",
-      "declaration": "Candidature déclarée.",
-      "parcours": [],
+      "fonction": "Cofondatrice du Parti animaliste (2016), membre de son bureau",
+      "declaration": "Désignation présentée lors d'une conférence de presse le 2 octobre 2026 (Agra).",
+      "parcours": [
+        "Conseillère d'arrondissement (18e) et conseillère de Paris de 2014 à 2020",
+        "Psychologue de profession selon Agra",
+        "Le Parti animaliste a recueilli environ 500 000 voix aux européennes de 2019 et 2024 (site du parti)"
+      ],
       "propositions": [
         {
           "theme": "Cause animale",
-          "texte": "Programme centré sur la cause animale.",
-          "source": "https://www.candidatspresidentielles2027.fr/"
+          "texte": "Créer un ministère indépendant de la condition animale (proposition du parti).",
+          "source": "https://www.agra.fr/articles/presidentielle-la-cofondatrice-mira-markovic-est-la-candidate-du-parti-animaliste"
+        },
+        {
+          "theme": "Agriculture",
+          "texte": "Mettre fin à l'élevage intensif (proposition du parti).",
+          "source": "https://www.agra.fr/articles/presidentielle-la-cofondatrice-mira-markovic-est-la-candidate-du-parti-animaliste"
+        },
+        {
+          "theme": "Cause animale",
+          "texte": "Mettre fin à la chasse et à la corrida (proposition du parti).",
+          "source": "https://www.agra.fr/articles/presidentielle-la-cofondatrice-mira-markovic-est-la-candidate-du-parti-animaliste"
+        },
+        {
+          "theme": "Sécurité civile",
+          "texte": "Intégrer les animaux dans les plans de secours ORSEC (proposition du parti).",
+          "source": "https://www.agra.fr/articles/presidentielle-la-cofondatrice-mira-markovic-est-la-candidate-du-parti-animaliste"
         }
       ],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
-        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque"
+        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque",
+        "https://www.agra.fr/articles/presidentielle-la-cofondatrice-mira-markovic-est-la-candidate-du-parti-animaliste",
+        "https://parti-animaliste.fr/mira-markovic-2027"
+      ],
+      "liens": [
+        {
+          "label": "Page de campagne (Parti animaliste)",
+          "url": "https://parti-animaliste.fr/mira-markovic-2027"
+        }
       ]
     },
     {
@@ -1321,13 +1360,51 @@
       "fonction": "Ingénieur, dirigeant du parti Équinoxe",
       "declaration": "Candidature annoncée le 27 juin 2026 devant les adhérents et sympathisants d'Équinoxe.",
       "parcours": [],
-      "propositions": [],
+      "propositions": [
+        {
+          "theme": "Institutions",
+          "texte": "Élire les députés à la proportionnelle et tirer au sort le Sénat parmi les élus locaux.",
+          "source": "https://parti-equinoxe.fr/le-projet/"
+        },
+        {
+          "theme": "Institutions",
+          "texte": "Créer une « Chambre citoyenne » de 150 personnes tirées au sort, avec un droit de veto sur certaines lois.",
+          "source": "https://parti-equinoxe.fr/le-projet/"
+        },
+        {
+          "theme": "Institutions",
+          "texte": "Limiter à deux le nombre de mandats successifs par fonction élective, sauf pour les maires des petites communes.",
+          "source": "https://parti-equinoxe.fr/le-projet/"
+        },
+        {
+          "theme": "Territoires",
+          "texte": "Créer 350 « pays de France » remplaçant les départements et les intercommunalités.",
+          "source": "https://parti-equinoxe.fr/le-projet/"
+        },
+        {
+          "theme": "Écologie",
+          "texte": "Taxe carbone d'au moins 100 € par tonne en 2030, dont 80 % des recettes reversées chaque mois aux ménages.",
+          "source": "https://parti-equinoxe.fr/le-projet/"
+        },
+        {
+          "theme": "Santé",
+          "texte": "Taxe « santé » sur les produits gras, salés, sucrés, alcoolisés et ultra-transformés ; interdiction de la publicité pour les produits ultra-transformés.",
+          "source": "https://parti-equinoxe.fr/le-projet/"
+        }
+      ],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart",
         "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
-        "https://www.sudradio.fr/politique/presidentielle-2027-le-point-sur-toutes-les-candidatures"
+        "https://www.sudradio.fr/politique/presidentielle-2027-le-point-sur-toutes-les-candidatures",
+        "https://parti-equinoxe.fr/le-projet/"
+      ],
+      "liens": [
+        {
+          "label": "Programme d'Équinoxe",
+          "url": "https://parti-equinoxe.fr/le-projet/"
+        }
       ]
     },
     {
@@ -1336,18 +1413,30 @@
       "nom": "Mlekuz",
       "parti": "Trajectoire",
       "statut": "declare",
-      "fonction": "",
+      "fonction": "Fondateur du mouvement Trajectoire, ancien étudiant en histoire (université Paris 8)",
       "declaration": "Candidature déclarée.",
-      "parcours": [],
+      "parcours": [
+        "20 ans en mai 2026 selon CNews",
+        "Ancien adhérent du Parti socialiste puis militant de La France insoumise ; dit avoir quitté ces partis",
+        "Sillonne la France dans un camion aménagé pour rencontrer des maires et rechercher les 500 parrainages"
+      ],
       "propositions": [
         {
           "theme": "Institutions",
-          "texte": "Programme centré sur une nouvelle Constitution.",
-          "source": "https://www.candidatspresidentielles2027.fr/"
+          "texte": "Convoquer une Assemblée constituante chargée d'écrire une nouvelle Constitution, soumise ensuite à référendum.",
+          "source": "https://www.cnews.fr/france/2026-05-27/presidentielle-2027-qui-est-manolo-mlekuz-ce-candidat-age-de-20-ans-parti"
         }
       ],
       "sources": [
-        "https://www.candidatspresidentielles2027.fr/"
+        "https://www.candidatspresidentielles2027.fr/",
+        "https://www.cnews.fr/france/2026-05-27/presidentielle-2027-qui-est-manolo-mlekuz-ce-candidat-age-de-20-ans-parti",
+        "https://trajectoire2027.fr/equipe"
+      ],
+      "liens": [
+        {
+          "label": "Site de Trajectoire",
+          "url": "https://trajectoire2027.fr/"
+        }
       ]
     },
     {
