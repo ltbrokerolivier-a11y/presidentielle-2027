@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-20",
+    "derniere_mise_a_jour": "2026-12-21",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -77,6 +77,11 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2026-12-18",
+      "texte": "Les équipes de campagne de Raphaël Glucksmann, Gabriel Attal, Édouard Philippe et Jean-Luc Mélenchon proposent des opérations « spéciale Noël » pour les repas de fêtes : cahier de vacances, jeu de 7 familles, jeu vidéo, assistant IA (Ouest-France).",
+      "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-cahier-de-noel-7-familles-jeu-video-les-idees-des-candidats-pour-sinviter-dans-les-repas-des-fetes-ef1de63a-fac5-11f1-a606-fb5dc38b9a4b"
+    },
     {
       "date": "2026-12-18",
       "texte": "Marine Le Pen (RN), lors d'un point presse en Alsace, dit ne voir « aucune raison pour l'instant » de retirer son pourvoi en cassation dans l'affaire des assistants parlementaires. Ses avocats demanderont à la Cour des précisions sur les conséquences d'une cassation. Pourvoi examiné le 4 mars 2027, décision attendue début avril (AFP, via La Libre). La condamnation n'est pas définitive tant que le pourvoi n'est pas jugé.",
@@ -271,11 +276,6 @@
       "date": "2026-12-11",
       "texte": "Laurence Fautra, maire de Décines-Charpieu et vice-présidente de la Métropole de Lyon, annonce son soutien à David Lisnard (Lyonmag).",
       "source": "https://www.lyonmag.com/article/155412/laurence-fautra-soutient-david-lisnard-et-le-rejoindra-dimanche-a-eurexpo"
-    },
-    {
-      "date": "2026-12-11",
-      "texte": "Gabriel Attal en déplacement dans la Manche (Granville, Gouville-sur-Mer, Coutances) le vendredi 11 décembre (Ouest-France).",
-      "source": "https://ouest-france.fr/elections/presidentielle/presidentielle-2027-apres-granville-le-candidat-gabriel-attal-se-rendra-a-gouville-sur-mer-et-coutances-ce-vendredi-11-decembre-e7dbf0e6-f3eb-11f1-af69-3079f260c458"
     }
   ],
   "candidats": [
@@ -413,6 +413,11 @@
           "theme": "Médias",
           "texte": "Conférences de presse régulières ; rétablir l'interview présidentielle du 14 juillet ; inscrire dans la loi des propositions des États généraux de l'information ; renforcer l'éducation aux médias.",
           "source": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+        },
+        {
+          "theme": "Tourisme",
+          "texte": "Un ministre du Tourisme de plein exercice rattaché à Matignon ; internats gratuits pour les saisonniers près des zones touristiques ; plus de pouvoirs aux maires sur les meublés de tourisme (Grand oral du tourisme, 1er décembre 2026).",
+          "source": "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
         }
       ],
       "sources": [
@@ -423,7 +428,8 @@
         "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne",
         "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
         "https://www.europe1.fr/politique/presidentielle-gabriel-attal-prend-acte-de-labsence-de-primaire-et-entend-maintenir-sa-candidature-1258004",
-        "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5"
+        "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5",
+        "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
       ]
     },
     {
@@ -1031,6 +1037,11 @@
           "theme": "Europe",
           "texte": "Refus que l'actuel président signe le prochain cadre financier pluriannuel de l'Union européenne, qui doit revenir selon elle à son successeur.",
           "source": "https://lejournaldemayotte.yt/articles/marine-le-pen-a-boueni-un-discours-axe-sur-limmigration-la-securite-et-la-crise-de-leau-a-mayotte"
+        },
+        {
+          "theme": "Tourisme",
+          "texte": "Un ministère du Tourisme de plein exercice et une loi de programmation ; baisse de la TVA sur l'énergie de 20 % à 5,5 % (Grand oral du tourisme, 1er décembre 2026).",
+          "source": "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
         }
       ],
       "sources": [
@@ -1050,7 +1061,8 @@
         "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53",
         "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-sur-le-sort-judiciaire-de-marine-le",
         "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5",
-        "https://www.lalibre.be/international/europe/elections-france/2026/12/18/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-FVPZFYTO2JAJVIIKL2VII3R764/"
+        "https://www.lalibre.be/international/europe/elections-france/2026/12/18/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-FVPZFYTO2JAJVIIKL2VII3R764/",
+        "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
       ]
     },
     {
@@ -1157,6 +1169,11 @@
           "theme": "Institutions",
           "texte": "Réformes par ordonnances, décrets et référendums dans les 200 premiers jours ; référendums sur l'immigration et l'organisation territoriale ; inscription de la subsidiarité dans la Constitution.",
           "source": "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54"
+        },
+        {
+          "theme": "Tourisme",
+          "texte": "Objectif de 100 milliards d'euros de recettes touristiques internationales en trois ans ; taxe de séjour conservée par les offices de tourisme (Grand oral du tourisme, 1er décembre 2026).",
+          "source": "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
         }
       ],
       "liens": [
@@ -1181,7 +1198,8 @@
         "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
         "https://www.lyonmag.com/article/155412/laurence-fautra-soutient-david-lisnard-et-le-rejoindra-dimanche-a-eurexpo",
         "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53",
-        "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553"
+        "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553",
+        "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
       ]
     },
     {
@@ -1513,6 +1531,11 @@
           "theme": "Médias",
           "texte": "Rétablir des conférences de presse régulières à l'Élysée ; nommer au gouvernement un porte-parole pour les questions internationales.",
           "source": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+        },
+        {
+          "theme": "Tourisme",
+          "texte": "Pas de ministre du Tourisme, mais un comité interministériel régulier ; laisser les communes fixer plus librement la taxe de séjour (Grand oral du tourisme, 1er décembre 2026).",
+          "source": "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
         }
       ],
       "sources": [
@@ -1524,7 +1547,8 @@
         "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
         "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
         "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53",
-        "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-une-audience-judiciaire-importante-pour-marine-le-pen-de-nouvelles-motions-de-censure-examinees-a-lassemblee-216683b4-b696-4ce9-a63a-5e3e639aa2a6"
+        "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-une-audience-judiciaire-importante-pour-marine-le-pen-de-nouvelles-motions-de-censure-examinees-a-lassemblee-216683b4-b696-4ce9-a63a-5e3e639aa2a6",
+        "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
       ]
     },
     {
@@ -1703,6 +1727,11 @@
           "theme": "Justice",
           "texte": "Castration chimique pour les délinquants jugés dangereux (conférence de presse sur la protection de l'enfance, 15 décembre 2026).",
           "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
+        },
+        {
+          "theme": "Tourisme",
+          "texte": "Rattacher le tourisme à Matignon ; baisser les taxes sur l'aérien au rythme des économies réalisées ; créer un fonds « érosion » pour le recul du littoral (Grand oral du tourisme, 1er décembre 2026).",
+          "source": "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
         }
       ],
       "sources": [
@@ -1716,7 +1745,8 @@
         "https://www.publicsenat.fr/actualites/politique/atteinte-grave-a-la-sincerite-du-scrutin-bruno-retailleau-souhaite-modifier-les-dates-de-lelection-presidentielle",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-les-francais-ont-le-droit-de-connaitre-les-propositions-concretes-pas-seulement-les-images-des-uns-et-des-autres-lance-bruno-retailleau",
         "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53",
-        "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553"
+        "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553",
+        "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
       ],
       "videos": [
         {
@@ -1801,6 +1831,16 @@
           "theme": "Sécurité",
           "texte": "60 000 recrutements supplémentaires dans la police, la gendarmerie et les douanes ; interdiction des LBD.",
           "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+        },
+        {
+          "theme": "Tourisme",
+          "texte": "Un ministre du Tourisme doté de moyens et une hausse du budget d'Atout France (Grand oral du tourisme, 1er décembre 2026).",
+          "source": "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
+        },
+        {
+          "theme": "Énergie",
+          "texte": "Nationaliser TotalEnergies en cas d'élection (annonce du 4 décembre 2026, Ouest-France).",
+          "source": "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-gabriel-attal-raphael-glucksmann-edouard-philippe-marine-le-pen-et-bruno-retailleau-debattent-sur-lia-77c9d7d8-b585-4b59-a47e-d3f6c880ee38"
         }
       ],
       "sources": [
@@ -1809,7 +1849,9 @@
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
         "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html",
         "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html",
-        "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html"
+        "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html",
+        "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe",
+        "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-gabriel-attal-raphael-glucksmann-edouard-philippe-marine-le-pen-et-bruno-retailleau-debattent-sur-lia-77c9d7d8-b585-4b59-a47e-d3f6c880ee38"
       ]
     },
     {
