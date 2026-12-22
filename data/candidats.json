@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-21",
+    "derniere_mise_a_jour": "2026-12-22",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -77,6 +77,26 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2026-12-21",
+      "texte": "LCP compare les positions des candidats sur les droits de succession et la taxation des grandes fortunes (Villepin, Zemmour, Lisnard, Mélenchon, Attal, Retailleau, Le Pen).",
+      "source": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+    },
+    {
+      "date": "2026-12-21",
+      "texte": "Amine Kessaci annonce quitter ses fonctions de porte-parole des Écologistes, en désaccord avec l'accord conclu entre son parti et La France insoumise pour la présidentielle (Ouest-France).",
+      "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-amine-kessaci-annonce-quitter-ses-fonctions-de-porte-parole-des-ecologistes-apres-laccord-du-parti-avec-lfi-8655054a-fd5c-11f1-ac39-07ca3283b1bc"
+    },
+    {
+      "date": "2026-12-21",
+      "texte": "Le coût d'organisation de la présidentielle 2027 est prévu à 286,9 millions d'euros pour l'État selon le projet de loi de finances ; le texte prévoit des professions de foi de deux pages au lieu de quatre et la fin de l'envoi des bulletins à domicile (Public Sénat).",
+      "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-lelection-la-plus-chere-de-lhistoire"
+    },
+    {
+      "date": "2026-12-20",
+      "texte": "LCP compare les positions des candidats sur les retraites : âge de départ, durée de cotisation, capitalisation et contribution des retraités aisés (Mélenchon, Glucksmann, Philippe, Attal, Retailleau, etc.).",
+      "source": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les"
+    },
     {
       "date": "2026-12-18",
       "texte": "Les équipes de campagne de Raphaël Glucksmann, Gabriel Attal, Édouard Philippe et Jean-Luc Mélenchon proposent des opérations « spéciale Noël » pour les repas de fêtes : cahier de vacances, jeu de 7 familles, jeu vidéo, assistant IA (Ouest-France).",
@@ -256,26 +276,6 @@
       "date": "2026-12-13",
       "texte": "David Lisnard tient son premier grand meeting de campagne à Eurexpo (Chassieu, près de Lyon) ; plus de 10 000 personnes sont attendues selon les organisateurs (Lyonmag).",
       "source": "https://www.lyonmag.com/article/155340/presidentielle-david-lisnard-pousse-les-murs-d-eurexpo-les-inscriptions-pour-son-meeting-rouvrent"
-    },
-    {
-      "date": "2026-12-12",
-      "texte": "Jean-Luc Mélenchon est arrivé le 11 décembre en Martinique : meeting au Robert le 13 décembre, puis réunion publique à Capesterre-Belle-Eau (Guadeloupe) le jeudi 17 décembre (AFP).",
-      "source": "https://www.sudradio.fr/societe/presidentielle-melenchon-entame-vendredi-son-etape-antillaise"
-    },
-    {
-      "date": "2026-12-12",
-      "texte": "Marine Le Pen se rend à Mayotte du 12 au 14 décembre, pour le deuxième anniversaire du cyclone Chido, puis à La Réunion du 14 au 16 décembre. Jean-Luc Mélenchon prévoit des meetings en Martinique et en Guadeloupe (Euronews).",
-      "source": "https://fr.euronews.com/2026/12/11/outre-mer-macron-fait-ses-adieux-melenchon-et-le-pen-a-la-conquete-des-voix"
-    },
-    {
-      "date": "2026-12-12",
-      "texte": "Édouard Philippe tient une réunion publique près de Rennes le samedi 12 décembre (Ouest-France).",
-      "source": "https://ouest-france.fr/elections/presidentielle/presidentielle-2027-le-candidat-edouard-philippe-va-tenir-une-reunion-publique-pres-de-rennes-ce-samedi-12-decembre-631adf6e-f3b6-11f1-9da8-b471bf7a4477"
-    },
-    {
-      "date": "2026-12-11",
-      "texte": "Laurence Fautra, maire de Décines-Charpieu et vice-présidente de la Métropole de Lyon, annonce son soutien à David Lisnard (Lyonmag).",
-      "source": "https://www.lyonmag.com/article/155412/laurence-fautra-soutient-david-lisnard-et-le-rejoindra-dimanche-a-eurexpo"
     }
   ],
   "candidats": [
@@ -418,6 +418,16 @@
           "theme": "Tourisme",
           "texte": "Un ministre du Tourisme de plein exercice rattaché à Matignon ; internats gratuits pour les saisonniers près des zones touristiques ; plus de pouvoirs aux maires sur les meublés de tourisme (Grand oral du tourisme, 1er décembre 2026).",
           "source": "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
+        },
+        {
+          "theme": "Fiscalité",
+          "texte": "Permettre à un grand-parent de donner 100 000 euros sans impôt à chaque petit-enfant.",
+          "source": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+        },
+        {
+          "theme": "Retraites",
+          "texte": "Supprimer l'âge légal de départ à la retraite.",
+          "source": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les"
         }
       ],
       "sources": [
@@ -429,7 +439,9 @@
         "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
         "https://www.europe1.fr/politique/presidentielle-gabriel-attal-prend-acte-de-labsence-de-primaire-et-entend-maintenir-sa-candidature-1258004",
         "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5",
-        "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
+        "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe",
+        "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+        "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les"
       ]
     },
     {
@@ -773,6 +785,11 @@
           "theme": "Industrie",
           "texte": "Ne plus verser d'argent public aux entreprises sans engagement sur l'emploi et l'investissement en France (annoncé à Florange le 17 décembre 2026).",
           "source": "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553"
+        },
+        {
+          "theme": "Retraites",
+          "texte": "Faire contribuer davantage les retraités les plus aisés (seuil de revenu non fixé à ce stade).",
+          "source": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les"
         }
       ],
       "sources": [
@@ -787,7 +804,8 @@
         "https://lcp.fr/actualites/il-ne-faut-pas-que-jean-luc-melenchon-dirige-la-france-raphael-glucksmann-met-en-cause",
         "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553",
         "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67",
-        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-je-suis-la-pour-vous-aider-bernard-cazeneuve-pousse-raphael-glucksmann-au-rassemblement-au-dela-de-la-gauche"
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-je-suis-la-pour-vous-aider-bernard-cazeneuve-pousse-raphael-glucksmann-au-rassemblement-au-dela-de-la-gauche",
+        "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les"
       ]
     },
     {
@@ -877,18 +895,33 @@
       "fonction": "Chanteur, auteur",
       "declaration": "Candidature annoncée le 19 août 2026 par un communiqué ; soutenu par le mouvement citoyen France Libre.",
       "parcours": [
-        "Ancienne figure du mouvement des gilets jaunes"
+        "Ancienne figure du mouvement des gilets jaunes",
+        "Européennes 2019 : tête de la liste « Alliance jaune » (0,54 %) (Sud Radio)",
+        "Législatives 2022 : candidat aux côtés de Florian Philippot, non élu (Sud Radio)",
+        "Européennes 2024 : liste « France Libre » avec Dieudonné (0,02 %) (Sud Radio)",
+        "Déclaré inéligible par le Conseil d'État jusqu'en octobre 2026 pour non-dépôt de ses comptes de campagne (Sud Radio)"
       ],
       "propositions": [
         {
           "theme": "Institutions",
           "texte": "Reprise en main de la souveraineté nationale, réforme de la justice et démocratie plus directe et participative.",
           "source": "https://www.lalibre.be/international/europe/2026/08/19/francis-lalanne-officiellement-candidat-a-la-presidentielle-2027-IYHINYS4IJG43AHUFIS2XZVX54/"
+        },
+        {
+          "theme": "Europe",
+          "texte": "Sortie de l'Union européenne et de l'OTAN ; retour au franc.",
+          "source": "https://www.sudradio.fr/politique/francis-lalanne-du-chanteur-engage-des-annees-1980-aux-spheres-complotistes"
+        },
+        {
+          "theme": "Libertés",
+          "texte": "Abrogation des lois Pleven, Gayssot et Avia.",
+          "source": "https://www.sudradio.fr/politique/francis-lalanne-du-chanteur-engage-des-annees-1980-aux-spheres-complotistes"
         }
       ],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
-        "https://www.lalibre.be/international/europe/2026/08/19/francis-lalanne-officiellement-candidat-a-la-presidentielle-2027-IYHINYS4IJG43AHUFIS2XZVX54/"
+        "https://www.lalibre.be/international/europe/2026/08/19/francis-lalanne-officiellement-candidat-a-la-presidentielle-2027-IYHINYS4IJG43AHUFIS2XZVX54/",
+        "https://www.sudradio.fr/politique/francis-lalanne-du-chanteur-engage-des-annees-1980-aux-spheres-complotistes"
       ]
     },
     {
@@ -1042,6 +1075,11 @@
           "theme": "Tourisme",
           "texte": "Un ministère du Tourisme de plein exercice et une loi de programmation ; baisse de la TVA sur l'énergie de 20 % à 5,5 % (Grand oral du tourisme, 1er décembre 2026).",
           "source": "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
+        },
+        {
+          "theme": "Fiscalité",
+          "texte": "Exclure la résidence principale, jusqu'à 850 000 euros, de l'assiette des droits de donation et de succession.",
+          "source": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
         }
       ],
       "sources": [
@@ -1062,7 +1100,8 @@
         "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-sur-le-sort-judiciaire-de-marine-le",
         "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5",
         "https://www.lalibre.be/international/europe/elections-france/2026/12/18/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-FVPZFYTO2JAJVIIKL2VII3R764/",
-        "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
+        "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe",
+        "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
       ]
     },
     {
@@ -1174,6 +1213,11 @@
           "theme": "Tourisme",
           "texte": "Objectif de 100 milliards d'euros de recettes touristiques internationales en trois ans ; taxe de séjour conservée par les offices de tourisme (Grand oral du tourisme, 1er décembre 2026).",
           "source": "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
+        },
+        {
+          "theme": "Fiscalité",
+          "texte": "Supprimer les droits de succession en ligne directe.",
+          "source": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
         }
       ],
       "liens": [
@@ -1199,7 +1243,8 @@
         "https://www.lyonmag.com/article/155412/laurence-fautra-soutient-david-lisnard-et-le-rejoindra-dimanche-a-eurexpo",
         "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53",
         "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553",
-        "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
+        "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe",
+        "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
       ]
     },
     {
@@ -1346,6 +1391,11 @@
           "theme": "Outre-mer (eau)",
           "texte": "Plan de 2,3 milliards d'euros sur cinq ans pour l'eau et l'assainissement en Guadeloupe (670 millions la première année), annulation des dettes des usagers liées aux anciens opérateurs et opération d'intérêt national de sept ans.",
           "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6"
+        },
+        {
+          "theme": "Fiscalité",
+          "texte": "Plafonner chaque héritage à 12 millions d'euros ; soutien à une taxe Zucman sur les grandes fortunes.",
+          "source": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
         }
       ],
       "liens": [
@@ -1366,7 +1416,8 @@
         "https://rci.fm/martinique/infos/Politique/Accueilli-laeroport-Aime-Cesaire-Jean-Luc-Melenchon-lance-sa-tournee-antillaise-en",
         "https://www.arabnews.fr/france/en-meeting-depuis-la-martinique-m%C3%A9lenchon-adresse-un-020-%C3%A0-lisnard-3000888",
         "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6",
-        "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553"
+        "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553",
+        "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
       ]
     },
     {
@@ -1732,6 +1783,16 @@
           "theme": "Tourisme",
           "texte": "Rattacher le tourisme à Matignon ; baisser les taxes sur l'aérien au rythme des économies réalisées ; créer un fonds « érosion » pour le recul du littoral (Grand oral du tourisme, 1er décembre 2026).",
           "source": "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
+        },
+        {
+          "theme": "Fiscalité",
+          "texte": "Donations : exonération par donateur de 150 000 euros (moins de 30 ans) ou 100 000 euros (moins de 40 ans).",
+          "source": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+        },
+        {
+          "theme": "Retraites",
+          "texte": "Retraite à taux plein à 65 ans, avec un départ possible dès 63 ans.",
+          "source": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les"
         }
       ],
       "sources": [
@@ -1746,7 +1807,9 @@
         "https://www.publicsenat.fr/actualites/politique/presidentielle-les-francais-ont-le-droit-de-connaitre-les-propositions-concretes-pas-seulement-les-images-des-uns-et-des-autres-lance-bruno-retailleau",
         "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53",
         "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553",
-        "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
+        "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe",
+        "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+        "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les"
       ],
       "videos": [
         {
@@ -1779,6 +1842,21 @@
           "theme": "International",
           "texte": "Opposé à l'envoi de militaires français en Ukraine ; se dit prêt à rassembler pour mettre fin à la guerre.",
           "source": "https://lcp.fr/actualites/presidentielle-2027-l-ukraine-ce-n-est-pas-notre-guerre-declare-teddy-riner-445612"
+        },
+        {
+          "theme": "Salaires",
+          "texte": "Réduire l'écart entre salaire brut et salaire net ; alléger les charges des entreprises.",
+          "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+        },
+        {
+          "theme": "Travail",
+          "texte": "Sortir du régime des 35 heures et permettre à ceux qui le souhaitent de travailler plus pour gagner plus.",
+          "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+        },
+        {
+          "theme": "Retraites",
+          "texte": "Réformer les retraites en gardant la répartition, sans exclure une part de capitalisation.",
+          "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
         }
       ],
       "sources": [
@@ -1787,7 +1865,8 @@
         "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html",
         "https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152",
         "https://www.sudradio.fr/sud-radio/parrainages-russie-ukraine-dates-de-la-presidentielle-riner-montre-les-muscles",
-        "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
+        "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53",
+        "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
       ]
     },
     {
@@ -1901,13 +1980,19 @@
           "theme": "Médias",
           "texte": "Rapprocher le bureau de la presse présidentielle de l'Élysée, avec des conférences de presse plus fréquentes ; défendre l'audiovisuel public et ses missions culturelles.",
           "source": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+        },
+        {
+          "theme": "Fiscalité",
+          "texte": "Exonérer les successions en ligne directe jusqu'à 1 million d'euros, avec une forte progressivité au-delà ; rétablir un ISF.",
+          "source": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
         }
       ],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://lcp.fr/actualites/presidentielle-2027-dominique-villepin-veut-une-nouvelle-abolition-des-privileges-et-un",
         "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
-        "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+        "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+        "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
       ]
     },
     {
@@ -1959,6 +2044,11 @@
           "theme": "Médias",
           "texte": "Privatisation totale de l'audiovisuel public ; suppression de l'Arcom et des règles de répartition des temps de parole.",
           "source": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+        },
+        {
+          "theme": "Fiscalité",
+          "texte": "Supprimer les droits de succession en ligne directe.",
+          "source": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
         }
       ],
       "sources": [
@@ -1967,7 +2057,8 @@
         "https://www.boursorama.com/actualite-economique/actualites/presidentielle-c-est-ma-derniere-campagne-annonce-zemmour-cbc7f016deb54f4473e447df99830a20",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
         "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
-        "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-une-audience-judiciaire-importante-pour-marine-le-pen-de-nouvelles-motions-de-censure-examinees-a-lassemblee-216683b4-b696-4ce9-a63a-5e3e639aa2a6"
+        "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-une-audience-judiciaire-importante-pour-marine-le-pen-de-nouvelles-motions-de-censure-examinees-a-lassemblee-216683b4-b696-4ce9-a63a-5e3e639aa2a6",
+        "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
       ]
     }
   ],
