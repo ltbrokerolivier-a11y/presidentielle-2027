@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-22",
+    "derniere_mise_a_jour": "2026-12-23",
     "premier_tour": "2027-04-18",
     "second_tour": "2027-05-02"
   },
@@ -29,6 +29,11 @@
       "date": "2026-12-15",
       "label": "Nouvelle consultation des partis par le ministre de l'Intérieur sur les dates du scrutin (aucune décision annoncée à ce stade)",
       "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
+    },
+    {
+      "date": "2026-12-22",
+      "label": "Le gouvernement annonce que les dates définitives du scrutin seront fixées « dans les prochains jours » (18 avril et 2 mai, ou 11 et 25 avril)",
+      "source": "https://lcp.fr/actualites/les-dates-definitives-de-l-election-presidentielle-connues-dans-les-prochains-jours"
     },
     {
       "date": "2027-01-15",
@@ -78,6 +83,36 @@
   ],
   "actualites": [
     {
+      "date": "2026-12-22",
+      "texte": "Amine Kessaci, qui a quitté Les Écologistes après leur accord avec La France insoumise, annonce à Marseille son ralliement à Raphaël Glucksmann, aux côtés de Yannick Jadot (LCP).",
+      "source": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael"
+    },
+    {
+      "date": "2026-12-22",
+      "texte": "Dates du scrutin : le porte-parole du gouvernement Mathieu Lefèvre indique que le calendrier définitif sera connu « dans les prochains jours » ; il constate l'absence d'unanimité des partis. Dates actuellement prévues : 18 avril et 2 mai ; les 11 et 25 avril sont l'autre option étudiée (LCP).",
+      "source": "https://lcp.fr/actualites/les-dates-definitives-de-l-election-presidentielle-connues-dans-les-prochains-jours"
+    },
+    {
+      "date": "2026-12-22",
+      "texte": "LCP compare les positions des candidats sur la climatisation et l'adaptation à la chaleur (Lisnard, Mélenchon, Le Pen, Retailleau, Zemmour, Attal, Philippe, Glucksmann, Villepin).",
+      "source": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
+    },
+    {
+      "date": "2026-12-22",
+      "texte": "Jean-Luc Mélenchon (LFI), dans un entretien au Grand Continent, présente ses positions sur les institutions (Constituante, référendum) et dit vouloir réorganiser la police (LCP).",
+      "source": "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee"
+    },
+    {
+      "date": "2026-12-21",
+      "texte": "Teddy Riner (sans étiquette) reprend sa campagne après vingt jours sans apparition publique, change de directeur de campagne et publie une lettre aux Français ; il doit encore réunir 500 parrainages (Ouest-France).",
+      "source": "https://www.ouest-france.fr/elections/presidentielle/apres-un-trou-de-vingt-jours-dans-son-agenda-le-candidat-a-la-presidentielle-teddy-riner-de-retour-dans-les-ecrans-radar-fc1ba5be-fd29-11f1-a606-fb5dc38b9a4b"
+    },
+    {
+      "date": "2026-12-21",
+      "texte": "La Réunion : la procureure de Saint-Pierre ouvre une enquête préliminaire pour injure publique à caractère racial, après une plainte visant une militante du RN pour des propos qui auraient été tenus le 16 décembre lors du déplacement de Marine Le Pen. Le RN local condamne ces propos et évoque une possible exclusion si les faits sont avérés. Présomption d'innocence (Ouest-France).",
+      "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-a-la-reunion-une-enquete-pour-des-injures-publiques-racistes-en-marge-du-deplacement-de-marine-le-pen-9777bb22-fd5e-11f1-9174-017bc1fb2c8f"
+    },
+    {
       "date": "2026-12-21",
       "texte": "LCP compare les positions des candidats sur les droits de succession et la taxation des grandes fortunes (Villepin, Zemmour, Lisnard, Mélenchon, Attal, Retailleau, Le Pen).",
       "source": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
@@ -91,6 +126,11 @@
       "date": "2026-12-21",
       "texte": "Le coût d'organisation de la présidentielle 2027 est prévu à 286,9 millions d'euros pour l'État selon le projet de loi de finances ; le texte prévoit des professions de foi de deux pages au lieu de quatre et la fin de l'envoi des bulletins à domicile (Public Sénat).",
       "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-lelection-la-plus-chere-de-lhistoire"
+    },
+    {
+      "date": "2026-12-20",
+      "texte": "Le ministre de l'Intérieur Laurent Nuñez déclare sur France Inter que la décision sur les dates de l'élection sera prise « dans les jours qui viennent » (Ouest-France).",
+      "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-decision-sur-les-dates-de-lelection-sera-prise-dans-les-jours-qui-viennent-annonce-laurent-nunez-d24106c6-fc75-11f1-a606-fb5dc38b9a4b"
     },
     {
       "date": "2026-12-20",
@@ -241,41 +281,6 @@
       "date": "2026-12-14",
       "texte": "François Bayrou (MoDem), sur RTL, dit espérer de nouveaux candidats au centre en janvier ; il exclut d'être lui-même candidat et se dit en désaccord avec plusieurs propositions de David Lisnard (LCP).",
       "source": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier"
-    },
-    {
-      "date": "2026-12-14",
-      "texte": "Marine Le Pen commence une visite à La Réunion (14-16 décembre), consacrée notamment à son programme économique (Outre-mer La 1ère).",
-      "source": "https://la1ere.franceinfo.fr/reunion/marine-le-pen-tend-l-oreille-et-deroule-son-programme-economique-pour-son-premier-jour-de-visite-a-la-reunion-1767254.html"
-    },
-    {
-      "date": "2026-12-13",
-      "texte": "Au meeting du Robert (Martinique), Jean-Luc Mélenchon répond aux propositions de David Lisnard et propose un référendum national puis local sur l'indépendance de la Nouvelle-Calédonie (AFP).",
-      "source": "https://www.arabnews.fr/france/en-meeting-depuis-la-martinique-m%C3%A9lenchon-adresse-un-020-%C3%A0-lisnard-3000888"
-    },
-    {
-      "date": "2026-12-13",
-      "texte": "Les adhérents des Écologistes approuvent l'accord de coalition avec La France insoumise et le soutien à Jean-Luc Mélenchon : 67 % pour, 33 % contre, avec 75 % de participation (Public Sénat).",
-      "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
-    },
-    {
-      "date": "2026-12-13",
-      "texte": "Premier grand meeting de David Lisnard à Eurexpo (Chassieu) : environ 15 000 personnes selon Reuters. Il présente des propositions sur la CSG, les impôts de production, les 35 heures, les retraites et l'immigration.",
-      "source": "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54"
-    },
-    {
-      "date": "2026-12-13",
-      "texte": "À Bouéni (Mayotte), deux ans après le cyclone Chido, Marine Le Pen présente des propositions sur l'eau potable, l'immigration, la sécurité et les relations avec les Comores (Le Journal de Mayotte).",
-      "source": "https://lejournaldemayotte.yt/articles/marine-le-pen-a-boueni-un-discours-axe-sur-limmigration-la-securite-et-la-crise-de-leau-a-mayotte"
-    },
-    {
-      "date": "2026-12-13",
-      "texte": "Jean-Luc Mélenchon tient un meeting au Robert (Martinique), en clôture du congrès du mouvement Péyi-A ; sa tournée aux Antilles se poursuit jusqu'au 19 décembre (RCI).",
-      "source": "https://rci.fm/martinique/infos/Politique/Accueilli-laeroport-Aime-Cesaire-Jean-Luc-Melenchon-lance-sa-tournee-antillaise-en"
-    },
-    {
-      "date": "2026-12-13",
-      "texte": "David Lisnard tient son premier grand meeting de campagne à Eurexpo (Chassieu, près de Lyon) ; plus de 10 000 personnes sont attendues selon les organisateurs (Lyonmag).",
-      "source": "https://www.lyonmag.com/article/155340/presidentielle-david-lisnard-pousse-les-murs-d-eurexpo-les-inscriptions-pour-son-meeting-rouvrent"
     }
   ],
   "candidats": [
@@ -428,6 +433,11 @@
           "theme": "Retraites",
           "texte": "Supprimer l'âge légal de départ à la retraite.",
           "source": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les"
+        },
+        {
+          "theme": "Climat et chaleur",
+          "texte": "Plan prioritaire pour adapter en cinq ans à la chaleur l'ensemble des écoles et des hôpitaux, ainsi que les établissements médico-sociaux (LCP).",
+          "source": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
         }
       ],
       "sources": [
@@ -441,7 +451,8 @@
         "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5",
         "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe",
         "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
-        "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les"
+        "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
+        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
       ]
     },
     {
@@ -723,7 +734,8 @@
       "parcours": [
         "Primaire organisée avec le PS, Place publique et la GRS",
         "Premier grand meeting parisien le 6 décembre 2026 au Paris Event Center de La Villette",
-        "Soutien de Bernard Cazeneuve (La Convention) officialisé le 18 décembre 2026 lors d'une conférence de presse commune à Paris (Public Sénat)"
+        "Soutien de Bernard Cazeneuve (La Convention) officialisé le 18 décembre 2026 lors d'une conférence de presse commune à Paris (Public Sénat)",
+        "Le 22 décembre 2026 à Marseille, Amine Kessaci, qui a quitté Les Écologistes après leur accord avec LFI, rejoint sa campagne (LCP)"
       ],
       "propositions": [
         {
@@ -790,6 +802,11 @@
           "theme": "Retraites",
           "texte": "Faire contribuer davantage les retraités les plus aisés (seuil de revenu non fixé à ce stade).",
           "source": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les"
+        },
+        {
+          "theme": "Climat et chaleur",
+          "texte": "Climatiser d'abord pour les plus vulnérables, avec isolation et végétalisation ; location d'urgence de climatiseurs, piscines gratuites et refuges climatiques pendant les canicules (LCP).",
+          "source": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
         }
       ],
       "sources": [
@@ -805,7 +822,9 @@
         "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553",
         "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67",
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-je-suis-la-pour-vous-aider-bernard-cazeneuve-pousse-raphael-glucksmann-au-rassemblement-au-dela-de-la-gauche",
-        "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les"
+        "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
+        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
+        "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael"
       ]
     },
     {
@@ -1080,6 +1099,11 @@
           "theme": "Fiscalité",
           "texte": "Exclure la résidence principale, jusqu'à 850 000 euros, de l'assiette des droits de donation et de succession.",
           "source": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+        },
+        {
+          "theme": "Climat et chaleur",
+          "texte": "« Plan clim » sur dix ans pour les particuliers et les bâtiments publics, avec prêts à taux zéro (LCP).",
+          "source": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
         }
       ],
       "sources": [
@@ -1101,7 +1125,8 @@
         "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5",
         "https://www.lalibre.be/international/europe/elections-france/2026/12/18/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-FVPZFYTO2JAJVIIKL2VII3R764/",
         "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe",
-        "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+        "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
       ]
     },
     {
@@ -1218,6 +1243,11 @@
           "theme": "Fiscalité",
           "texte": "Supprimer les droits de succession en ligne directe.",
           "source": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+        },
+        {
+          "theme": "Climat et chaleur",
+          "texte": "Installer largement la climatisation ; il désigne la réglementation et les normes de construction comme principal obstacle (série « débats de fin d'année » de LCP).",
+          "source": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
         }
       ],
       "liens": [
@@ -1244,7 +1274,8 @@
         "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53",
         "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553",
         "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe",
-        "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+        "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
       ]
     },
     {
@@ -1396,6 +1427,16 @@
           "theme": "Fiscalité",
           "texte": "Plafonner chaque héritage à 12 millions d'euros ; soutien à une taxe Zucman sur les grandes fortunes.",
           "source": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+        },
+        {
+          "theme": "Climat et chaleur",
+          "texte": "Planifier des solutions de rafraîchissement dans les écoles, hôpitaux, Ehpad et espaces publics (réseaux de fraîcheur, végétalisation, ombrières, climatisation), en privilégiant l'isolation des logements plutôt qu'un plan massif de climatisation (LCP).",
+          "source": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
+        },
+        {
+          "theme": "Sécurité",
+          "texte": "Réorganiser en profondeur la police ; il critique les contrôles au faciès et la présomption de légitime défense des forces de l'ordre (entretien au Grand Continent, rapporté par LCP).",
+          "source": "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee"
         }
       ],
       "liens": [
@@ -1417,7 +1458,9 @@
         "https://www.arabnews.fr/france/en-meeting-depuis-la-martinique-m%C3%A9lenchon-adresse-un-020-%C3%A0-lisnard-3000888",
         "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6",
         "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553",
-        "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+        "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
+        "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee"
       ]
     },
     {
@@ -1587,6 +1630,11 @@
           "theme": "Tourisme",
           "texte": "Pas de ministre du Tourisme, mais un comité interministériel régulier ; laisser les communes fixer plus librement la taxe de séjour (Grand oral du tourisme, 1er décembre 2026).",
           "source": "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
+        },
+        {
+          "theme": "Climat et chaleur",
+          "texte": "Climatiser les lieux qui accueillent des personnes fragiles ; développer des réseaux de froid pour les logements sociaux et les Ehpad ; planter des arbres (LCP).",
+          "source": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
         }
       ],
       "sources": [
@@ -1599,7 +1647,8 @@
         "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
         "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53",
         "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-une-audience-judiciaire-importante-pour-marine-le-pen-de-nouvelles-motions-de-censure-examinees-a-lassemblee-216683b4-b696-4ce9-a63a-5e3e639aa2a6",
-        "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe"
+        "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe",
+        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
       ]
     },
     {
@@ -1793,6 +1842,11 @@
           "theme": "Retraites",
           "texte": "Retraite à taux plein à 65 ans, avec un départ possible dès 63 ans.",
           "source": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les"
+        },
+        {
+          "theme": "Climat et chaleur",
+          "texte": "Accélérer la climatisation des hôpitaux, des écoles et des logements, en complément de l'isolation (LCP).",
+          "source": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
         }
       ],
       "sources": [
@@ -1809,7 +1863,8 @@
         "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553",
         "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe",
         "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
-        "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les"
+        "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
+        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
       ],
       "videos": [
         {
@@ -1830,7 +1885,8 @@
       "parcours": [
         "Le 25 novembre 2026 au Salon des maires, s'exprime sur l'Ukraine et sur le calendrier de l'élection",
         "Le 25 novembre 2026, déclare avoir déjà plus de 100 parrainages d'élus, sur les 500 nécessaires",
-        "Le 2 décembre 2026, dément tout retrait de sa candidature"
+        "Le 2 décembre 2026, dément tout retrait de sa candidature",
+        "Décembre 2026 : après vingt jours sans apparition publique consacrés à son programme, reprend sa campagne (Toulouse le 16 décembre) et change de directeur de campagne et de directrice de la communication ; déplacement prévu en Guadeloupe en janvier (Ouest-France)"
       ],
       "propositions": [
         {
@@ -1857,6 +1913,11 @@
           "theme": "Retraites",
           "texte": "Réformer les retraites en gardant la répartition, sans exclure une part de capitalisation.",
           "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+        },
+        {
+          "theme": "Priorités",
+          "texte": "Dans une lettre aux Français : place centrale pour la jeunesse, simplification des règles, réduction de la dette par une meilleure gestion de l'argent public (Ouest-France).",
+          "source": "https://www.ouest-france.fr/elections/presidentielle/apres-un-trou-de-vingt-jours-dans-son-agenda-le-candidat-a-la-presidentielle-teddy-riner-de-retour-dans-les-ecrans-radar-fc1ba5be-fd29-11f1-a606-fb5dc38b9a4b"
         }
       ],
       "sources": [
@@ -1866,7 +1927,8 @@
         "https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152",
         "https://www.sudradio.fr/sud-radio/parrainages-russie-ukraine-dates-de-la-presidentielle-riner-montre-les-muscles",
         "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53",
-        "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+        "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+        "https://www.ouest-france.fr/elections/presidentielle/apres-un-trou-de-vingt-jours-dans-son-agenda-le-candidat-a-la-presidentielle-teddy-riner-de-retour-dans-les-ecrans-radar-fc1ba5be-fd29-11f1-a606-fb5dc38b9a4b"
       ]
     },
     {
@@ -1985,6 +2047,11 @@
           "theme": "Fiscalité",
           "texte": "Exonérer les successions en ligne directe jusqu'à 1 million d'euros, avec une forte progressivité au-delà ; rétablir un ISF.",
           "source": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+        },
+        {
+          "theme": "Climat et chaleur",
+          "texte": "En cas de canicule, permettre à chacun de rejoindre un lieu frais à moins de 20 minutes ; rénovation des espaces publics par l'État et les collectivités (LCP).",
+          "source": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
         }
       ],
       "sources": [
@@ -1992,7 +2059,8 @@
         "https://lcp.fr/actualites/presidentielle-2027-dominique-villepin-veut-une-nouvelle-abolition-des-privileges-et-un",
         "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
         "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
-        "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+        "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
       ]
     },
     {
@@ -2049,6 +2117,11 @@
           "theme": "Fiscalité",
           "texte": "Supprimer les droits de succession en ligne directe.",
           "source": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+        },
+        {
+          "theme": "Climat et chaleur",
+          "texte": "Climatiser les hôpitaux publics ; il reproche aux gouvernements successifs leur inaction sur ce point (LCP).",
+          "source": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
         }
       ],
       "sources": [
@@ -2058,7 +2131,8 @@
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
         "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
         "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-une-audience-judiciaire-importante-pour-marine-le-pen-de-nouvelles-motions-de-censure-examinees-a-lassemblee-216683b4-b696-4ce9-a63a-5e3e639aa2a6",
-        "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+        "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
       ]
     }
   ],
