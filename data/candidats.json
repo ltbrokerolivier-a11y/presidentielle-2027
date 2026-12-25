@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-24",
+    "derniere_mise_a_jour": "2026-12-25",
     "premier_tour": "2027-04-11",
     "second_tour": "2027-04-25"
   },
@@ -92,6 +92,11 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2026-12-24",
+      "texte": "Le Grand Continent publie une synthèse des positions de Marine Le Pen, Édouard Philippe, Bruno Retailleau, Raphaël Glucksmann et Jean-Luc Mélenchon sur les institutions et l'Europe, tirée de ses entretiens de décembre.",
+      "source": "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
+    },
     {
       "date": "2026-12-23",
       "texte": "Dates du scrutin : l'Élysée annonce, après une nouvelle consultation des partis, que le 1er tour aura lieu le 11 avril 2027 et le 2nd tour le 25 avril 2027 (au lieu des 18 avril et 2 mai). Un décret doit être publié au plus tard le 31 janvier (LCP).",
@@ -285,11 +290,6 @@
     {
       "date": "2026-12-15",
       "texte": "Nicolas Dupont-Aignan indique sur CNews que sa première mesure serait un référendum d'initiative citoyenne (Ouest-France).",
-      "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
-    },
-    {
-      "date": "2026-12-15",
-      "texte": "Les Écologistes annoncent qu'ils prêteront de l'argent à La France insoumise pour la campagne de Jean-Luc Mélenchon ; les discussions sont en cours. Raphaël Glucksmann critique l'alliance LFI-Écologistes sur X (Ouest-France).",
       "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
     }
   ],
@@ -817,6 +817,16 @@
           "theme": "Climat et chaleur",
           "texte": "Climatiser d'abord pour les plus vulnérables, avec isolation et végétalisation ; location d'urgence de climatiseurs, piscines gratuites et refuges climatiques pendant les canicules (LCP).",
           "source": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
+        },
+        {
+          "theme": "Europe",
+          "texte": "Supprimer le droit de veto des États au Conseil de l'Union européenne ; saisir les avoirs russes gelés (210 milliards d'euros selon Le Grand Continent).",
+          "source": "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
+        },
+        {
+          "theme": "Institutions",
+          "texte": "Président du Conseil constitutionnel élu par ses pairs (Le Grand Continent).",
+          "source": "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
         }
       ],
       "sources": [
@@ -834,7 +844,8 @@
         "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-je-suis-la-pour-vous-aider-bernard-cazeneuve-pousse-raphael-glucksmann-au-rassemblement-au-dela-de-la-gauche",
         "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
         "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
-        "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael"
+        "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
+        "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
       ]
     },
     {
@@ -1114,6 +1125,11 @@
           "theme": "Climat et chaleur",
           "texte": "« Plan clim » sur dix ans pour les particuliers et les bâtiments publics, avec prêts à taux zéro (LCP).",
           "source": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
+        },
+        {
+          "theme": "Institutions",
+          "texte": "Référendum d'initiative partagée déclenché à partir de 2 millions de signatures ; inscrire la priorité nationale dans la Constitution ; réflexion sur un retour au septennat (Le Grand Continent).",
+          "source": "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
         }
       ],
       "sources": [
@@ -1136,7 +1152,8 @@
         "https://www.lalibre.be/international/europe/elections-france/2026/12/18/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-FVPZFYTO2JAJVIIKL2VII3R764/",
         "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe",
         "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
-        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
+        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
+        "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
       ]
     },
     {
@@ -1447,6 +1464,11 @@
           "theme": "Sécurité",
           "texte": "Réorganiser en profondeur la police ; il critique les contrôles au faciès et la présomption de légitime défense des forces de l'ordre (entretien au Grand Continent, rapporté par LCP).",
           "source": "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee"
+        },
+        {
+          "theme": "Europe",
+          "texte": "Pas de sortie de l'euro ni de l'Union européenne ; Assemblée constituante convoquée par référendum (article 11) (Le Grand Continent).",
+          "source": "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
         }
       ],
       "liens": [
@@ -1470,7 +1492,8 @@
         "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553",
         "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
         "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
-        "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee"
+        "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee",
+        "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
       ]
     },
     {
@@ -1645,6 +1668,11 @@
           "theme": "Climat et chaleur",
           "texte": "Climatiser les lieux qui accueillent des personnes fragiles ; développer des réseaux de froid pour les logements sociaux et les Ehpad ; planter des arbres (LCP).",
           "source": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
+        },
+        {
+          "theme": "Europe",
+          "texte": "Respecter le droit européen, sauf en matière de défense (Le Grand Continent).",
+          "source": "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
         }
       ],
       "sources": [
@@ -1658,7 +1686,8 @@
         "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53",
         "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-une-audience-judiciaire-importante-pour-marine-le-pen-de-nouvelles-motions-de-censure-examinees-a-lassemblee-216683b4-b696-4ce9-a63a-5e3e639aa2a6",
         "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe",
-        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
+        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
+        "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
       ]
     },
     {
@@ -1863,6 +1892,11 @@
           "theme": "Climat et chaleur",
           "texte": "Accélérer la climatisation des hôpitaux, des écoles et des logements, en complément de l'isolation (LCP).",
           "source": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
+        },
+        {
+          "theme": "Institutions",
+          "texte": "S'il est élu, déposer une révision constitutionnelle au Sénat dès la fin mai, suivie d'un référendum à l'automne ; inscrire la tradition judéo-chrétienne dans la Constitution (Le Grand Continent).",
+          "source": "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
         }
       ],
       "sources": [
@@ -1880,7 +1914,8 @@
         "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe",
         "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
         "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
-        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
+        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
+        "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
       ],
       "videos": [
         {
