@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-25",
+    "derniere_mise_a_jour": "2026-12-26",
     "premier_tour": "2027-04-11",
     "second_tour": "2027-04-25"
   },
@@ -94,8 +94,18 @@
   "actualites": [
     {
       "date": "2026-12-24",
+      "texte": "LCP compare les positions des candidats sur la réduction du déficit public (Le Pen, Zemmour, Attal, Philippe, Retailleau, Lisnard, Villepin, Glucksmann, Mélenchon).",
+      "source": "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle"
+    },
+    {
+      "date": "2026-12-24",
       "texte": "Le Grand Continent publie une synthèse des positions de Marine Le Pen, Édouard Philippe, Bruno Retailleau, Raphaël Glucksmann et Jean-Luc Mélenchon sur les institutions et l'Europe, tirée de ses entretiens de décembre.",
       "source": "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
+    },
+    {
+      "date": "2026-12-23",
+      "texte": "LCP compare les positions des candidats sur l'aide à l'Ukraine (Le Pen, Philippe, Villepin, Attal, Glucksmann, Retailleau, Lisnard, Mélenchon, Zemmour).",
+      "source": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
     },
     {
       "date": "2026-12-23",
@@ -281,16 +291,6 @@
       "date": "2026-12-15",
       "texte": "Bruno Retailleau, lors d'une conférence de presse sur la protection de l'enfance, défend la castration chimique pour les délinquants jugés dangereux (Ouest-France).",
       "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
-    },
-    {
-      "date": "2026-12-15",
-      "texte": "Édouard Philippe exclut de retirer sa candidature et dit vouloir faire campagne de manière « extrêmement déterminée » (Ouest-France).",
-      "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
-    },
-    {
-      "date": "2026-12-15",
-      "texte": "Nicolas Dupont-Aignan indique sur CNews que sa première mesure serait un référendum d'initiative citoyenne (Ouest-France).",
-      "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
     }
   ],
   "candidats": [
@@ -448,6 +448,16 @@
           "theme": "Climat et chaleur",
           "texte": "Plan prioritaire pour adapter en cinq ans à la chaleur l'ensemble des écoles et des hôpitaux, ainsi que les établissements médico-sociaux (LCP).",
           "source": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
+        },
+        {
+          "theme": "Finances publiques",
+          "texte": "Environ 150 milliards d'euros d'économies, aux deux tiers sur les dépenses sociales ; déficit sous 3 % avant 2032 ; « frein d'urgence » de 20 milliards dès 2027.",
+          "source": "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle"
+        },
+        {
+          "theme": "Ukraine",
+          "texte": "Continuer à soutenir l'Ukraine et utiliser les avoirs russes gelés en Europe pour financer ce soutien.",
+          "source": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
         }
       ],
       "sources": [
@@ -462,7 +472,9 @@
         "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe",
         "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
         "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
-        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
+        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
+        "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle",
+        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
       ]
     },
     {
@@ -477,13 +489,43 @@
         "Ancienne membre du Parti socialiste",
         "Ministre de l'Écologie sous la présidence de François Hollande (2012-2013)",
         "Candidate à la primaire écologiste de 2022",
-        "Depuis le retrait de Marine Tondelier, se présente comme la principale candidate écologiste (Toute l'Europe, décembre 2026)"
+        "Depuis le retrait de Marine Tondelier, se présente comme la principale candidate écologiste (Toute l'Europe, décembre 2026)",
+        "Entretien à Ouest-France (16 décembre 2026) : défend une écologie fondée sur la décroissance et la santé, et veut un bulletin écologiste au 1er tour"
       ],
-      "propositions": [],
+      "propositions": [
+        {
+          "theme": "Santé",
+          "texte": "Priorité à la santé : pouvoir manger et boire sans s'empoisonner et accéder aux soins ; avenir de la ruralité.",
+          "source": "https://www.delphinebatho.fr/"
+        },
+        {
+          "theme": "Climat",
+          "texte": "Se protéger du réchauffement et agir sur les causes de la vie chère (« sécurité climatique et paix »).",
+          "source": "https://www.delphinebatho.fr/"
+        },
+        {
+          "theme": "Cadre de vie",
+          "texte": "Protéger la nature et les paysages, embellir les lieux de vie, faire place à l'art et aux associations.",
+          "source": "https://www.delphinebatho.fr/"
+        },
+        {
+          "theme": "Institutions",
+          "texte": "Une « République terrestre » : révolution écologique démocratique et non violente, en s'appuyant sur les territoires et la société civile.",
+          "source": "https://www.delphinebatho.fr/"
+        }
+      ],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://www.linfodurable.fr/lex-ministre-delphine-batho-candidate-la-presidentielle-pour-conjurer-la-rikikisation-de-lecologie",
-        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque"
+        "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque",
+        "https://www.delphinebatho.fr/",
+        "https://www.ouest-france.fr/elections/presidentielle/entretien-lecologie-nest-pas-une-sous-tendance-de-la-gauche-affirme-delphine-batho-candidate-a-la-presidentielle-de-2027-039215f4-f892-11f1-bc35-f5b0b2963f67"
+      ],
+      "liens": [
+        {
+          "label": "Site de campagne",
+          "url": "https://www.delphinebatho.fr/"
+        }
       ]
     },
     {
@@ -827,6 +869,11 @@
           "theme": "Institutions",
           "texte": "Président du Conseil constitutionnel élu par ses pairs (Le Grand Continent).",
           "source": "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
+        },
+        {
+          "theme": "Ukraine",
+          "texte": "Saisir les avoirs russes gelés au profit de l'Ukraine ; emprunt européen commun de 500 milliards d'euros pour un réarmement coordonné.",
+          "source": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
         }
       ],
       "sources": [
@@ -845,7 +892,8 @@
         "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
         "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
         "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
-        "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
+        "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/",
+        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
       ]
     },
     {
@@ -1130,6 +1178,11 @@
           "theme": "Institutions",
           "texte": "Référendum d'initiative partagée déclenché à partir de 2 millions de signatures ; inscrire la priorité nationale dans la Constitution ; réflexion sur un retour au septennat (Le Grand Continent).",
           "source": "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
+        },
+        {
+          "theme": "Ukraine",
+          "texte": "Arrêter l'aide à l'Ukraine, sauf aide matérielle ou humanitaire ponctuelle ; organiser une conférence de paix à Paris ; opposée à l'entrée de l'Ukraine dans l'OTAN.",
+          "source": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
         }
       ],
       "sources": [
@@ -1153,7 +1206,8 @@
         "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe",
         "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
         "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
-        "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
+        "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/",
+        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
       ]
     },
     {
@@ -1275,6 +1329,11 @@
           "theme": "Climat et chaleur",
           "texte": "Installer largement la climatisation ; il désigne la réglementation et les normes de construction comme principal obstacle (série « débats de fin d'année » de LCP).",
           "source": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
+        },
+        {
+          "theme": "Ukraine",
+          "texte": "Soutien à l'Ukraine, sans envoi de troupes combattantes françaises.",
+          "source": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
         }
       ],
       "liens": [
@@ -1302,7 +1361,8 @@
         "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553",
         "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe",
         "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
-        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
+        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
+        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
       ]
     },
     {
@@ -1469,6 +1529,16 @@
           "theme": "Europe",
           "texte": "Pas de sortie de l'euro ni de l'Union européenne ; Assemblée constituante convoquée par référendum (article 11) (Le Grand Continent).",
           "source": "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
+        },
+        {
+          "theme": "Finances publiques",
+          "texte": "Geler la part de la dette française détenue par la BCE (annulation ou conversion en dette perpétuelle à taux zéro) ; interdire à la BCE de revendre la dette des États.",
+          "source": "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle"
+        },
+        {
+          "theme": "Ukraine",
+          "texte": "Selon l'accord LFI-Écologistes : soutien à l'Ukraine tant que la guerre d'agression continue ; un accord de paix doit être accepté par le peuple ukrainien.",
+          "source": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
         }
       ],
       "liens": [
@@ -1493,7 +1563,9 @@
         "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
         "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
         "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee",
-        "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
+        "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/",
+        "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle",
+        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
       ]
     },
     {
@@ -1673,6 +1745,16 @@
           "theme": "Europe",
           "texte": "Respecter le droit européen, sauf en matière de défense (Le Grand Continent).",
           "source": "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
+        },
+        {
+          "theme": "Finances publiques",
+          "texte": "Environ 150 milliards d'euros d'économies ; déficit sous 2,5 % en fin de mandat ; 250 000 postes de fonctionnaires en moins ; une trentaine d'agences fusionnées, supprimées ou privatisées ; référendum sur une règle d'or en début de mandat.",
+          "source": "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle"
+        },
+        {
+          "theme": "Ukraine",
+          "texte": "Entrée de l'Ukraine dans l'OTAN et ancrage dans l'Union européenne ; participation pleine de la France au soutien à Kiev.",
+          "source": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
         }
       ],
       "sources": [
@@ -1687,7 +1769,9 @@
         "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-une-audience-judiciaire-importante-pour-marine-le-pen-de-nouvelles-motions-de-censure-examinees-a-lassemblee-216683b4-b696-4ce9-a63a-5e3e639aa2a6",
         "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe",
         "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
-        "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
+        "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/",
+        "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle",
+        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
       ]
     },
     {
@@ -1897,6 +1981,11 @@
           "theme": "Institutions",
           "texte": "S'il est élu, déposer une révision constitutionnelle au Sénat dès la fin mai, suivie d'un référendum à l'automne ; inscrire la tradition judéo-chrétienne dans la Constitution (Le Grand Continent).",
           "source": "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
+        },
+        {
+          "theme": "Ukraine",
+          "texte": "Des négociations de paix seulement quand Vladimir Poutine sera convaincu de ne pas pouvoir gagner militairement ; maintien de l'aide à son niveau actuel, centrée sur la livraison d'équipements.",
+          "source": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
         }
       ],
       "sources": [
@@ -1915,7 +2004,8 @@
         "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
         "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
         "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
-        "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
+        "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/",
+        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
       ],
       "videos": [
         {
@@ -1988,12 +2078,51 @@
       "nom": "Rohou",
       "parti": "Mouvement écologiste indépendant",
       "statut": "declare",
-      "fonction": "",
-      "declaration": "Candidature annoncée (citée par LCP parmi les personnalités moins connues).",
-      "parcours": [],
-      "propositions": [],
+      "fonction": "Ingénieur, directeur de la maintenance de l'exploitant du tramway de Luxembourg (depuis 2019) ; membre du bureau national du MEI",
+      "declaration": "Désigné candidat du Mouvement écologiste indépendant lors des journées d'été du mouvement à Rodez en 2026 (site du MEI).",
+      "parcours": [
+        "Né à Brest en 1969 ; ingénieur diplômé de l'Université de technologie de Compiègne (1992)",
+        "Ingénieur puis cadre à la SNCF à partir de 1993",
+        "Candidat aux élections législatives de 2017 à Paris (13e circonscription), avec le mouvement de Rama Yade",
+        "Membre du MEI depuis 2021, dont il a été trésorier ; présent sur la liste de Yann Wehrling aux élections européennes de 2024"
+      ],
+      "propositions": [
+        {
+          "theme": "Environnement",
+          "texte": "Créer un « Défenseur de l'environnement », autorité indépendante pouvant alerter et intervenir quand une décision publique menace l'environnement.",
+          "source": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/"
+        },
+        {
+          "theme": "Énergie",
+          "texte": "Faire de la rénovation énergétique des bâtiments un chantier national, en commençant par les moins performants.",
+          "source": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/"
+        },
+        {
+          "theme": "Économie",
+          "texte": "Relocaliser les productions essentielles à la vie quotidienne et à l'indépendance du pays.",
+          "source": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/"
+        },
+        {
+          "theme": "Territoires",
+          "texte": "Arrêter l'artificialisation des sols et construire en priorité dans les zones déjà urbanisées.",
+          "source": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/"
+        },
+        {
+          "theme": "Institutions",
+          "texte": "Représentation plus proportionnelle dans les assemblées ; référendum d'initiative citoyenne encadré.",
+          "source": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/"
+        }
+      ],
       "sources": [
-        "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+        "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+        "https://les-ecologistes-mei.org/erwan-rohou/",
+        "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/"
+      ],
+      "liens": [
+        {
+          "label": "Site du Mouvement écologiste indépendant",
+          "url": "https://les-ecologistes-mei.org/"
+        }
       ]
     },
     {
@@ -2103,6 +2232,16 @@
           "theme": "Climat et chaleur",
           "texte": "En cas de canicule, permettre à chacun de rejoindre un lieu frais à moins de 20 minutes ; rénovation des espaces publics par l'État et les collectivités (LCP).",
           "source": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
+        },
+        {
+          "theme": "Finances publiques",
+          "texte": "Une loi organique fixant les objectifs de déficit pour chacune des cinq années du mandat ; déficit à 2,9 % en 2031.",
+          "source": "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle"
+        },
+        {
+          "theme": "Ukraine",
+          "texte": "Adhésion progressive de l'Ukraine à l'Union européenne ; aide financière et militaire à Kiev inscrite dans la durée.",
+          "source": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
         }
       ],
       "sources": [
@@ -2111,7 +2250,9 @@
         "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
         "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
         "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
-        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
+        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
+        "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle",
+        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
       ]
     },
     {
@@ -2173,6 +2314,16 @@
           "theme": "Climat et chaleur",
           "texte": "Climatiser les hôpitaux publics ; il reproche aux gouvernements successifs leur inaction sur ce point (LCP).",
           "source": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
+        },
+        {
+          "theme": "Finances publiques",
+          "texte": "Atteindre progressivement 280 milliards d'euros d'économies par an : une moitié pour réduire le déficit, l'autre pour baisser les impôts.",
+          "source": "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle"
+        },
+        {
+          "theme": "Ukraine",
+          "texte": "Maintenir les livraisons d'armes françaises à l'Ukraine, en considérant que ce n'est pas la guerre de la France.",
+          "source": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
         }
       ],
       "sources": [
@@ -2183,7 +2334,9 @@
         "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
         "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-une-audience-judiciaire-importante-pour-marine-le-pen-de-nouvelles-motions-de-censure-examinees-a-lassemblee-216683b4-b696-4ce9-a63a-5e3e639aa2a6",
         "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
-        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la"
+        "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
+        "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle",
+        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
       ]
     }
   ],
