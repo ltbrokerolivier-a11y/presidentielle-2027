@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-26",
+    "derniere_mise_a_jour": "2026-12-27",
     "premier_tour": "2027-04-11",
     "second_tour": "2027-04-25"
   },
@@ -103,6 +103,11 @@
       "source": "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
     },
     {
+      "date": "2026-12-24",
+      "texte": "Les Écologistes : après le départ du porte-parole Amine Kessaci le 22 décembre, la trésorière du parti Samia Lakehal quitte aussi le parti le même jour, après l'accord avec La France insoumise pour soutenir Jean-Luc Mélenchon (La Libre).",
+      "source": "https://www.lalibre.be/international/europe/elections-france/2026/12/24/presidentielle-2027-les-defections-senchainent-du-cote-des-ecologistes-apres-laccord-conclu-avec-lfi-VF3RDHDVRVCO3LKPW6XBTVYUSI/"
+    },
+    {
       "date": "2026-12-23",
       "texte": "LCP compare les positions des candidats sur l'aide à l'Ukraine (Le Pen, Philippe, Villepin, Attal, Glucksmann, Retailleau, Lisnard, Mélenchon, Zemmour).",
       "source": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
@@ -168,6 +173,11 @@
       "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-lelection-la-plus-chere-de-lhistoire"
     },
     {
+      "date": "2026-12-21",
+      "texte": "Projet d'attentat visant notamment le siège de LFI : Manuel Bompard (LFI) regrette que le parti n'ait pas été directement informé ; le ministre de l'Intérieur Laurent Nuñez estime qu'il n'y a pas lieu de rehausser la sécurité ; le procureur national antiterroriste doit mettre en place un protocole d'information avec les candidats et les partis (LCP).",
+      "source": "https://lcp.fr/actualites/projet-terroriste-contre-le-siege-de-la-france-insoumise-quels-dispositifs-de-protection"
+    },
+    {
       "date": "2026-12-20",
       "texte": "Le ministre de l'Intérieur Laurent Nuñez déclare sur France Inter que la décision sur les dates de l'élection sera prise « dans les jours qui viennent » (Ouest-France).",
       "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-decision-sur-les-dates-de-lelection-sera-prise-dans-les-jours-qui-viennent-annonce-laurent-nunez-d24106c6-fc75-11f1-a606-fb5dc38b9a4b"
@@ -176,6 +186,11 @@
       "date": "2026-12-20",
       "texte": "LCP compare les positions des candidats sur les retraites : âge de départ, durée de cotisation, capitalisation et contribution des retraités aisés (Mélenchon, Glucksmann, Philippe, Attal, Retailleau, etc.).",
       "source": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les"
+    },
+    {
+      "date": "2026-12-20",
+      "texte": "Deux jeunes hommes de 17 et 18 ans, interpellés par la DGSI le 18 novembre, sont mis en examen pour association de malfaiteurs terroriste et écroués ; le siège de La France insoumise figurait parmi les cibles envisagées. Ils contestent les faits ; présomption d'innocence (AFP, via La Libre).",
+      "source": "https://www.lalibre.be/dernieres-depeches/2026/12/20/deux-adolescents-ecroues-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees-N4XNLJFQTZDV5H7NM5J46HUJQE/"
     },
     {
       "date": "2026-12-18",
@@ -276,21 +291,6 @@
       "date": "2026-12-15",
       "texte": "Le ministre de l'Intérieur Laurent Nuñez reçoit en fin d'après-midi les représentants des partis pour une nouvelle consultation sur les dates du scrutin (18 avril et 2 mai). Aucun détail n'avait filtré le soir même (Ouest-France).",
       "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
-    },
-    {
-      "date": "2026-12-15",
-      "texte": "Marine Le Pen annonce son deuxième grand meeting de campagne à Vannes le 16 janvier 2027, après celui d'Orléans (Ouest-France).",
-      "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
-    },
-    {
-      "date": "2026-12-15",
-      "texte": "David Lisnard se met en retrait de la présidence de l'Association des maires de France (AMF) à partir du 15 janvier pour faire campagne (Ouest-France).",
-      "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
-    },
-    {
-      "date": "2026-12-15",
-      "texte": "Bruno Retailleau, lors d'une conférence de presse sur la protection de l'enfance, défend la castration chimique pour les délinquants jugés dangereux (Ouest-France).",
-      "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
     }
   ],
   "candidats": [
@@ -358,19 +358,26 @@
       "parcours": [
         "Conseiller de Paris (2001-2008)",
         "Candidat en 2017 : 9e, 0,92 %",
-        "2022 : n'a pas pu se présenter, faute de parrainages suffisants (Public Sénat)"
+        "2022 : n'a pas pu se présenter, faute de parrainages suffisants (Public Sénat)",
+        "Septembre 2025 : refuse une primaire avec Nicolas Dupont-Aignan et Florian Philippot ; dit vouloir se présenter au nom de son propre mouvement (Sud Radio)"
       ],
       "propositions": [
         {
           "theme": "Europe",
           "texte": "Sortie de la France de l'Union européenne et de l'euro ; demande de débats télévisés sur ce sujet (agriculture, industrie, euro, géopolitique).",
           "source": "https://www.upr.fr/wp-content/uploads/2026/01/Lettre_ouverte_d_Asselineau_aux_syndicats_agricoles.pdf"
+        },
+        {
+          "theme": "Économie",
+          "texte": "Rétablir le contrôle des mouvements de capitaux (entretien de septembre 2025).",
+          "source": "https://www.sudradio.fr/sud-radio/asselineau-nous-ne-sommes-pas-des-souverainistes"
         }
       ],
       "sources": [
         "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
         "https://www.upr.fr/wp-content/uploads/2026/01/Lettre_ouverte_d_Asselineau_aux_syndicats_agricoles.pdf",
-        "https://www.publicsenat.fr/actualites/politique/presidentielle-de-2027-qui-sont-les-candidats-declares-ou-presque-a-lelection"
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-de-2027-qui-sont-les-candidats-declares-ou-presque-a-lelection",
+        "https://www.sudradio.fr/sud-radio/asselineau-nous-ne-sommes-pas-des-souverainistes"
       ]
     },
     {
@@ -957,7 +964,18 @@
         "Soutenue par Gaël Quirante, syndicaliste et postier, qui fait campagne avec elle",
         "Selon le communiqué, NPA-R avait proposé une campagne commune à Lutte ouvrière, qui a refusé"
       ],
-      "propositions": [],
+      "propositions": [
+        {
+          "theme": "Social",
+          "texte": "Défendre les salaires, les retraites, les allocations chômage, l'emploi et les services publics (éducation, santé, logement) (orientations du communiqué de candidature, juin 2026).",
+          "source": "https://npa-revolutionnaires.org/articles/communique-presidentielle-2027-selma-labib-une-candidature-ouvriere-et-revolutionnaire-soutenue-par-gael-quirante"
+        },
+        {
+          "theme": "International",
+          "texte": "Opposition à l'impérialisme français, aux bases militaires et au soutien à Israël et aux États-Unis au Moyen-Orient.",
+          "source": "https://npa-revolutionnaires.org/articles/communique-presidentielle-2027-selma-labib-une-candidature-ouvriere-et-revolutionnaire-soutenue-par-gael-quirante"
+        }
+      ],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
         "https://lcp.fr/actualites/presidentielle-2027-philippe-poutou-renonce-a-se-presenter-et-se-range-derriere-jean-luc",
