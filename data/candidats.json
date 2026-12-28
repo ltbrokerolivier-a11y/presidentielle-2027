@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-27",
+    "derniere_mise_a_jour": "2026-12-28",
     "premier_tour": "2027-04-11",
     "second_tour": "2027-04-25"
   },
@@ -92,6 +92,11 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2026-12-27",
+      "texte": "Dominique de Villepin (La France humaniste) : 120 personnalités, dont 63 élus et responsables politiques, publient une tribune de soutien dans La Tribune Dimanche ; une tribune n'est pas un parrainage officiel (BFMTV).",
+      "source": "https://www.bfmtv.com/politique/elections/presidentielle/le-seul-a-pouvoir-incarner-une-alternative-120-personnalites-de-la-politique-et-de-la-societe-civile-signent-une-tribune-demandant-la-victoire-de-dominique-de-villepin-en-2027_AN-202612270086.html"
+    },
     {
       "date": "2026-12-24",
       "texte": "LCP compare les positions des candidats sur la réduction du déficit public (Le Pen, Zemmour, Attal, Philippe, Retailleau, Lisnard, Villepin, Glucksmann, Mélenchon).",
@@ -286,11 +291,6 @@
       "date": "2026-12-16",
       "texte": "Agenda du jour : Édouard Philippe en déplacement à Blanquefort (Gironde) ; Éric Zemmour tient une réunion sur son programme en Loire-Atlantique ; Marine Le Pen termine sa visite à La Réunion (Ouest-France).",
       "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-une-audience-judiciaire-importante-pour-marine-le-pen-de-nouvelles-motions-de-censure-examinees-a-lassemblee-216683b4-b696-4ce9-a63a-5e3e639aa2a6"
-    },
-    {
-      "date": "2026-12-15",
-      "texte": "Le ministre de l'Intérieur Laurent Nuñez reçoit en fin d'après-midi les représentants des partis pour une nouvelle consultation sur les dates du scrutin (18 avril et 2 mai). Aucun détail n'avait filtré le soir même (Ouest-France).",
-      "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53"
     }
   ],
   "candidats": [
@@ -1804,18 +1804,25 @@
         "Ancien vice-président du Front national, qu'il quitte après la présidentielle de 2017",
         "Ancien député européen",
         "Liste aux européennes de 2024 : moins de 1 % des voix",
-        "En 2022, n'a obtenu qu'un parrainage sur les 500 nécessaires"
+        "En 2022, n'a obtenu qu'un parrainage sur les 500 nécessaires",
+        "10 novembre 2026, sur Europe 1 : dit chercher encore ses parrainages, sans donner le nombre déjà obtenu"
       ],
       "propositions": [
         {
           "theme": "Europe",
           "texte": "Sortie de la France de l'Union européenne et de l'OTAN.",
           "source": "https://www.sudradio.fr/politique/je-suis-candidat-florian-philippot-se-lance-pour-la-presidentielle-de-2027"
+        },
+        {
+          "theme": "Institutions",
+          "texte": "Remplacer les parrainages des élus par un « parrainage citoyen » : environ 150 000 électeurs inscrits choisiraient les candidats à la présidentielle.",
+          "source": "https://www.europe1.fr/politique/presidentielle-2027-florian-philippot-veut-remplacer-les-parrainages-des-elus-par-un-parrainage-citoyen-1222157"
         }
       ],
       "sources": [
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
-        "https://www.sudradio.fr/politique/je-suis-candidat-florian-philippot-se-lance-pour-la-presidentielle-de-2027"
+        "https://www.sudradio.fr/politique/je-suis-candidat-florian-philippot-se-lance-pour-la-presidentielle-de-2027",
+        "https://www.europe1.fr/politique/presidentielle-2027-florian-philippot-veut-remplacer-les-parrainages-des-elus-par-un-parrainage-citoyen-1222157"
       ]
     },
     {
@@ -2203,7 +2210,8 @@
       "fonction": "Ancien Premier ministre (2005-2007)",
       "declaration": "Candidature déclarée le 20 novembre 2026 en conférence de presse ; revendique un « positionnement transversal ».",
       "parcours": [
-        "Fondateur de La France humaniste (juin 2025)"
+        "Fondateur de La France humaniste (juin 2025)",
+        "27 décembre 2026 : tribune de soutien signée par 120 personnalités (63 élus et responsables politiques, 57 membres de la société civile) dans La Tribune Dimanche (BFMTV)"
       ],
       "propositions": [
         {
@@ -2270,7 +2278,8 @@
         "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
         "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
         "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle",
-        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
+        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+        "https://www.bfmtv.com/politique/elections/presidentielle/le-seul-a-pouvoir-incarner-une-alternative-120-personnalites-de-la-politique-et-de-la-societe-civile-signent-une-tribune-demandant-la-victoire-de-dominique-de-villepin-en-2027_AN-202612270086.html"
       ]
     },
     {
