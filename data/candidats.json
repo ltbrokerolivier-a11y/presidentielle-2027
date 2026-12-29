@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-28",
+    "derniere_mise_a_jour": "2026-12-29",
     "premier_tour": "2027-04-11",
     "second_tour": "2027-04-25"
   },
@@ -93,9 +93,19 @@
   ],
   "actualites": [
     {
+      "date": "2026-12-28",
+      "texte": "Teddy Riner (sans étiquette) tient son premier meeting de candidat le 26 décembre aux Abymes (Guadeloupe) et présente ses premières mesures : plan de l'eau sur cinq ans, plafonnement des prix de dix produits essentiels, éducation, lutte contre le narcotrafic (LCP).",
+      "source": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting"
+    },
+    {
       "date": "2026-12-27",
       "texte": "Dominique de Villepin (La France humaniste) : 120 personnalités, dont 63 élus et responsables politiques, publient une tribune de soutien dans La Tribune Dimanche ; une tribune n'est pas un parrainage officiel (BFMTV).",
       "source": "https://www.bfmtv.com/politique/elections/presidentielle/le-seul-a-pouvoir-incarner-une-alternative-120-personnalites-de-la-politique-et-de-la-societe-civile-signent-une-tribune-demandant-la-victoire-de-dominique-de-villepin-en-2027_AN-202612270086.html"
+    },
+    {
+      "date": "2026-12-27",
+      "texte": "Raphaël Glucksmann (Place publique, soutenu par le PS) publie le 26 décembre sur X un message visant les candidats qui, selon lui, ignorent les attaques russes, après des violations présumées de l'espace aérien finlandais (AFP).",
+      "source": "https://www.bluewin.ch/fr/infos/monde/glucksmann-s-en-prend-aux-candidats-qui-veulent-soumettre-la-france-a-poutine-li.3729685"
     },
     {
       "date": "2026-12-24",
@@ -151,6 +161,16 @@
       "date": "2026-12-22",
       "texte": "Jean-Luc Mélenchon (LFI), dans un entretien au Grand Continent, présente ses positions sur les institutions (Constituante, référendum) et dit vouloir réorganiser la police (LCP).",
       "source": "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee"
+    },
+    {
+      "date": "2026-12-22",
+      "texte": "Jean-Luc Mélenchon (LFI) termine un déplacement d'une semaine aux Antilles ; LFI revendique environ 400 000 exemplaires vendus de son livre-programme (AFP).",
+      "source": "https://www.lagazettefrance.fr/article/presidentielle-la-campagne-de-jean-luc-melenchon-en-trois-citations"
+    },
+    {
+      "date": "2026-12-22",
+      "texte": "Bruno Retailleau (LR) et David Lisnard (Nouvelle Énergie) : Europe 1 évoque un possible rapprochement ; David Lisnard le souhaite, Bruno Retailleau poursuit sa campagne et met en avant son programme.",
+      "source": "https://www.europe1.fr/politique/presidentielle-2027-vers-un-rapprochement-entre-bruno-retailleau-et-david-lisnard-1262621"
     },
     {
       "date": "2026-12-21",
@@ -271,26 +291,6 @@
       "date": "2026-12-16",
       "texte": "Bernard Cazeneuve (La Convention) déclare à Ouest-France que sa candidature n'est « pas du tout d'actualité » et annonce qu'il officialisera son soutien à Raphaël Glucksmann le vendredi 18 décembre ; ce soutien reste lié au programme complet attendu fin janvier.",
       "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67"
-    },
-    {
-      "date": "2026-12-16",
-      "texte": "Affaire des assistants parlementaires du FN : la Cour de cassation refuse de transmettre au Conseil constitutionnel la question prioritaire de constitutionnalité (QPC) soulevée par Marine Le Pen. Son pourvoi sera examiné le 4 mars 2027, décision attendue environ un mois plus tard (LCP).",
-      "source": "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-sur-le-sort-judiciaire-de-marine-le"
-    },
-    {
-      "date": "2026-12-16",
-      "texte": "Dates du scrutin : au lendemain de la consultation des partis, Gérard Larcher (président du Sénat) se dit favorable à un changement de dates ; Yaël Braun-Pivet (présidente de l'Assemblée) se dit peu favorable. Les dates restent pour l'instant le 18 avril et le 2 mai (Ouest-France).",
-      "source": "https://ouest-france.fr/elections/presidentielle/direct-budget-2027-lassemblee-nationale-examine-les-nouvelles-motions-de-censure-de-la-gauche-216683b4-b696-4ce9-a63a-5e3e639aa2a6"
-    },
-    {
-      "date": "2026-12-16",
-      "texte": "Gérard Larcher (président du Sénat, LR), sur France Inter, redit souhaiter un seul candidat de la droite et du centre et désigne David Lisnard comme, selon lui, le mieux placé aujourd'hui (Ouest-France).",
-      "source": "https://ouest-france.fr/elections/presidentielle/direct-budget-2027-lassemblee-nationale-examine-les-nouvelles-motions-de-censure-de-la-gauche-216683b4-b696-4ce9-a63a-5e3e639aa2a6"
-    },
-    {
-      "date": "2026-12-16",
-      "texte": "Agenda du jour : Édouard Philippe en déplacement à Blanquefort (Gironde) ; Éric Zemmour tient une réunion sur son programme en Loire-Atlantique ; Marine Le Pen termine sa visite à La Réunion (Ouest-France).",
-      "source": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-une-audience-judiciaire-importante-pour-marine-le-pen-de-nouvelles-motions-de-censure-examinees-a-lassemblee-216683b4-b696-4ce9-a63a-5e3e639aa2a6"
     }
   ],
   "candidats": [
@@ -794,7 +794,8 @@
         "Primaire organisée avec le PS, Place publique et la GRS",
         "Premier grand meeting parisien le 6 décembre 2026 au Paris Event Center de La Villette",
         "Soutien de Bernard Cazeneuve (La Convention) officialisé le 18 décembre 2026 lors d'une conférence de presse commune à Paris (Public Sénat)",
-        "Le 22 décembre 2026 à Marseille, Amine Kessaci, qui a quitté Les Écologistes après leur accord avec LFI, rejoint sa campagne (LCP)"
+        "Le 22 décembre 2026 à Marseille, Amine Kessaci, qui a quitté Les Écologistes après leur accord avec LFI, rejoint sa campagne (LCP)",
+        "Le 26 décembre 2026 sur X, après des violations présumées de l'espace aérien finlandais, met en garde contre les candidats qui ignoreraient les attaques russes (AFP)"
       ],
       "propositions": [
         {
@@ -900,7 +901,8 @@
         "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
         "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
         "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/",
-        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
+        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+        "https://www.bluewin.ch/fr/infos/monde/glucksmann-s-en-prend-aux-candidats-qui-veulent-soumettre-la-france-a-poutine-li.3729685"
       ]
     },
     {
@@ -1380,7 +1382,8 @@
         "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe",
         "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
         "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
-        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
+        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+        "https://www.europe1.fr/politique/presidentielle-2027-vers-un-rapprochement-entre-bruno-retailleau-et-david-lisnard-1262621"
       ]
     },
     {
@@ -1475,7 +1478,8 @@
         "Meetings annoncés le 13 décembre 2026 au Robert (Martinique) et le 17 décembre 2026 à Capesterre-Belle-Eau (Guadeloupe), selon son agenda de campagne",
         "Arrivé en Martinique le vendredi 11 décembre 2026, accompagné de Mathilde Panot et Manuel Bompard ; visite à La Réunion prévue début 2027 (AFP)",
         "Meeting le 13 décembre 2026 au Robert (Martinique), en clôture du congrès de Péyi-A ; tournée aux Antilles jusqu'au 19 décembre (RCI)",
-        "Soutien du mouvement L'Après annoncé le 17 décembre 2026 (67,2 % des adhérents consultés) (Ouest-France)"
+        "Soutien du mouvement L'Après annoncé le 17 décembre 2026 (67,2 % des adhérents consultés) (Ouest-France)",
+        "Fin de son déplacement d'une semaine aux Antilles ; directeur de campagne : Manuel Bompard (AFP, 22 décembre 2026)"
       ],
       "propositions": [
         {
@@ -1583,7 +1587,8 @@
         "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee",
         "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/",
         "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle",
-        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
+        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+        "https://www.lagazettefrance.fr/article/presidentielle-la-campagne-de-jean-luc-melenchon-en-trois-citations"
       ]
     },
     {
@@ -2030,7 +2035,8 @@
         "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
         "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
         "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/",
-        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
+        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+        "https://www.europe1.fr/politique/presidentielle-2027-vers-un-rapprochement-entre-bruno-retailleau-et-david-lisnard-1262621"
       ],
       "videos": [
         {
@@ -2052,7 +2058,8 @@
         "Le 25 novembre 2026 au Salon des maires, s'exprime sur l'Ukraine et sur le calendrier de l'élection",
         "Le 25 novembre 2026, déclare avoir déjà plus de 100 parrainages d'élus, sur les 500 nécessaires",
         "Le 2 décembre 2026, dément tout retrait de sa candidature",
-        "Décembre 2026 : après vingt jours sans apparition publique consacrés à son programme, reprend sa campagne (Toulouse le 16 décembre) et change de directeur de campagne et de directrice de la communication ; déplacement prévu en Guadeloupe en janvier (Ouest-France)"
+        "Décembre 2026 : après vingt jours sans apparition publique consacrés à son programme, reprend sa campagne (Toulouse le 16 décembre) et change de directeur de campagne et de directrice de la communication ; déplacement prévu en Guadeloupe en janvier (Ouest-France)",
+        "Premier meeting de candidat le 26 décembre 2026 aux Abymes (Guadeloupe), environ 400 personnes selon l'AFP (LCP)"
       ],
       "propositions": [
         {
@@ -2084,6 +2091,31 @@
           "theme": "Priorités",
           "texte": "Dans une lettre aux Français : place centrale pour la jeunesse, simplification des règles, réduction de la dette par une meilleure gestion de l'argent public (Ouest-France).",
           "source": "https://www.ouest-france.fr/elections/presidentielle/apres-un-trou-de-vingt-jours-dans-son-agenda-le-candidat-a-la-presidentielle-teddy-riner-de-retour-dans-les-ecrans-radar-fc1ba5be-fd29-11f1-a606-fb5dc38b9a4b"
+        },
+        {
+          "theme": "Outre-mer (eau)",
+          "texte": "Un plan de l'eau sur cinq ans en partenariat public-privé, lancé dès le début du quinquennat ; coût estimé par le candidat à 2 à 2,5 milliards d'euros.",
+          "source": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting"
+        },
+        {
+          "theme": "Vie chère",
+          "texte": "Les associations de consommateurs choisiraient dix produits essentiels dont les préfets négocieraient le plafonnement des prix avec les enseignes (lait, riz, pâtes, œufs).",
+          "source": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting"
+        },
+        {
+          "theme": "Éducation",
+          "texte": "Priorité aux savoirs de base (lire, écrire, compter) et ouverture des jeunes aux métiers du quotidien.",
+          "source": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting"
+        },
+        {
+          "theme": "Sécurité",
+          "texte": "Renforcer les contrôles contre le narcotrafic sur terre, dans les airs et en mer, en particulier en outre-mer.",
+          "source": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting"
+        },
+        {
+          "theme": "Chlordécone",
+          "texte": "Que les familles demandant une indemnisation ou une aide puissent trouver un interlocuteur dans leur commune.",
+          "source": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting"
         }
       ],
       "sources": [
@@ -2094,7 +2126,8 @@
         "https://www.sudradio.fr/sud-radio/parrainages-russie-ukraine-dates-de-la-presidentielle-riner-montre-les-muscles",
         "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-representants-des-partis-politiques-pour-evoquer-les-dates-des-deux-tours-bfd9d516-2405-4484-ac5a-d91c7120ad53",
         "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
-        "https://www.ouest-france.fr/elections/presidentielle/apres-un-trou-de-vingt-jours-dans-son-agenda-le-candidat-a-la-presidentielle-teddy-riner-de-retour-dans-les-ecrans-radar-fc1ba5be-fd29-11f1-a606-fb5dc38b9a4b"
+        "https://www.ouest-france.fr/elections/presidentielle/apres-un-trou-de-vingt-jours-dans-son-agenda-le-candidat-a-la-presidentielle-teddy-riner-de-retour-dans-les-ecrans-radar-fc1ba5be-fd29-11f1-a606-fb5dc38b9a4b",
+        "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting"
       ]
     },
     {
