@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-29",
+    "derniere_mise_a_jour": "2026-12-30",
     "premier_tour": "2027-04-11",
     "second_tour": "2027-04-25"
   },
@@ -47,8 +47,8 @@
     },
     {
       "date": "2027-01-31",
-      "label": "Date limite pour la publication du décret de convocation des électeurs (selon LCP)",
-      "source": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee"
+      "label": "Publication attendue du décret de convocation des électeurs « fin janvier 2027 » ; la période des parrainages commence le lendemain (info.gouv.fr)",
+      "source": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles"
     },
     {
       "date": "2027-03-04",
@@ -92,6 +92,26 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2026-12-29",
+      "texte": "Calendrier : la page officielle du gouvernement (mise à jour le 28 décembre) confirme les dates des 11 et 25 avril 2027 et indique que le décret de convocation des électeurs, qui ouvrira la période des parrainages, sera publié fin janvier 2027 (info.gouv.fr).",
+      "source": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles"
+    },
+    {
+      "date": "2026-12-28",
+      "texte": "Frappes américaines sur Cuba annoncées le 28 décembre : Jean-Luc Mélenchon, Marine Le Pen, Édouard Philippe, Raphaël Glucksmann, Dominique de Villepin et Fabien Roussel les condamnent et demandent à la France de réagir (condamnation, saisine de l'ONU, protection des Antilles françaises selon les cas) (Ouest-France/AFP).",
+      "source": "https://www.ouest-france.fr/elections/presidentielle/cuba-lattaque-americaine-unanimement-condamnee-par-les-candidats-a-la-presidentielle-francaise-2027-de-melenchon-a-le-pen-7643d9be-02b2-11f2-8655-5e6c9321deed"
+    },
+    {
+      "date": "2026-12-28",
+      "texte": "Cuba : Fabien Roussel (PCF) et Jean-Luc Mélenchon (LFI) appellent à un rassemblement place de la République à Paris (Ouest-France, LCP).",
+      "source": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l"
+    },
+    {
+      "date": "2026-12-28",
+      "texte": "David Lisnard (Nouvelle Énergie), dans un entretien au Grand Continent : rétablir un septennat renouvelable une fois, gouverner par ordonnances dès l'été 2027, interdire le Syndicat de la magistrature ; il n'exclut pas, sans le confirmer, de démissionner faute de majorité absolue à l'Assemblée (Ouest-France/AFP).",
+      "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-candidat-de-nouvelle-energie-favorable-a-un-septennat-renouvelable-une-fois-003fb4ae-0294-11f2-8655-5e6c9321deed"
+    },
     {
       "date": "2026-12-28",
       "texte": "Teddy Riner (sans étiquette) tient son premier meeting de candidat le 26 décembre aux Abymes (Guadeloupe) et présente ses premières mesures : plan de l'eau sur cinq ans, plafonnement des prix de dix produits essentiels, éducation, lutte contre le narcotrafic (LCP).",
@@ -271,26 +291,6 @@
       "date": "2026-12-17",
       "texte": "Ralliements à droite et au centre : le député Charles de Courson (Liot) annonce sur LCI soutenir David Lisnard ; Michel Barnier (LR) apporte sur BFMTV son soutien à Bruno Retailleau ; le sénateur Renaud Muselier demande à Gabriel Attal et Bruno Retailleau de retirer leur candidature (Ouest-France).",
       "source": "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553"
-    },
-    {
-      "date": "2026-12-17",
-      "texte": "François Bayrou (MoDem), sur BFMTV, redit souhaiter une seule candidature de la droite et du centre (Ouest-France).",
-      "source": "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553"
-    },
-    {
-      "date": "2026-12-17",
-      "texte": "Natacha Polony, invitée de franceinfo, présente ses priorités : justice sociale, ordre républicain et indépendance de la Nation par la production. Fabien Roussel (PCF), en réunion publique, demande davantage de moyens contre le narcotrafic (Ouest-France).",
-      "source": "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553"
-    },
-    {
-      "date": "2026-12-17",
-      "texte": "Nathalie Arthaud (Lutte ouvrière) tient une réunion publique à Saint-Brieuc (salle de Robien), à 19 h (Ouest-France).",
-      "source": "https://www.ouest-france.fr/politique/lutte-ouvriere/presidentielle-2027-nathalie-arthaud-la-candidate-lutte-ouvriere-sera-en-meeting-a-saint-brieuc-le-17-decembre-382a794c-f70b-11f1-a42a-9e0dd52ecb90"
-    },
-    {
-      "date": "2026-12-16",
-      "texte": "Bernard Cazeneuve (La Convention) déclare à Ouest-France que sa candidature n'est « pas du tout d'actualité » et annonce qu'il officialisera son soutien à Raphaël Glucksmann le vendredi 18 décembre ; ce soutien reste lié au programme complet attendu fin janvier.",
-      "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67"
     }
   ],
   "candidats": [
@@ -640,7 +640,7 @@
         },
         {
           "theme": "Europe",
-          "texte": "Préparer une sortie de l'Union européenne.",
+          "texte": "Préparer une sortie de l'Union européenne, et éventuellement de l'euro.",
           "source": "https://www.sudradio.fr/sud-radio/lavocat-juan-branco-candidat-a-la-presidentielle"
         }
       ],
@@ -1262,7 +1262,8 @@
         "Le 10 décembre 2026, invité de « L'heure de vérité » sur France 2 ; grand meeting annoncé à Lyon le dimanche 13 décembre (AFP)",
         "Premier grand meeting de campagne le 13 décembre 2026 à Eurexpo (Chassieu, près de Lyon) : environ 15 000 personnes selon Reuters ; soutien de Laurence Fautra, maire de Décines-Charpieu (Lyonmag)",
         "En retrait de la présidence de l'AMF à partir du 15 janvier 2027 pour faire campagne",
-        "Soutien du député Charles de Courson (Liot), annoncé le 17 décembre 2026 sur LCI (Ouest-France)"
+        "Soutien du député Charles de Courson (Liot), annoncé le 17 décembre 2026 sur LCI (Ouest-France)",
+        "Le 28 décembre 2026, entretien au Grand Continent : n'exclut pas, sans le confirmer, de démissionner s'il n'obtenait pas de majorité absolue à l'Assemblée (Ouest-France/AFP)"
       ],
       "propositions": [
         {
@@ -1354,6 +1355,21 @@
           "theme": "Ukraine",
           "texte": "Soutien à l'Ukraine, sans envoi de troupes combattantes françaises.",
           "source": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
+        },
+        {
+          "theme": "Institutions",
+          "texte": "Rétablir le septennat, renouvelable une fois, à la place du quinquennat ; gouverner par ordonnances dès l'été 2027.",
+          "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-candidat-de-nouvelle-energie-favorable-a-un-septennat-renouvelable-une-fois-003fb4ae-0294-11f2-8655-5e6c9321deed"
+        },
+        {
+          "theme": "Justice",
+          "texte": "Interdire le Syndicat de la magistrature, tout en maintenant le droit des magistrats à se syndiquer dans d'autres organisations.",
+          "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-candidat-de-nouvelle-energie-favorable-a-un-septennat-renouvelable-une-fois-003fb4ae-0294-11f2-8655-5e6c9321deed"
+        },
+        {
+          "theme": "Laïcité",
+          "texte": "Pas d'interdiction générale du voile dans la rue, mais interdiction pour les petites filles dans l'espace public ; possibilité d'interdire certaines tenues jugées politiques.",
+          "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-candidat-de-nouvelle-energie-favorable-a-un-septennat-renouvelable-une-fois-003fb4ae-0294-11f2-8655-5e6c9321deed"
         }
       ],
       "liens": [
@@ -1383,7 +1399,8 @@
         "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
         "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
         "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
-        "https://www.europe1.fr/politique/presidentielle-2027-vers-un-rapprochement-entre-bruno-retailleau-et-david-lisnard-1262621"
+        "https://www.europe1.fr/politique/presidentielle-2027-vers-un-rapprochement-entre-bruno-retailleau-et-david-lisnard-1262621",
+        "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-candidat-de-nouvelle-energie-favorable-a-un-septennat-renouvelable-une-fois-003fb4ae-0294-11f2-8655-5e6c9321deed"
       ]
     },
     {
