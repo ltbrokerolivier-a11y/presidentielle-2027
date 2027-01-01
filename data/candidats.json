@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2026-12-31",
+    "derniere_mise_a_jour": "2027-01-01",
     "premier_tour": "2027-04-11",
     "second_tour": "2027-04-25"
   },
@@ -92,6 +92,16 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2026-12-31",
+      "texte": "Vœux de fin d'année en vidéo ou par message : Édouard Philippe (Horizons) met en avant « l'ordre et le progrès » ; Fabien Roussel (PCF) appelle à voter sur les salaires, retraites et services publics ; Jordan Bardella (RN) cite l'ordre, l'immigration, la baisse des impôts et l'agriculture ; Jean-Luc Mélenchon (LFI) publie un retour sur 2026 ; Natacha Polony appelle aux dons pour sa campagne (Sud Radio).",
+      "source": "https://www.sudradio.fr/sud-radio/hate-de-2027-avec-melenchon-hollande-dans-la-place-les-voeux-des-candidats-en-vue-de-la-presidentielle"
+    },
+    {
+      "date": "2026-12-31",
+      "texte": "Jean-Luc Mélenchon (LFI) annonce avoir atteint 550 000 parrainages citoyens sur son site de campagne ; ces signatures ne remplacent pas les 500 parrainages d'élus exigés, dont le nombre n'a pas été communiqué (Ouest-France).",
+      "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-fraternite-union-tradition-ambition-ordre-les-candidats-expriment-leurs-vux-en-video-df77d3ec-0508-11f2-9efb-48a3d252f214"
+    },
     {
       "date": "2026-12-29",
       "texte": "Raphaël Glucksmann (Place publique, soutenu par le PS) : son équipe de campagne annonce avoir dépassé les 1 000 promesses de parrainage d'élus ; les parrainages devront être déposés avant le 5 mars 2027 (Ouest-France, d'après Le Parisien).",
@@ -281,16 +291,6 @@
       "date": "2026-12-18",
       "texte": "Procurations : un décret publié au Journal officiel le 9 décembre 2026 impose de faire la demande au plus tard le vendredi précédant chaque tour, à minuit. Règle en vigueur à partir du 1er avril 2027 (Ouest-France).",
       "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ne-sera-plus-possible-de-faire-une-procuration-au-dernier-moment-voici-la-nouvelle-regle-e28ad5ce-faf0-11f1-9174-017bc1fb2c8f"
-    },
-    {
-      "date": "2026-12-17",
-      "texte": "Le mouvement L'Après, fondé notamment par d'anciens membres de La France insoumise, appelle à voter pour Jean-Luc Mélenchon après une consultation de ses adhérents : 67,2 % pour, participation de 63,3 % (Ouest-France).",
-      "source": "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553"
-    },
-    {
-      "date": "2026-12-17",
-      "texte": "En Guadeloupe, La France insoumise présente un plan de 2,3 milliards d'euros sur le quinquennat pour le droit à l'eau et à l'assainissement, dont 670 millions la première année ; Jean-Luc Mélenchon s'exprime lors d'un déplacement à Capesterre-Belle-Eau (Ouest-France).",
-      "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6"
     }
   ],
   "candidats": [
