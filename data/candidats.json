@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniere_mise_a_jour": "2027-01-01",
+    "derniere_mise_a_jour": "2027-01-02",
     "premier_tour": "2027-04-11",
     "second_tour": "2027-04-25"
   },
@@ -92,6 +92,11 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2027-01-02",
+      "texte": "Agenda de janvier annoncé par Europe 1 : meeting de Jean-Luc Mélenchon (LFI) à Montpellier le samedi 9 janvier ; premier grand meeting de l'année de Marine Le Pen (RN) avec Jordan Bardella le 16 janvier ; meeting d'Édouard Philippe (Horizons) à Arras le 24 janvier ; David Lisnard (Nouvelle Énergie) doit détailler son programme au cours du mois (Europe 1).",
+      "source": "https://www.europe1.fr/politique/presidentielle-2027-a-moins-de-100-jours-du-premier-tour-le-mois-de-janvier-sannonce-decisif-pour-la-suite-de-la-campagne-1267405"
+    },
     {
       "date": "2026-12-31",
       "texte": "Vœux de fin d'année en vidéo ou par message : Édouard Philippe (Horizons) met en avant « l'ordre et le progrès » ; Fabien Roussel (PCF) appelle à voter sur les salaires, retraites et services publics ; Jordan Bardella (RN) cite l'ordre, l'immigration, la baisse des impôts et l'agriculture ; Jean-Luc Mélenchon (LFI) publie un retour sur 2026 ; Natacha Polony appelle aux dons pour sa campagne (Sud Radio).",
@@ -286,11 +291,6 @@
       "date": "2026-12-18",
       "texte": "Après l'adoption définitive du budget 2027, le Premier ministre Sébastien Lecornu demande aux candidats de présenter en transparence leur « correctif budgétaire » de l'été 2027 et leur budget 2028 (Ouest-France).",
       "source": "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5"
-    },
-    {
-      "date": "2026-12-18",
-      "texte": "Procurations : un décret publié au Journal officiel le 9 décembre 2026 impose de faire la demande au plus tard le vendredi précédant chaque tour, à minuit. Règle en vigueur à partir du 1er avril 2027 (Ouest-France).",
-      "source": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ne-sera-plus-possible-de-faire-une-procuration-au-dernier-moment-voici-la-nouvelle-regle-e28ad5ce-faf0-11f1-9174-017bc1fb2c8f"
     }
   ],
   "candidats": [
@@ -1229,7 +1229,8 @@
         "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
         "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
         "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/",
-        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
+        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+        "https://www.europe1.fr/politique/presidentielle-2027-a-moins-de-100-jours-du-premier-tour-le-mois-de-janvier-sannonce-decisif-pour-la-suite-de-la-campagne-1267405"
       ]
     },
     {
@@ -1402,7 +1403,8 @@
         "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
         "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
         "https://www.europe1.fr/politique/presidentielle-2027-vers-un-rapprochement-entre-bruno-retailleau-et-david-lisnard-1262621",
-        "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-candidat-de-nouvelle-energie-favorable-a-un-septennat-renouvelable-une-fois-003fb4ae-0294-11f2-8655-5e6c9321deed"
+        "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-candidat-de-nouvelle-energie-favorable-a-un-septennat-renouvelable-une-fois-003fb4ae-0294-11f2-8655-5e6c9321deed",
+        "https://www.europe1.fr/politique/presidentielle-2027-a-moins-de-100-jours-du-premier-tour-le-mois-de-janvier-sannonce-decisif-pour-la-suite-de-la-campagne-1267405"
       ]
     },
     {
@@ -1613,7 +1615,8 @@
         "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle",
         "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
         "https://www.lagazettefrance.fr/article/presidentielle-la-campagne-de-jean-luc-melenchon-en-trois-citations",
-        "https://www.ouest-france.fr/monde/cuba/video-frappe-americaine-a-cuba-si-j-en-avais-les-moyens-melenchon-imagine-la-marine-nationale-autour-des-caraibes-francaises-8c35eb1c-dcee-4df3-9fd4-c69454e42f35"
+        "https://www.ouest-france.fr/monde/cuba/video-frappe-americaine-a-cuba-si-j-en-avais-les-moyens-melenchon-imagine-la-marine-nationale-autour-des-caraibes-francaises-8c35eb1c-dcee-4df3-9fd4-c69454e42f35",
+        "https://www.europe1.fr/politique/presidentielle-2027-a-moins-de-100-jours-du-premier-tour-le-mois-de-janvier-sannonce-decisif-pour-la-suite-de-la-campagne-1267405"
       ]
     },
     {
@@ -1819,7 +1822,8 @@
         "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
         "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/",
         "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle",
-        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
+        "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+        "https://www.europe1.fr/politique/presidentielle-2027-a-moins-de-100-jours-du-premier-tour-le-mois-de-janvier-sannonce-decisif-pour-la-suite-de-la-campagne-1267405"
       ]
     },
     {
